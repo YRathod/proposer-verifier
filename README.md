@@ -160,6 +160,13 @@ models/
   frozen/loan2r2-cellC-s{12345,777,4242}/best   the certified decline students (3 seeds)
 ```
 
+**Model weights** are not in this repo (GitHub's 100 MB/file limit); the
+provenance (`FREEZE.json` + SHAs) is. The 3 certified decline students are
+on the Hugging Face Hub:
+**[shiv2060IsGreat/proposer-verifier-loan-specialists](https://huggingface.co/shiv2060IsGreat/proposer-verifier-loan-specialists)**
+(fp32, SHA-matched to the freeze manifests). The base is standard
+[`gpt2`](https://huggingface.co/gpt2).
+
 ## Reproduce
 
 1. Generate the certified mix: `python scripts/generate_loan_v2.py --boundary-cells --out-suffix cellC`
