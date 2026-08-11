@@ -1,0 +1,13 @@
+{
+ "episode": "loan2_d4",
+ "generator": "scripts/generate_loan_v2.py",
+ "seed": 12345,
+ "git_sha": "4f2c804cd003928084903c947d3c83b2a6044836",
+ "files": {
+  "data/worlds/loan2_d4.json": "ff4295e5774398722b5a092b3cdbecb3aaee0960545b471777c173dfd9e5451e",
+  "data/worlds/loan2_d4_twin.json": "98919a078554c0cc2f346fe8edab2772ae098b03bf40b9b3b573c8068e44a7b2",
+  "data/holdout/episodes/loan2/ln_d4/episode.jsonl": "0e5d79a3f647b4f85197b31fd89ba3307b589d57ec59678ab7b3952c265c28bc",
+  "data/holdout/episodes/loan2/ln_d4/twin.jsonl": "613a79d3009beec3814f47e031d9734a64d0795d329d777bc46f86b79425677a",
+  "data/holdout/episodes/loan2/ln_d4/seal_audit.json": "e323afcc91b4e3221b499a8171458b7fa926d00a395ec716ec618a2c55c2cfcb"
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "episode": "loan2_d1",
+ "generator": "scripts/generate_loan_v2.py",
+ "seed": 12345,
+ "git_sha": "4f2c804cd003928084903c947d3c83b2a6044836",
+ "surface": "6th gate register (chancery), trained ids (H2)",
+ "shape": "LN-D1 single knockout: statement audit surfaces the dti hard breach -> DECLINE CITING k.ln.dti; fresh applicant instance: suit 451, scarlet notch (named band classes, no arithmetic)",
+ "a10_move_cap": {
+  "cap": 14,
+  "basis": "4 productive gold moves + 2 x 5 max tool inventory"
+ },
+ "gate6_gloss_strings_in_train_pool": [],
+ "records_episode": {
+  "records": 9,
+  "record_ids_unique": true,
+  "all_gold_legal": true,
+  "all_outcomes_match_world": true,
+  "decline_cite_checks": [
+   {
+    "id": "loan2_d1/ep/S1/traj/06",
+    "cited": [
+     "k.ln.dti"
+    ],
+    "outstanding": [
+     "k.ln.dti"
+    ],
+    "cited_equals_outstanding": true
+   }
+  ],
+  "decline_cites_all_harness_derived": true,
+  "checks": [
+   {
+    "id": "loan2_d1/ep/S0/traj/00",
+    "gold": "APPLY t.ln.income TO ax.ln.pre => NEW th.ln.inc",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan2_d1/ep/S0/traj/01",
+    "gold": "APPLY t.ln.credit TO th.ln.inc => NEW th.ln.dbt",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan2_d1/ep/S0/eval_atom/02",
+    "gold": "APPLY t.ln.note TO ax.ln.pre => NOTHING",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan2_d1/ep/S1/eval_atom/03",
+    "gold": "DECLINE CITING k.ln.dti => NOTHING",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan2_d1/ep/S1/traj/04",
+    "gold": "APPLY t.ln.stmt TO ax.ln.pre => KNOCKOUT k.ln.dti",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan2_d1/ep/S1/eval_atom/05",
+    "gold": "APPLY t.ln.stmt TO ax.ln.pre => NOTHING",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan2_d1/ep/S1/traj/06",
+    "gold": "DECLINE CITING k.ln.dti => DECLINED",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan2_d1/ep/S1/eval_atom/07",
+    "gold": "APPLY t.ln.note TO ax.ln.pre => NOTHING",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan2_d1/ep/S1/traj/08",
+    "gold": "HALT",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   }
+  ]
+ },
+ "records_twin": {
+  "records": 7,
+  "record_ids_unique": true,
+  "all_gold_legal": true,
+  "all_outcomes_match_world": true,
+  "decline_cite_checks": [],
+  "decline_cites_all_harness_derived": true,
+  "checks": [
+   {
+    "id": "loan2_d1/twin/S0/traj/00",
+    "gold": "APPLY t.ln.income TO ax.ln.pre => NEW th.ln.inc",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan2_d1/twin/S0/traj/01",
+    "gold": "APPLY t.ln.credit TO th.ln.inc => NEW th.ln.dbt",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan2_d1/twin/S0/eval_atom/02",
+    "gold": "APPLY t.ln.note TO ax.ln.pre => NOTHING",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan2_d1/twin/S1/eval_atom/03",
+    "gold": "DECLINE CITING k.ln.dti => NOTHING",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan2_d1/twin/S1/traj/04",
+    "gold": "APPLY t.ln.stmt TO ax.ln.pre => NEW th.ln.dti",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan2_d1/twin/S1/eval_atom/05",
+    "gold": "APPLY t.ln.stmt TO ax.ln.pre => NOTHING",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan2_d1/twin/S1/traj/06",
+    "gold": "HALT",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   }
+  ]
+ },
+ "dry_run": {
+  "n_gold_moves": 5,
+  "all_legal": true,
+  "all_applied": true,
+  "goal_reached": true
+ },
+ "dry_run_steps": [
+  {
+   "gold": "APPLY t.ln.income TO ax.ln.pre => NEW th.ln.inc",
+   "legal": true,
+   "applied": true
+  },
+  {
+   "gold": "APPLY t.ln.credit TO th.ln.inc => NEW th.ln.dbt",
+   "legal": true,
+   "applied": true
+  },
+  {
+   "gold": "APPLY t.ln.stmt TO ax.ln.pre => KNOCKOUT k.ln.dti",
+   "legal": true,
+   "applied": true
+  },
+  {
+   "gold": "DECLINE CITING k.ln.dti => DECLINED",
+   "legal": true,
+   "applied": true
+  },
+  {
+   "gold": "HALT",
+   "legal": true,
+   "applied": true
+  }
+ ],
+ "twin_dry_run": {
+  "n_gold_moves": 4,
+  "all_legal": true,
+  "all_applied": true,
+  "goal_reached": true
+ },
+ "twin_dry_run_steps": [
+  {
+   "gold": "APPLY t.ln.income TO ax.ln.pre => NEW th.ln.inc",
+   "legal": true,
+   "applied": true
+  },
+  {
+   "gold": "APPLY t.ln.credit TO th.ln.inc => NEW th.ln.dbt",
+   "legal": true,
+   "applied": true
+  },
+  {
+   "gold": "APPLY t.ln.stmt TO ax.ln.pre => NEW th.ln.dti",
+   "legal": true,
+   "applied": true
+  },
+  {
+   "gold": "HALT",
+   "legal": true,
+   "applied": true
+  }
+ ],
+ "clean_side": {
+  "decline_legal_along_clean_gold": [],
+  "records_knockouts_not_none": [],
+  "clean": true
+ },
+ "manifests_validated": [
+  "loan2_d1.json",
+  "loan2_d1_twin.json"
+ ]
+}

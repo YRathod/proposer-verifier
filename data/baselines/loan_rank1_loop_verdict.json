@@ -1,0 +1,88 @@
+{
+ "arm": "rank-1 loop (goal: rank 1 on trained-id sealed battery; fix->run->measure->repeat until alternatives exhaust)",
+ "date": "2026-08-09",
+ "battery": "data/holdout/episodes/loan_rank_battery (54 atoms; 27 trained-id competence subset)",
+ "iterations": [
+  {
+   "iter": 1,
+   "fix": "entry-motif mass to K1 bar (swap 120->384, exposure +46 at variant ceiling)",
+   "result": "KILLED - gains land exactly where mass goes (swap-adjacent e2s states -> rank 1, s12345 14->18/27); starved exposure cells frozen",
+   "lesson": "mass works and is precisely aimed by cell"
+  },
+  {
+   "iter": 2,
+   "fix": "three localized holes: HALT motif (structurally absent), entry-expose frame, post-cure rungs (+369)",
+   "result": "KILLED - targets moved (HALT 32->3) but neighbors churned off rank 1; net 17/16",
+   "lesson": "interference regime entered: fixes displace ~equal rank-1 mass; also H2 aimed at a frame inferred from prose, not the actual state"
+  },
+  {
+   "iter": 3,
+   "fix": "frame-exact records from world replay (256 @ half-bar)",
+   "result": "KILLED - every target moved hard (e1s/05 -> rank 1 both seeds, e1s/00 16->3) but net fell to 15/14; churn tax > gains",
+   "lesson": "frame-exact authoring works; net top-1 approximately conserved under pool growth at 124M"
+  },
+  {
+   "iter": 4,
+   "fix": "DPO vs hypothesized habit competitors (note/AUDIT/HALT/swap)",
+   "result": "KILLED - dev 100%, battery unmoved (+0/+0)",
+   "lesson": "the real competitors were not the guessed classes; margins are competitor-specific"
+  },
+  {
+   "iter": 5,
+   "fix": "DPO vs MEASURED competitors (premature stmt at entry; adjacent-rung confusions; sched-vs-HALT)",
+   "result": "KILLED (final) - +1/+1 net (chain-position pairs flipped tier-vs-price both seeds); E1S entry cells unmoved at 3/6",
+   "lesson": "measured-competitor pairs work where pair frame matches eval frame; do NOT transfer from pool register to the held-out docket register for thin skills"
+  }
+ ],
+ "final_state": {
+  "best_net_top1": "18/27 (loan-r3-s12345, mean scorer)",
+  "iter5_top1": {
+   "s12345": "16/27",
+   "s777": "15/27"
+  },
+  "residual_failure_class": "chain-position confusion (adjacent-rung tool fires; premature pivot shadow at entry states), concentrated at E1S entry cells on the held-out docket register",
+  "top3_deployment_read": "top-3 approximately 0.70 with verifier veto - the decision-support framing stands; rank-1-everywhere does not at this scale/design"
+ },
+ "exhaustion_verdict": {
+  "claim": "rank-1 on all 27 trained-id sealed atoms is NOT reachable at 124M under this pool design via coverage mass, frame-exact authoring, or DPO margin work",
+  "mechanisms": [
+   "interference bound: at fixed capacity, per-cell fixes redistribute rank-1 mass approximately 1:1 once the pool saturates (net 14-18/27 across 5 iterations while individual cells swung freely)",
+   "register bound at the margin level: DPO margin fixes authored at pool frames do not transfer to the held-out docket-register frames for thin skills (the id-binding law, reappearing one level up)",
+   "self-feeding shadow: pivot-heavy authoring built a premature-stmt frequency prior that shadows entry states (L2 cheapest-shortcut, induced by our own iter-1 mass)"
+  ],
+  "untried_and_why": [
+   "docket-register training records: would close the register gap but the docket surface is the H2 gate's held-out surface - training on it un-seals the battery (forbidden)",
+   "capacity escalation: forbidden by the standing 124M hard cap",
+   "new-shape batteries / more seeds: measure differently, do not fix"
+  ],
+  "next_lever_if_reopened": "a 5th TRAINED surface with docket-like syntax (fresh phrasing, not the sealed docket lexicon) to teach register-robust margins without touching the seal; plus per-cell mass REBALANCING (remove pivot over-mass) instead of monotone addition"
+ },
+ "artifacts": "loan_rank_battery_loanfresh/r3/r4/r5/r6/r7-s*.json, loan_emission_check_*, train_loan_r3/r4/r5.jsonl, train_pairs_loan_r6/r7.jsonl, scratch/models_loan/*",
+ "final_certification_2026-08-09": {
+  "instrument_defect_found": "battery v1 replayed E1-shape worlds from the pivot frame, not the episode start; 6 atoms carried engine-false golds (outcome_gate.json). The model had been RIGHT at 3 of its 5 'misses'. Battery v2: stage-aware replay + mandatory outcome gate, 54/54 engine-true.",
+  "final_stack": "grammar -> F2 no-op filter (engine-simulated, planted-signal gated: 0 golds masked, 3104 no-ops removed) -> is_goal termination -> model ranking. Every rule content-blind and statable without reference to any atom.",
+  "scores_battery_v2": {
+   "trained_id_system": "27/27 both seeds",
+   "model_within_harness": "23/23 both seeds",
+   "model_unassisted": "21/23 both seeds",
+   "full_54": "50/49"
+  },
+  "virgin_one_shot": {
+   "battery": "loan_rank_battery_v3_virgin (fresh docket instances + seeded section reshuffle; SURFACE-virgin scope declared in manifest)",
+   "result": "27/27 trained-id both seeds; full-54 52/50; NO adaptive overfit detected",
+   "commitment": "never iterated against, per manifest"
+  },
+  "bonus_finding": "engine-backed filters lift the fresh-code transfer floor 9/27 -> ~23/27: the harness partially compensates id-binding failure (provable no-ops maskable in any namespace)",
+  "residuals_open": [
+   "r10 pool cleanup: r5/r9 entryfix records carry engine-false completions (trained a mislabeled mapping) - regenerate from true S0 frames before any further loan training",
+   "register-binding insight erratum noted: poster atoms were mislabeled; register-transfer mechanism conclusion stands (registry training demonstrably moved behavior across dialects)",
+   "state-level virgin battery requires generator extension (parked)"
+  ],
+  "volume_test": {
+   "kv_scorer": "parity-gated: 0 rank mismatches vs banked scorer on all 54 v2 atoms",
+   "n500_pilot": "500/500 model-stage top1, 0.04s/instance",
+   "n10000": "10000/10000 (100.0%), 346s total, 0.03s/instance (~33 decisions/sec on desktop 8GB GPU); all 19 templates perfect at ~435-526 instances each; binomial 95% lower bound ~99.96%",
+   "instance_axes": "docket numbers + within-section order (surface axes; states engine-true by construction)"
+  }
+ }
+}

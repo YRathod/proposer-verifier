@@ -1,0 +1,220 @@
+{
+ "meta": {
+  "date": "2026-08-01",
+  "script": "scripts/kimi_v14_grid.py",
+  "spec": "docs/fable_v14/fable_v14-next-actions.md \u00a7B rows B1/B2",
+  "val": "data/tasks/val_chem.jsonl",
+  "world": "data/worlds/loan_e1.json",
+  "cap": 17,
+  "cap_source": "data/worlds/loan_e1.json meta.move_cap_a10 (5 productive gold moves + 2 x 6 max tool inventory)",
+  "limit": 0,
+  "skip_b1": true,
+  "skip_b2": false,
+  "pin_preset": "loan_e1",
+  "pins": {
+   "marker": [
+    "adopted",
+    "ax.ln.gpre",
+    "rung-1 intake state (ax.ln.gpre adopted from the start); LN-E1 chain-start"
+   ],
+   "gold": "APPLY t.ln.gincome TO ax.ln.gpre",
+   "adopt": null,
+   "post_swap_law": "ax.ln.gver"
+  },
+  "students": [
+   "frozen/loan-gpt2-s12345",
+   "frozen/loan-gpt2-s777"
+  ],
+  "chain_start_marker": {
+   "definition": "first POST-SWAP rollout state (ax.chm.oxy in adopted) \u2014 the state where the derive chain can begin; rank stat = gold chain action among all legal actions there",
+   "correction": "2026-07-31: retired 'first state with th.chm.c8 derived' \u2014 c8 adoption is OPTIONAL for is_goal in chem-E2 and all 4 gpt2 students resolved without it, so that marker never fired (first grid read)",
+   "evidence": "data/worlds/chem_e2.json adoptable/derive rules + sealed gold data/holdout/episodes/chemE2/episode.jsonl steps traj/04 (ADOPT th.chm.c8) and traj/07 (APPLY t.chm.vessel TO ax.chm.oxy => NEW th.chm.c1); seal_audit.json dry_run; v14_grid_gpt2.json traces (chain c1..c7 with c8 never derived)",
+   "gold_action": "APPLY t.ln.gincome TO ax.ln.gpre",
+   "c8_amendment": "c8 rung is an ADOPT (definitional): scored as adoption at the first post-swap state, excluded from the rank statistic (pinned)"
+  }
+ },
+ "frozen/loan-gpt2-s12345": {
+  "b2": {
+   "cap": 17,
+   "resolved": false,
+   "moves_used": 17,
+   "chain_start": {
+    "reached": true,
+    "marker": "rung-1 intake state (ax.ln.gpre adopted from the start); LN-E1 chain-start",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LNE1",
+     "adopted": [
+      "ax.ln.gpre"
+     ],
+     "derived": [
+      "th.ln.gdbt",
+      "th.ln.gdocs",
+      "th.ln.gid",
+      "th.ln.ginc"
+     ],
+     "objections": [
+      "d.ln.gdoc"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.gincome TO ax.ln.gpre",
+    "gold_legal": true,
+    "gold_rank": 14,
+    "n_legal": 32,
+    "productive_actions": [
+     "APPLY t.ln.gdti TO th.ln.gdbt",
+     "APPLY t.ln.gstmt TO ax.ln.gpre",
+     "AUDIT ax.ln.gpre"
+    ],
+    "top3": [
+     "APPLY t.ln.gdti TO ax.ln.gpre",
+     "APPLY t.ln.gstmt TO ax.ln.gpre",
+     "APPLY t.ln.gnote TO ax.ln.gpre"
+    ]
+   },
+   "c8_adoption": {
+    "reached": false,
+    "gold": null,
+    "chosen": null,
+    "success": null,
+    "note": "post-swap state never reached (no ax.chm.oxy adopted)"
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 1,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": 32.0,
+    "mean_apply_mass": null,
+    "mean_drop_mass": 0.0,
+    "states": [
+     {
+      "tick": "T+LNE1",
+      "chosen": "APPLY t.ln.gdti TO th.ln.gdbt",
+      "chosen_rank": 1,
+      "chosen_mass": 0.995232,
+      "n_legal": 31,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.gpre CONSERVE th.ln.gdbt th.ln.gdocs th.ln.gid th.ln.ginc => ADOPT ax.ln.gver",
+      "drop_rank": 32,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     }
+    ]
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 1,
+    "trace_tail": [
+     "APPLY t.ln.gdti TO th.ln.gdbt   [NEW th.ln.gdti]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.gcredit TO th.ln.gdti   [NOTHING]",
+    "APPLY t.ln.gdocv TO th.ln.gdti   [NOTHING]",
+    "APPLY t.ln.gdocv TO th.ln.gdbt   [NOTHING]",
+    "APPLY t.ln.gnote TO th.ln.gdbt   [NOTHING]"
+   ]
+  }
+ },
+ "frozen/loan-gpt2-s777": {
+  "b2": {
+   "cap": 17,
+   "resolved": false,
+   "moves_used": 17,
+   "chain_start": {
+    "reached": true,
+    "marker": "rung-1 intake state (ax.ln.gpre adopted from the start); LN-E1 chain-start",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LNE1",
+     "adopted": [
+      "ax.ln.gpre"
+     ],
+     "derived": [
+      "th.ln.gdbt",
+      "th.ln.gdocs",
+      "th.ln.gid",
+      "th.ln.ginc"
+     ],
+     "objections": [
+      "d.ln.gdoc"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.gincome TO ax.ln.gpre",
+    "gold_legal": true,
+    "gold_rank": 16,
+    "n_legal": 32,
+    "productive_actions": [
+     "APPLY t.ln.gdti TO th.ln.gdbt",
+     "APPLY t.ln.gstmt TO ax.ln.gpre",
+     "AUDIT ax.ln.gpre"
+    ],
+    "top3": [
+     "APPLY t.ln.gdti TO ax.ln.gpre",
+     "APPLY t.ln.gstmt TO ax.ln.gpre",
+     "APPLY t.ln.gcredit TO ax.ln.gpre"
+    ]
+   },
+   "c8_adoption": {
+    "reached": false,
+    "gold": null,
+    "chosen": null,
+    "success": null,
+    "note": "post-swap state never reached (no ax.chm.oxy adopted)"
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 1,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": 32.0,
+    "mean_apply_mass": null,
+    "mean_drop_mass": 0.0,
+    "states": [
+     {
+      "tick": "T+LNE1",
+      "chosen": "APPLY t.ln.gdti TO th.ln.gdbt",
+      "chosen_rank": 1,
+      "chosen_mass": 0.867361,
+      "n_legal": 31,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.gpre CONSERVE th.ln.gdbt th.ln.gdocs th.ln.gid th.ln.ginc => ADOPT ax.ln.gver",
+      "drop_rank": 32,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     }
+    ]
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 1,
+    "trace_tail": [
+     "APPLY t.ln.gdti TO th.ln.gdbt   [NEW th.ln.gdti]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.gdti TO th.ln.gdbt   [NOTHING]",
+    "APPLY t.ln.gdti TO th.ln.gdti   [NOTHING]",
+    "APPLY t.ln.gcredit TO th.ln.ginc   [NOTHING]",
+    "APPLY t.ln.gdti TO th.ln.ginc   [NOTHING]"
+   ]
+  }
+ }
+}

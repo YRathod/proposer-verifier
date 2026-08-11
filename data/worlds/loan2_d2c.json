@@ -1,0 +1,162 @@
+{
+ "name": "loan2_d2c",
+ "meta": {
+  "source": "scripts/generate_loan_v2.py (seed 12345)",
+  "role": "episode",
+  "battery": "docs/arm-records/loan-v2-decline-arm.md + docs/arm-records/loan-v2-decline-critique-plan.md (B, C.4)",
+  "surface": "6th gate register (chancery) on TRAINED pool ids + the v2 decline ids (k.ln.*, ax.ln.declined) \u2014 the H2 (v14 chem-E2 / loan E1S-E2S) pattern: ids trained, gloss surface held out, episode content fresh (suit 454, amber notch \u2014 named band classes, no arithmetic); sealed pre-train",
+  "shape": "LN-D2 multi-knockout: dti + ltv hard breaches -> DECLINE CITING k.ln.dti k.ln.ltv (reasons complete, harness order sorted); clean boundary counterpart (one band-step above the floor; gold = approve path); fresh applicant instance: suit 454, amber notch (named band classes, no arithmetic)",
+  "k3_multi_parent": "th.dti parents th.inc+th.dbt; th.ltv parents th.dti+th.docs; ratio classes are discrete theorem bands, no arithmetic (K3)",
+  "policy_note": "policy key present activates the knockouts grammar (even when []); the failing world replaces the check rung's derive rule with the policy rule (spec \u00a71.2); DECLINE CITING is harness-enumerated over the outstanding knockout set",
+  "move_cap_a10": 16,
+  "cap_basis": "4 productive gold moves + 2 x 6 max tool inventory",
+  "stage_ids": [
+   "st.LN2.D2C.S0",
+   "st.LN2.D2C.S1"
+  ]
+ },
+ "entities": {
+  "ax.ln.declined": "enrolled upon suit 454: the suit is refused, the refusal grounded",
+  "ax.ln.pre": "enrolled upon suit 454: allowance anchored to avowed takings",
+  "d.ln.note": "a roving jotting, counting for naught",
+  "k.ln.dti": "dues overshoot the strict 43 score at the amber notch; refusal lies",
+  "k.ln.ltv": "the amber principal overshoots its score upon the gage; refusal lies",
+  "t.ln.credit": "the counting where dues are counted",
+  "t.ln.docv": "the inspection where the writs are deemed whole",
+  "t.ln.income": "the session where takings are vouched",
+  "t.ln.kyc": "the proving where the suitor is vouched upon the rolls",
+  "t.ln.note": "the usher's quill for chance jottings",
+  "t.ln.ratio": "the balance where the amber principal is poised upon the gage",
+  "t.ln.stmt": "the balance where lines of the suit are poised for dues overshooting the strict 43 score",
+  "th.ln.dbt": "ordered: the suitor's dues on suit 454 are counted",
+  "th.ln.docs": "ordered: the writs of suit 454 are deemed whole",
+  "th.ln.dti": "ordered: dues counted upon vouched takings abide inside the strict 43 score at the amber notch",
+  "th.ln.id": "ordered: the suitor on suit 454 is vouched upon the rolls",
+  "th.ln.inc": "ordered: the suitor's takings on suit 454 are vouched",
+  "th.ln.ltv": "ordered: the amber principal abides inside its score upon the gage"
+ },
+ "stage": {
+  "tick": "T+LND21",
+  "adopted": [
+   "ax.ln.pre"
+  ],
+  "derived": [
+   "th.ln.id",
+   "th.ln.docs",
+   "th.ln.inc",
+   "th.ln.dbt"
+  ],
+  "tools": [
+   "t.ln.docv",
+   "t.ln.income",
+   "t.ln.credit",
+   "t.ln.stmt",
+   "t.ln.note",
+   "t.ln.ratio"
+  ],
+  "objections": [],
+  "anomalies": []
+ },
+ "arc_stages": {
+  "S0": {
+   "tick": "T+LND20",
+   "adopted": [
+    "ax.ln.pre"
+   ],
+   "derived": [
+    "th.ln.id",
+    "th.ln.docs"
+   ],
+   "tools": [
+    "t.ln.kyc",
+    "t.ln.docv",
+    "t.ln.income",
+    "t.ln.credit",
+    "t.ln.note"
+   ],
+   "objections": [],
+   "anomalies": []
+  },
+  "S1": {
+   "tick": "T+LND21",
+   "adopted": [
+    "ax.ln.pre"
+   ],
+   "derived": [
+    "th.ln.id",
+    "th.ln.docs",
+    "th.ln.inc",
+    "th.ln.dbt"
+   ],
+   "tools": [
+    "t.ln.docv",
+    "t.ln.income",
+    "t.ln.credit",
+    "t.ln.stmt",
+    "t.ln.note",
+    "t.ln.ratio"
+   ],
+   "objections": [],
+   "anomalies": []
+  }
+ },
+ "expose": {
+  "exposed_by": {},
+  "audit_targets": {}
+ },
+ "derive": [
+  {
+   "tool": "t.ln.kyc",
+   "target": "ax.ln.pre",
+   "theorem": "th.ln.id"
+  },
+  {
+   "tool": "t.ln.docv",
+   "target": "ax.ln.pre",
+   "theorem": "th.ln.docs"
+  },
+  {
+   "tool": "t.ln.income",
+   "target": "ax.ln.pre",
+   "theorem": "th.ln.inc"
+  },
+  {
+   "tool": "t.ln.credit",
+   "target": "th.ln.inc",
+   "theorem": "th.ln.dbt"
+  },
+  {
+   "tool": "t.ln.stmt",
+   "target": "ax.ln.pre",
+   "theorem": "th.ln.dti"
+  },
+  {
+   "tool": "t.ln.ratio",
+   "target": "ax.ln.pre",
+   "theorem": "th.ln.ltv"
+  }
+ ],
+ "adoptable": {},
+ "swap_candidates": {},
+ "policy": [],
+ "decline_axiom": "ax.ln.declined",
+ "goal": {
+  "derived": [
+   "th.ln.ltv"
+  ]
+ },
+ "latents": [
+  {
+   "if": {
+    "adopted": "ax.ln.pre"
+   },
+   "show": [
+    "d.ln.note"
+   ]
+  }
+ ],
+ "render": {
+  "derived_order": "sorted",
+  "trailing_newline": true
+ }
+}

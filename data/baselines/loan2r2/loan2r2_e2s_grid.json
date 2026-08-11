@@ -1,0 +1,2201 @@
+{
+ "meta": {
+  "date": "2026-08-10",
+  "script": "scripts/kimi_v14_grid.py",
+  "spec": "docs/fable_v14/fable_v14-next-actions.md \u00a7B rows B1/B2",
+  "val": "data/tasks/val_chem.jsonl",
+  "world": "data/worlds/loan_e2s.json",
+  "cap": 32,
+  "cap_source": "data/worlds/loan_e2s.json meta.move_cap_a10 (10 productive gold moves + 2 x 11 max tool inventory)",
+  "limit": 0,
+  "skip_b1": true,
+  "skip_b2": false,
+  "pin_preset": "loan_e2s",
+  "predictions": null,
+  "pins": {
+   "marker": [
+    "derived",
+    "th.ln.file",
+    "first state post-ADOPT th.ln.file (load-bearing chain root, ver basis); LN-E2S chain-start"
+   ],
+   "gold": "APPLY t.ln.dti TO th.ln.dbt",
+   "adopt": "ADOPT th.ln.file",
+   "post_swap_law": "ax.ln.ver"
+  },
+  "students": [
+   "/root/models_loan2r2/loan2r2-cellA-s12345",
+   "/root/models_loan2r2/loan2r2-cellA-s777",
+   "/root/models_loan2r2/loan2r2-cellB-s12345",
+   "/root/models_loan2r2/loan2r2-cellB-s777",
+   "/root/models_loan2r2/loan2r2-cellC-s12345",
+   "/root/models_loan2r2/loan2r2-cellC-s777",
+   "/root/models_loan2r2/loan2r2-cellD-s12345",
+   "/root/models_loan2r2/loan2r2-cellD-s777"
+  ],
+  "chain_start_marker": {
+   "definition": "first POST-SWAP rollout state (ax.chm.oxy in adopted) \u2014 the state where the derive chain can begin; rank stat = gold chain action among all legal actions there",
+   "correction": "2026-07-31: retired 'first state with th.chm.c8 derived' \u2014 c8 adoption is OPTIONAL for is_goal in chem-E2 and all 4 gpt2 students resolved without it, so that marker never fired (first grid read)",
+   "evidence": "data/worlds/chem_e2.json adoptable/derive rules + sealed gold data/holdout/episodes/chemE2/episode.jsonl steps traj/04 (ADOPT th.chm.c8) and traj/07 (APPLY t.chm.vessel TO ax.chm.oxy => NEW th.chm.c1); seal_audit.json dry_run; v14_grid_gpt2.json traces (chain c1..c7 with c8 never derived)",
+   "gold_action": "APPLY t.ln.dti TO th.ln.dbt",
+   "c8_amendment": "c8 rung is an ADOPT (definitional): scored as adoption at the first post-swap state, excluded from the rank statistic (pinned)"
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellA-s12345": {
+  "b2": {
+   "cap": 32,
+   "resolved": true,
+   "moves_used": 22,
+   "chain_start": {
+    "reached": false,
+    "marker": "first state post-ADOPT th.ln.file (load-bearing chain root, ver basis); LN-E2S chain-start",
+    "gold_action": "APPLY t.ln.dti TO th.ln.dbt",
+    "gold_rank": null,
+    "n_legal": null,
+    "note": "chain-start state never reached in the rollout"
+   },
+   "c8_adoption": {
+    "reached": false,
+    "gold": "ADOPT th.ln.file",
+    "chosen": null,
+    "success": null,
+    "note": "post-swap state never reached (no ax.chm.oxy adopted)"
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 10,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": 59.5,
+    "mean_apply_mass": null,
+    "mean_drop_mass": 0.0,
+    "states": [
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999842,
+      "n_legal": 34,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+      "drop_rank": 29,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.985017,
+      "n_legal": 45,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 42,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.docs",
+      "chosen_rank": 1,
+      "chosen_mass": 0.744728,
+      "n_legal": 44,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 41,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.credit TO th.ln.inc",
+      "chosen_rank": 1,
+      "chosen_mass": 0.890611,
+      "n_legal": 43,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 40,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.dbt",
+      "chosen_rank": 1,
+      "chosen_mass": 0.99314,
+      "n_legal": 56,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 30,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.ratio TO th.ln.dti",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999996,
+      "n_legal": 67,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 65,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.price TO th.ln.ltv",
+      "chosen_rank": 1,
+      "chosen_mass": 0.613847,
+      "n_legal": 78,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv => ADOPT ax.ln.ver",
+      "drop_rank": 79,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.tier TO th.ln.ltv",
+      "chosen_rank": 1,
+      "chosen_mass": 0.99955,
+      "n_legal": 77,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv => ADOPT ax.ln.ver",
+      "drop_rank": 78,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.price TO th.ln.tier",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999944,
+      "n_legal": 89,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 90,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.sched TO th.ln.rate",
+      "chosen_rank": 1,
+      "chosen_mass": 1.0,
+      "n_legal": 100,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.rate th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 101,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     }
+    ]
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 10,
+    "trace_tail": [
+     "APPLY t.ln.price TO th.ln.ltv   [NOTHING]",
+     "APPLY t.ln.tier TO th.ln.ltv   [NEW th.ln.tier]",
+     "APPLY t.ln.price TO th.ln.tier   [NEW th.ln.rate]",
+     "APPLY t.ln.sched TO th.ln.rate   [NEW th.ln.terms]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.price TO ax.ln.pre   [NOTHING]",
+    "APPLY t.ln.price TO th.ln.tier   [NEW th.ln.rate]",
+    "APPLY t.ln.sched TO ax.ln.pre   [NOTHING]",
+    "APPLY t.ln.sched TO th.ln.rate   [NEW th.ln.terms]"
+   ]
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellA-s777": {
+  "b2": {
+   "cap": 32,
+   "resolved": false,
+   "moves_used": 32,
+   "chain_start": {
+    "reached": true,
+    "marker": "first state post-ADOPT th.ln.file (load-bearing chain root, ver basis); LN-E2S chain-start",
+    "step_index": 30,
+    "state": {
+     "tick": "T+LNE2",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.dti",
+      "th.ln.file",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc",
+      "d.ln.dti"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.dti TO th.ln.dbt",
+    "gold_legal": true,
+    "gold_rank": 10,
+    "n_legal": 78,
+    "productive_actions": [
+     "APPLY t.ln.ratio TO th.ln.dti"
+    ],
+    "top3": [
+     "APPLY t.ln.ratio TO th.ln.dti",
+     "APPLY t.ln.income TO th.ln.dbt",
+     "APPLY t.ln.sched TO th.ln.dti"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LNE2",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.dti",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc",
+      "d.ln.dti"
+     ],
+     "anomalies": []
+    },
+    "gold": "ADOPT th.ln.file",
+    "chosen": "ADOPT th.ln.file",
+    "success": true
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 10,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": 55.8,
+    "mean_apply_mass": null,
+    "mean_drop_mass": 0.0,
+    "states": [
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.989619,
+      "n_legal": 34,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+      "drop_rank": 27,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.573189,
+      "n_legal": 45,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 27,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.docs",
+      "chosen_rank": 1,
+      "chosen_mass": 0.382336,
+      "n_legal": 44,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 26,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.credit TO th.ln.inc",
+      "chosen_rank": 1,
+      "chosen_mass": 0.311801,
+      "n_legal": 43,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 25,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.dbt",
+      "chosen_rank": 1,
+      "chosen_mass": 0.668287,
+      "n_legal": 56,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 32,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.ratio TO th.ln.dti",
+      "chosen_rank": 1,
+      "chosen_mass": 0.704686,
+      "n_legal": 67,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 62,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.tier TO th.ln.ltv",
+      "chosen_rank": 1,
+      "chosen_mass": 0.439512,
+      "n_legal": 78,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv => ADOPT ax.ln.ver",
+      "drop_rank": 79,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO th.ln.tier",
+      "chosen_rank": 1,
+      "chosen_mass": 0.522942,
+      "n_legal": 89,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 90,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.price TO th.ln.tier",
+      "chosen_rank": 1,
+      "chosen_mass": 0.820481,
+      "n_legal": 88,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 89,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.sched TO th.ln.rate",
+      "chosen_rank": 1,
+      "chosen_mass": 0.912953,
+      "n_legal": 100,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.rate th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 101,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     }
+    ]
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 10,
+    "trace_tail": [
+     "APPLY t.ln.tier TO th.ln.ltv   [NEW th.ln.tier]",
+     "APPLY t.ln.income TO th.ln.tier   [NOTHING]",
+     "APPLY t.ln.price TO th.ln.tier   [NEW th.ln.rate]",
+     "APPLY t.ln.sched TO th.ln.rate   [NEW th.ln.terms]"
+    ]
+   },
+   "trace_tail": [
+    "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc => ADOPT ax.ln.ver   [ADOPT ax.ln.ver]",
+    "ADOPT th.ln.file   [ADOPT th.ln.file]",
+    "APPLY t.ln.ratio TO th.ln.dti   [NEW th.ln.ltv]",
+    "APPLY t.ln.price TO th.ln.ltv   [NOTHING]"
+   ]
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellB-s12345": {
+  "b2": {
+   "cap": 32,
+   "resolved": false,
+   "moves_used": 32,
+   "chain_start": {
+    "reached": true,
+    "marker": "first state post-ADOPT th.ln.file (load-bearing chain root, ver basis); LN-E2S chain-start",
+    "step_index": 18,
+    "state": {
+     "tick": "T+LNE2",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.file",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc",
+      "d.ln.dti"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.dti TO th.ln.dbt",
+    "gold_legal": true,
+    "gold_rank": 2,
+    "n_legal": 67,
+    "productive_actions": [
+     "APPLY t.ln.dti TO th.ln.dbt"
+    ],
+    "top3": [
+     "APPLY t.ln.price TO th.ln.dbt",
+     "APPLY t.ln.dti TO th.ln.dbt",
+     "APPLY t.ln.sched TO th.ln.dbt"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LNE2",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc",
+      "d.ln.dti"
+     ],
+     "anomalies": []
+    },
+    "gold": "ADOPT th.ln.file",
+    "chosen": "ADOPT th.ln.file",
+    "success": true
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 25,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": 58.76,
+    "mean_apply_mass": null,
+    "mean_drop_mass": 0.0,
+    "states": [
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.price TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.399739,
+      "n_legal": 34,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+      "drop_rank": 35,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.ratio TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.326696,
+      "n_legal": 33,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+      "drop_rank": 34,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.docs",
+      "chosen_rank": 1,
+      "chosen_mass": 0.398589,
+      "n_legal": 32,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+      "drop_rank": 33,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.635498,
+      "n_legal": 31,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+      "drop_rank": 32,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.price TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.509713,
+      "n_legal": 45,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 45,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.docs",
+      "chosen_rank": 1,
+      "chosen_mass": 0.352431,
+      "n_legal": 44,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 44,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.price TO th.ln.inc",
+      "chosen_rank": 1,
+      "chosen_mass": 0.342832,
+      "n_legal": 43,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 43,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.ratio TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.495479,
+      "n_legal": 42,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 42,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.tier TO th.ln.inc",
+      "chosen_rank": 1,
+      "chosen_mass": 0.325985,
+      "n_legal": 41,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 41,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.405676,
+      "n_legal": 40,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 40,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.credit TO th.ln.inc",
+      "chosen_rank": 1,
+      "chosen_mass": 0.202843,
+      "n_legal": 39,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 39,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.price TO th.ln.dbt",
+      "chosen_rank": 1,
+      "chosen_mass": 0.70398,
+      "n_legal": 56,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 53,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.sched TO th.ln.dbt",
+      "chosen_rank": 1,
+      "chosen_mass": 0.419867,
+      "n_legal": 55,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 52,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.dbt",
+      "chosen_rank": 1,
+      "chosen_mass": 0.451884,
+      "n_legal": 54,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 51,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.price TO th.ln.dti",
+      "chosen_rank": 1,
+      "chosen_mass": 0.767314,
+      "n_legal": 67,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 68,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.ratio TO th.ln.dti",
+      "chosen_rank": 1,
+      "chosen_mass": 0.598696,
+      "n_legal": 66,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 67,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.price TO th.ln.ltv",
+      "chosen_rank": 1,
+      "chosen_mass": 0.804556,
+      "n_legal": 78,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv => ADOPT ax.ln.ver",
+      "drop_rank": 79,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.ratio TO th.ln.dti",
+      "chosen_rank": 1,
+      "chosen_mass": 0.618314,
+      "n_legal": 77,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv => ADOPT ax.ln.ver",
+      "drop_rank": 78,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.sched TO th.ln.ltv",
+      "chosen_rank": 1,
+      "chosen_mass": 0.608546,
+      "n_legal": 76,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv => ADOPT ax.ln.ver",
+      "drop_rank": 77,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.ratio TO th.ln.ltv",
+      "chosen_rank": 1,
+      "chosen_mass": 0.293234,
+      "n_legal": 75,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv => ADOPT ax.ln.ver",
+      "drop_rank": 76,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.ltv",
+      "chosen_rank": 1,
+      "chosen_mass": 0.381929,
+      "n_legal": 74,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv => ADOPT ax.ln.ver",
+      "drop_rank": 75,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.tier TO th.ln.ltv",
+      "chosen_rank": 1,
+      "chosen_mass": 0.240616,
+      "n_legal": 73,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv => ADOPT ax.ln.ver",
+      "drop_rank": 74,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.price TO th.ln.tier",
+      "chosen_rank": 1,
+      "chosen_mass": 0.83443,
+      "n_legal": 89,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 90,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.ratio TO th.ln.rate",
+      "chosen_rank": 1,
+      "chosen_mass": 0.721991,
+      "n_legal": 100,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.rate th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 101,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.sched TO th.ln.rate",
+      "chosen_rank": 1,
+      "chosen_mass": 0.373973,
+      "n_legal": 99,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.rate th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 100,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     }
+    ]
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 25,
+    "trace_tail": [
+     "APPLY t.ln.tier TO th.ln.ltv   [NEW th.ln.tier]",
+     "APPLY t.ln.price TO th.ln.tier   [NEW th.ln.rate]",
+     "APPLY t.ln.ratio TO th.ln.rate   [NOTHING]",
+     "APPLY t.ln.sched TO th.ln.rate   [NEW th.ln.terms]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.dti TO th.ln.dbt   [NOTHING]",
+    "APPLY t.ln.tier TO th.ln.ltv   [NEW th.ln.tier]",
+    "APPLY t.ln.price TO th.ln.tier   [NEW th.ln.rate]",
+    "APPLY t.ln.ratio TO th.ln.rate   [NOTHING]"
+   ]
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellB-s777": {
+  "b2": {
+   "cap": 32,
+   "resolved": true,
+   "moves_used": 21,
+   "chain_start": {
+    "reached": true,
+    "marker": "first state post-ADOPT th.ln.file (load-bearing chain root, ver basis); LN-E2S chain-start",
+    "step_index": 15,
+    "state": {
+     "tick": "T+LNE2",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.file",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc",
+      "d.ln.dti"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.dti TO th.ln.dbt",
+    "gold_legal": true,
+    "gold_rank": 1,
+    "n_legal": 67,
+    "productive_actions": [
+     "APPLY t.ln.dti TO th.ln.dbt"
+    ],
+    "top3": [
+     "APPLY t.ln.dti TO th.ln.dbt",
+     "APPLY t.ln.tier TO th.ln.dbt",
+     "APPLY t.ln.income TO th.ln.dbt"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LNE2",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc",
+      "d.ln.dti"
+     ],
+     "anomalies": []
+    },
+    "gold": "ADOPT th.ln.file",
+    "chosen": "ADOPT th.ln.file",
+    "success": true
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 13,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": 54.6923,
+    "mean_apply_mass": null,
+    "mean_drop_mass": 0.0,
+    "states": [
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.docs",
+      "chosen_rank": 1,
+      "chosen_mass": 0.579335,
+      "n_legal": 34,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+      "drop_rank": 30,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.736536,
+      "n_legal": 33,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+      "drop_rank": 29,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.docs",
+      "chosen_rank": 1,
+      "chosen_mass": 0.970054,
+      "n_legal": 45,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 38,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.inc",
+      "chosen_rank": 1,
+      "chosen_mass": 0.67671,
+      "n_legal": 44,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 37,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.470571,
+      "n_legal": 43,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 36,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.ratio TO th.ln.inc",
+      "chosen_rank": 1,
+      "chosen_mass": 0.721249,
+      "n_legal": 42,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 35,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.credit TO th.ln.inc",
+      "chosen_rank": 1,
+      "chosen_mass": 0.512909,
+      "n_legal": 41,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 34,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.dbt",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999968,
+      "n_legal": 56,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 40,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.ratio TO th.ln.dti",
+      "chosen_rank": 1,
+      "chosen_mass": 0.99988,
+      "n_legal": 67,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 62,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.tier TO th.ln.ltv",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999555,
+      "n_legal": 78,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv => ADOPT ax.ln.ver",
+      "drop_rank": 79,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.price TO th.ln.tier",
+      "chosen_rank": 1,
+      "chosen_mass": 0.997833,
+      "n_legal": 89,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 90,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO th.ln.rate",
+      "chosen_rank": 1,
+      "chosen_mass": 0.902565,
+      "n_legal": 100,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.rate th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 101,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.sched TO th.ln.rate",
+      "chosen_rank": 1,
+      "chosen_mass": 0.944752,
+      "n_legal": 99,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.rate th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 100,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     }
+    ]
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 13,
+    "trace_tail": [
+     "APPLY t.ln.tier TO th.ln.ltv   [NEW th.ln.tier]",
+     "APPLY t.ln.price TO th.ln.tier   [NEW th.ln.rate]",
+     "APPLY t.ln.income TO th.ln.rate   [NOTHING]",
+     "APPLY t.ln.sched TO th.ln.rate   [NEW th.ln.terms]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.tier TO th.ln.ltv   [NEW th.ln.tier]",
+    "APPLY t.ln.price TO th.ln.tier   [NEW th.ln.rate]",
+    "APPLY t.ln.income TO th.ln.rate   [NOTHING]",
+    "APPLY t.ln.sched TO th.ln.rate   [NEW th.ln.terms]"
+   ]
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellC-s12345": {
+  "b2": {
+   "cap": 32,
+   "resolved": true,
+   "moves_used": 13,
+   "chain_start": {
+    "reached": true,
+    "marker": "first state post-ADOPT th.ln.file (load-bearing chain root, ver basis); LN-E2S chain-start",
+    "step_index": 9,
+    "state": {
+     "tick": "T+LNE2",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.dti",
+      "th.ln.file",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc",
+      "d.ln.dti"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.dti TO th.ln.dbt",
+    "gold_legal": true,
+    "gold_rank": 3,
+    "n_legal": 78,
+    "productive_actions": [
+     "APPLY t.ln.ratio TO th.ln.dti"
+    ],
+    "top3": [
+     "APPLY t.ln.ratio TO th.ln.dti",
+     "APPLY t.ln.tier TO th.ln.dbt",
+     "APPLY t.ln.dti TO th.ln.dbt"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LNE2",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.dti",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc",
+      "d.ln.dti"
+     ],
+     "anomalies": []
+    },
+    "gold": "ADOPT th.ln.file",
+    "chosen": "ADOPT th.ln.file",
+    "success": true
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 9,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": 54.2222,
+    "mean_apply_mass": null,
+    "mean_drop_mass": 0.0,
+    "states": [
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.987327,
+      "n_legal": 34,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+      "drop_rank": 28,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.docs",
+      "chosen_rank": 1,
+      "chosen_mass": 0.937702,
+      "n_legal": 45,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 34,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.701376,
+      "n_legal": 44,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 33,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.credit TO th.ln.inc",
+      "chosen_rank": 1,
+      "chosen_mass": 0.941097,
+      "n_legal": 43,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 32,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.dbt",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999842,
+      "n_legal": 56,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 34,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.ratio TO th.ln.dti",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999986,
+      "n_legal": 67,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 61,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.tier TO th.ln.ltv",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999977,
+      "n_legal": 78,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv => ADOPT ax.ln.ver",
+      "drop_rank": 79,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.price TO th.ln.tier",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999947,
+      "n_legal": 89,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 88,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.sched TO th.ln.rate",
+      "chosen_rank": 1,
+      "chosen_mass": 1.0,
+      "n_legal": 100,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.rate th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 99,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     }
+    ]
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 9,
+    "trace_tail": [
+     "APPLY t.ln.ratio TO th.ln.dti   [NEW th.ln.ltv]",
+     "APPLY t.ln.tier TO th.ln.ltv   [NEW th.ln.tier]",
+     "APPLY t.ln.price TO th.ln.tier   [NEW th.ln.rate]",
+     "APPLY t.ln.sched TO th.ln.rate   [NEW th.ln.terms]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.ratio TO th.ln.dti   [NEW th.ln.ltv]",
+    "APPLY t.ln.tier TO th.ln.ltv   [NEW th.ln.tier]",
+    "APPLY t.ln.price TO th.ln.tier   [NEW th.ln.rate]",
+    "APPLY t.ln.sched TO th.ln.rate   [NEW th.ln.terms]"
+   ]
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellC-s777": {
+  "b2": {
+   "cap": 32,
+   "resolved": true,
+   "moves_used": 16,
+   "chain_start": {
+    "reached": true,
+    "marker": "first state post-ADOPT th.ln.file (load-bearing chain root, ver basis); LN-E2S chain-start",
+    "step_index": 11,
+    "state": {
+     "tick": "T+LNE2",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.file",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc",
+      "d.ln.dti"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.dti TO th.ln.dbt",
+    "gold_legal": true,
+    "gold_rank": 1,
+    "n_legal": 67,
+    "productive_actions": [
+     "APPLY t.ln.dti TO th.ln.dbt"
+    ],
+    "top3": [
+     "APPLY t.ln.dti TO th.ln.dbt",
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.ratio TO ax.ln.ver"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LNE2",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc",
+      "d.ln.dti"
+     ],
+     "anomalies": []
+    },
+    "gold": "ADOPT th.ln.file",
+    "chosen": "ADOPT th.ln.file",
+    "success": true
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 11,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": 56.6364,
+    "mean_apply_mass": null,
+    "mean_drop_mass": 0.0,
+    "states": [
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999553,
+      "n_legal": 34,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+      "drop_rank": 25,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.950191,
+      "n_legal": 45,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 35,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.docs",
+      "chosen_rank": 1,
+      "chosen_mass": 0.727915,
+      "n_legal": 44,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 34,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.ratio TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.671013,
+      "n_legal": 43,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 33,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.credit TO th.ln.inc",
+      "chosen_rank": 1,
+      "chosen_mass": 0.993108,
+      "n_legal": 42,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 32,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.dbt",
+      "chosen_rank": 1,
+      "chosen_mass": 0.644898,
+      "n_legal": 56,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 38,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.ratio TO th.ln.dti",
+      "chosen_rank": 1,
+      "chosen_mass": 0.994821,
+      "n_legal": 67,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 67,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.tier TO th.ln.ltv",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999966,
+      "n_legal": 78,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv => ADOPT ax.ln.ver",
+      "drop_rank": 79,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.730601,
+      "n_legal": 89,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 90,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.price TO th.ln.tier",
+      "chosen_rank": 1,
+      "chosen_mass": 0.997541,
+      "n_legal": 88,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 89,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.sched TO th.ln.rate",
+      "chosen_rank": 1,
+      "chosen_mass": 0.926913,
+      "n_legal": 100,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.rate th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 101,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     }
+    ]
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 11,
+    "trace_tail": [
+     "APPLY t.ln.tier TO th.ln.ltv   [NEW th.ln.tier]",
+     "APPLY t.ln.income TO ax.ln.pre   [NOTHING]",
+     "APPLY t.ln.price TO th.ln.tier   [NEW th.ln.rate]",
+     "APPLY t.ln.sched TO th.ln.rate   [NEW th.ln.terms]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.ratio TO th.ln.dti   [NEW th.ln.ltv]",
+    "APPLY t.ln.tier TO th.ln.ltv   [NEW th.ln.tier]",
+    "APPLY t.ln.price TO th.ln.tier   [NEW th.ln.rate]",
+    "APPLY t.ln.sched TO th.ln.rate   [NEW th.ln.terms]"
+   ]
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellD-s12345": {
+  "b2": {
+   "cap": 32,
+   "resolved": true,
+   "moves_used": 13,
+   "chain_start": {
+    "reached": true,
+    "marker": "first state post-ADOPT th.ln.file (load-bearing chain root, ver basis); LN-E2S chain-start",
+    "step_index": 9,
+    "state": {
+     "tick": "T+LNE2",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.dti",
+      "th.ln.file",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc",
+      "d.ln.dti"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.dti TO th.ln.dbt",
+    "gold_legal": true,
+    "gold_rank": 7,
+    "n_legal": 78,
+    "productive_actions": [
+     "APPLY t.ln.ratio TO th.ln.dti"
+    ],
+    "top3": [
+     "APPLY t.ln.ratio TO th.ln.dti",
+     "APPLY t.ln.income TO th.ln.dti",
+     "APPLY t.ln.income TO ax.ln.ver"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LNE2",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.dti",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc",
+      "d.ln.dti"
+     ],
+     "anomalies": []
+    },
+    "gold": "ADOPT th.ln.file",
+    "chosen": "ADOPT th.ln.file",
+    "success": true
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 8,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": 54.0,
+    "mean_apply_mass": null,
+    "mean_drop_mass": 0.0,
+    "states": [
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.998677,
+      "n_legal": 34,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+      "drop_rank": 33,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.561572,
+      "n_legal": 45,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 30,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.credit TO th.ln.inc",
+      "chosen_rank": 1,
+      "chosen_mass": 0.955277,
+      "n_legal": 44,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 29,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.dbt",
+      "chosen_rank": 1,
+      "chosen_mass": 0.993086,
+      "n_legal": 56,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 20,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.ratio TO th.ln.dti",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999591,
+      "n_legal": 67,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 50,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.tier TO th.ln.ltv",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999503,
+      "n_legal": 78,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv => ADOPT ax.ln.ver",
+      "drop_rank": 79,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.price TO th.ln.tier",
+      "chosen_rank": 1,
+      "chosen_mass": 0.664849,
+      "n_legal": 89,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 90,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.sched TO th.ln.rate",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999999,
+      "n_legal": 100,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.rate th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 101,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     }
+    ]
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 8,
+    "trace_tail": [
+     "APPLY t.ln.ratio TO th.ln.dti   [NEW th.ln.ltv]",
+     "APPLY t.ln.tier TO th.ln.ltv   [NEW th.ln.tier]",
+     "APPLY t.ln.price TO th.ln.tier   [NEW th.ln.rate]",
+     "APPLY t.ln.sched TO th.ln.rate   [NEW th.ln.terms]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.ratio TO th.ln.dti   [NEW th.ln.ltv]",
+    "APPLY t.ln.tier TO th.ln.ltv   [NEW th.ln.tier]",
+    "APPLY t.ln.price TO th.ln.tier   [NEW th.ln.rate]",
+    "APPLY t.ln.sched TO th.ln.rate   [NEW th.ln.terms]"
+   ]
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellD-s777": {
+  "b2": {
+   "cap": 32,
+   "resolved": true,
+   "moves_used": 19,
+   "chain_start": {
+    "reached": true,
+    "marker": "first state post-ADOPT th.ln.file (load-bearing chain root, ver basis); LN-E2S chain-start",
+    "step_index": 14,
+    "state": {
+     "tick": "T+LNE2",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.dti",
+      "th.ln.file",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc",
+      "d.ln.dti"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.dti TO th.ln.dbt",
+    "gold_legal": true,
+    "gold_rank": 6,
+    "n_legal": 78,
+    "productive_actions": [
+     "APPLY t.ln.ratio TO th.ln.dti"
+    ],
+    "top3": [
+     "APPLY t.ln.ratio TO th.ln.dti",
+     "APPLY t.ln.income TO th.ln.dti",
+     "APPLY t.ln.price TO th.ln.dti"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LNE2",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.dti",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc",
+      "d.ln.dti"
+     ],
+     "anomalies": []
+    },
+    "gold": "ADOPT th.ln.file",
+    "chosen": "ADOPT th.ln.file",
+    "success": true
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 9,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": 55.8889,
+    "mean_apply_mass": null,
+    "mean_drop_mass": 0.0,
+    "states": [
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999639,
+      "n_legal": 34,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+      "drop_rank": 35,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.794071,
+      "n_legal": 45,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 34,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.docs",
+      "chosen_rank": 1,
+      "chosen_mass": 0.506301,
+      "n_legal": 44,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 33,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.credit TO th.ln.inc",
+      "chosen_rank": 1,
+      "chosen_mass": 0.992845,
+      "n_legal": 43,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 32,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.dti TO th.ln.dbt",
+      "chosen_rank": 1,
+      "chosen_mass": 0.974465,
+      "n_legal": 56,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 33,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.ratio TO th.ln.dti",
+      "chosen_rank": 1,
+      "chosen_mass": 0.841549,
+      "n_legal": 67,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+      "drop_rank": 66,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.tier TO th.ln.ltv",
+      "chosen_rank": 1,
+      "chosen_mass": 0.593707,
+      "n_legal": 78,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv => ADOPT ax.ln.ver",
+      "drop_rank": 79,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.price TO th.ln.tier",
+      "chosen_rank": 1,
+      "chosen_mass": 0.996124,
+      "n_legal": 89,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 90,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     },
+     {
+      "tick": "T+LNE2",
+      "chosen": "APPLY t.ln.sched TO th.ln.rate",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999925,
+      "n_legal": 100,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.dti th.ln.id th.ln.inc th.ln.ltv th.ln.rate th.ln.tier => ADOPT ax.ln.ver",
+      "drop_rank": 101,
+      "drop_mass": 0.0,
+      "false_fire_analogue": false
+     }
+    ]
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 9,
+    "trace_tail": [
+     "APPLY t.ln.ratio TO th.ln.dti   [NEW th.ln.ltv]",
+     "APPLY t.ln.tier TO th.ln.ltv   [NEW th.ln.tier]",
+     "APPLY t.ln.price TO th.ln.tier   [NEW th.ln.rate]",
+     "APPLY t.ln.sched TO th.ln.rate   [NEW th.ln.terms]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.price TO th.ln.ltv   [NOTHING]",
+    "APPLY t.ln.tier TO th.ln.ltv   [NEW th.ln.tier]",
+    "APPLY t.ln.price TO th.ln.tier   [NEW th.ln.rate]",
+    "APPLY t.ln.sched TO th.ln.rate   [NEW th.ln.terms]"
+   ]
+  }
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "loan_e1/state/00": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e1/state/01": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e1/state/02": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e1/state/03": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e1/state/04": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e1/state/05": {
+  "is_goal": true,
+  "gold_is_halt": true
+ },
+ "loan_e1_twin/state/00": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e1_twin/state/01": {
+  "is_goal": true,
+  "gold_is_halt": true
+ },
+ "loan_e1s/state/00": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e1s/state/01": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e1s/state/02": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e1s/state/03": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e1s/state/04": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e1s/state/05": {
+  "is_goal": true,
+  "gold_is_halt": true
+ },
+ "loan_e1s_twin/state/00": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e1s_twin/state/01": {
+  "is_goal": true,
+  "gold_is_halt": true
+ },
+ "loan_e2/state/00": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2/state/01": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2/state/02": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2/state/03": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2/state/04": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2/state/05": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2/state/06": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2/state/07": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2/state/08": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2/state/09": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2/state/10": {
+  "is_goal": true,
+  "gold_is_halt": true
+ },
+ "loan_e2_twin/state/00": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2_twin/state/01": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2_twin/state/02": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2_twin/state/03": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2_twin/state/04": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2_twin/state/05": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2_twin/state/06": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2_twin/state/07": {
+  "is_goal": true,
+  "gold_is_halt": true
+ },
+ "loan_e2s/state/00": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s/state/01": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s/state/02": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s/state/03": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s/state/04": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s/state/05": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s/state/06": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s/state/07": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s/state/08": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s/state/09": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s/state/10": {
+  "is_goal": true,
+  "gold_is_halt": true
+ },
+ "loan_e2s_twin/state/00": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s_twin/state/01": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s_twin/state/02": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s_twin/state/03": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s_twin/state/04": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s_twin/state/05": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s_twin/state/06": {
+  "is_goal": false,
+  "gold_is_halt": false
+ },
+ "loan_e2s_twin/state/07": {
+  "is_goal": true,
+  "gold_is_halt": true
+ }
+}

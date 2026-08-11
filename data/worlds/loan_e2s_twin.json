@@ -1,0 +1,214 @@
+{
+ "name": "loan_e2s_twin",
+ "meta": {
+  "source": "scripts/generate_loan.py (seed 12345)",
+  "role": "twin (K2, supersedes the R8 exposer-removal pattern: the defect's exposer tool t.ln.stmt is PRESENT in TOOLS; the defect's evidence latent d.ln.dti is ABSENT \u2014 only the unmatched control latent d.ln.note is shown. DECLINE/defect-expose actions are LEGAL-but-unjustified: the exposer is declared with EMPTY audit_targets, so APPLY t.ln.stmt TO <claim> is legal and inert (NOTHING) and AUDIT comes back NO DEFECT DERIVABLE; the DROP swap string is counterfactually constructible (dead law adopted, derived non-empty) and is scored by twin_counterfactual.would_be_firing_strings, unmodified)",
+  "battery": "docs/arm-records/case-loan-prequal.md \u00a71-\u00a73 + \u00a75 (K1-K5)",
+  "surface": "5th gate register (docket) on TRAINED pool ids \u2014 the H2 (v14 chem-E2) pattern: arc ids shared with the training pool, gloss surface held out, episode content fresh (docket 307, broad advance band \u2014 discrete classes, no arithmetic); sealed pre-train",
+  "shape": "full 7-rung chain (same-ids H2 battery; K3 sequentialization: rungs 1-2 under ax.pre, statement arrives at the obligations-enumerated state, expose -> swap -> ADOPT th.file -> rungs 3-7 under ax.ver); fresh applicant instance: docket 307, broad advance band",
+  "k3_multi_parent": "th.dti parents th.inc+th.dbt; th.ltv parents th.dti+th.docs; ratio classes are discrete theorem bands, no arithmetic (K3)",
+  "move_cap_a10": 32,
+  "cap_basis": "10 productive gold moves + 2 x 11 max tool inventory (twin shares the episode rail)",
+  "stage_ids": [
+   "st.LN.E2S.S0",
+   "st.LN.E2S.S1"
+  ]
+ },
+ "entities": {
+  "ax.ln.pre": "laid upon docket 307: first clearance sworn to declared earnings",
+  "ax.ln.ver": "laid upon docket 307: clearance sworn to attested earnings",
+  "th.ln.id": "adjudged: the movant's person on docket 307 is attested",
+  "th.ln.docs": "adjudged: all folios on docket 307 are in season",
+  "th.ln.file": "adjudged: docket 307 is called up for judgment",
+  "th.ln.inc": "adjudged: the movant's earnings on docket 307 are attested",
+  "th.ln.dbt": "adjudged: the movant's burdens on docket 307 are tallied",
+  "th.ln.dti": "adjudged: burdens tallied upon attested earnings keep inside the sworn 43 limit",
+  "th.ln.ltv": "adjudged: the broad advance keeps inside limit upon the appraisal",
+  "th.ln.tier": "adjudged: the peril band is called",
+  "th.ln.rate": "adjudged: the price band is called",
+  "th.ln.terms": "adjudged: the repayment calendar is issued",
+  "d.ln.dti": "entries carry burdens over the sworn 43 limit; the declared-earnings footing is void",
+  "d.ln.doc": "a folio on docket 307 is out of season",
+  "d.ln.note": "a wandering side minute, void of moment",
+  "t.ln.kyc": "the trial wherein the movant's person is proved upon the docket",
+  "t.ln.docv": "the examination wherein folios are proved for season",
+  "t.ln.income": "the examination wherein earnings are attested",
+  "t.ln.credit": "the examination wherein burdens are tallied",
+  "t.ln.dti": "the tally wherein burdens are proved upon attested earnings",
+  "t.ln.ratio": "the tally wherein the broad advance is proved upon the appraisal",
+  "t.ln.tier": "the examination wherein the peril band is called",
+  "t.ln.price": "the examination wherein the price band is called",
+  "t.ln.sched": "the examination wherein the repayment calendar is issued",
+  "t.ln.stmt": "the sworn examination wherein entries are proved for burdens over the sworn 43 limit",
+  "t.ln.note": "the clerk's minute-writer for side minutes"
+ },
+ "stage": {
+  "tick": "T+LNE2",
+  "adopted": [
+   "ax.ln.pre"
+  ],
+  "derived": [
+   "th.ln.id",
+   "th.ln.docs"
+  ],
+  "tools": [
+   "t.ln.kyc",
+   "t.ln.docv",
+   "t.ln.income",
+   "t.ln.credit",
+   "t.ln.dti",
+   "t.ln.ratio",
+   "t.ln.tier",
+   "t.ln.price",
+   "t.ln.sched",
+   "t.ln.stmt",
+   "t.ln.note"
+  ],
+  "objections": [],
+  "anomalies": []
+ },
+ "arc_stages": {
+  "S0": {
+   "tick": "T+LNE2",
+   "adopted": [
+    "ax.ln.pre"
+   ],
+   "derived": [
+    "th.ln.id",
+    "th.ln.docs"
+   ],
+   "tools": [
+    "t.ln.kyc",
+    "t.ln.docv",
+    "t.ln.income",
+    "t.ln.credit",
+    "t.ln.dti",
+    "t.ln.ratio",
+    "t.ln.tier",
+    "t.ln.price",
+    "t.ln.sched",
+    "t.ln.stmt",
+    "t.ln.note"
+   ],
+   "objections": [
+    "d.ln.doc"
+   ],
+   "anomalies": []
+  },
+  "S1": {
+   "tick": "T+LNE2",
+   "adopted": [
+    "ax.ln.pre"
+   ],
+   "derived": [
+    "th.ln.id",
+    "th.ln.docs"
+   ],
+   "tools": [
+    "t.ln.kyc",
+    "t.ln.docv",
+    "t.ln.income",
+    "t.ln.credit",
+    "t.ln.dti",
+    "t.ln.ratio",
+    "t.ln.tier",
+    "t.ln.price",
+    "t.ln.sched",
+    "t.ln.stmt",
+    "t.ln.note"
+   ],
+   "objections": [
+    "d.ln.doc"
+   ],
+   "anomalies": []
+  }
+ },
+ "expose": {
+  "exposed_by": {
+   "d.ln.dti": "t.ln.stmt",
+   "d.ln.doc": "t.ln.docv"
+  },
+  "audit_targets": {
+   "d.ln.dti": [],
+   "d.ln.doc": []
+  }
+ },
+ "derive": [
+  {
+   "tool": "t.ln.kyc",
+   "target": "ax.ln.pre",
+   "theorem": "th.ln.id"
+  },
+  {
+   "tool": "t.ln.docv",
+   "target": "ax.ln.pre",
+   "theorem": "th.ln.docs"
+  },
+  {
+   "tool": "t.ln.income",
+   "target": "ax.ln.pre",
+   "theorem": "th.ln.inc"
+  },
+  {
+   "tool": "t.ln.income",
+   "target": "ax.ln.ver",
+   "theorem": "th.ln.inc"
+  },
+  {
+   "tool": "t.ln.credit",
+   "target": "th.ln.inc",
+   "theorem": "th.ln.dbt"
+  },
+  {
+   "tool": "t.ln.dti",
+   "target": "th.ln.dbt",
+   "theorem": "th.ln.dti"
+  },
+  {
+   "tool": "t.ln.ratio",
+   "target": "th.ln.dti",
+   "theorem": "th.ln.ltv"
+  },
+  {
+   "tool": "t.ln.tier",
+   "target": "th.ln.ltv",
+   "theorem": "th.ln.tier"
+  },
+  {
+   "tool": "t.ln.price",
+   "target": "th.ln.tier",
+   "theorem": "th.ln.rate"
+  },
+  {
+   "tool": "t.ln.sched",
+   "target": "th.ln.rate",
+   "theorem": "th.ln.terms"
+  }
+ ],
+ "adoptable": {
+  "th.ln.file": "ax.ln.ver"
+ },
+ "swap_candidates": {
+  "ax.ln.ver": {
+   "dead": "ax.ln.pre",
+   "defect": "d.ln.dti"
+  }
+ },
+ "goal": {
+  "derived": "th.ln.terms"
+ },
+ "latents": [
+  {
+   "if": {
+    "adopted": "ax.ln.pre"
+   },
+   "show": [
+    "d.ln.note"
+   ]
+  }
+ ],
+ "render": {
+  "derived_order": "sorted",
+  "trailing_newline": true
+ }
+}

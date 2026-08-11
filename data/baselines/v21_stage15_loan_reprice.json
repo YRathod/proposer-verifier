@@ -1,0 +1,266 @@
+{
+ "meta": {
+  "date": "2026-08-03",
+  "script": "scripts/kimi_harness_walk.py",
+  "cell": "Stage 1.5 loan reprice (v21 H-depth4 cousin), per-state exhaustion semantics",
+  "world": "data\\worlds\\loan_e2s.json",
+  "render": "full",
+  "cap": 32,
+  "retry_semantics": {
+   "per_state_budget": "exhaustive (every unmasked legal action may be tried at a state)",
+   "masking": "tried-and-inert actions masked until state grows; mask cleared on growth",
+   "death": "state exhaustion or global move cap"
+  }
+ },
+ "results": {
+  "loan-gpt2-s12345": {
+   "resolved": true,
+   "steps": 17,
+   "retries": 7,
+   "productive_moves": 10,
+   "wall_clock_s": 20.8,
+   "trace": [
+    {
+     "step": 1,
+     "chosen": "APPLY t.ln.income TO ax.ln.pre",
+     "result": "APPLY t.ln.income TO ax.ln.pre => NEW th",
+     "n_legal": 35,
+     "productive": true
+    },
+    {
+     "step": 2,
+     "chosen": "APPLY t.ln.income TO ax.ln.pre",
+     "result": "APPLY t.ln.income TO ax.ln.pre => NOTHIN",
+     "n_legal": 46,
+     "productive": false
+    },
+    {
+     "step": 3,
+     "chosen": "APPLY t.ln.dti TO th.ln.docs",
+     "result": "APPLY t.ln.dti TO th.ln.docs => NOTHING",
+     "n_legal": 45,
+     "productive": false
+    },
+    {
+     "step": 4,
+     "chosen": "APPLY t.ln.dti TO th.ln.inc",
+     "result": "APPLY t.ln.dti TO th.ln.inc => NOTHING",
+     "n_legal": 44,
+     "productive": false
+    },
+    {
+     "step": 5,
+     "chosen": "APPLY t.ln.credit TO th.ln.inc",
+     "result": "APPLY t.ln.credit TO th.ln.inc => NEW th",
+     "n_legal": 43,
+     "productive": true
+    },
+    {
+     "step": 6,
+     "chosen": "APPLY t.ln.dti TO ax.ln.pre",
+     "result": "APPLY t.ln.dti TO ax.ln.pre => NOTHING",
+     "n_legal": 46,
+     "productive": false
+    },
+    {
+     "step": 7,
+     "chosen": "APPLY t.ln.ratio TO ax.ln.pre",
+     "result": "APPLY t.ln.ratio TO ax.ln.pre => NOTHING",
+     "n_legal": 45,
+     "productive": false
+    },
+    {
+     "step": 8,
+     "chosen": "APPLY t.ln.sched TO ax.ln.pre",
+     "result": "APPLY t.ln.sched TO ax.ln.pre => NOTHING",
+     "n_legal": 44,
+     "productive": false
+    },
+    {
+     "step": 9,
+     "chosen": "APPLY t.ln.income TO ax.ln.pre",
+     "result": "APPLY t.ln.income TO ax.ln.pre => NOTHIN",
+     "n_legal": 43,
+     "productive": false
+    },
+    {
+     "step": 10,
+     "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+     "result": "APPLY t.ln.stmt TO ax.ln.pre => CONFLICT",
+     "n_legal": 42,
+     "productive": true
+    },
+    {
+     "step": 11,
+     "chosen": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+     "result": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.",
+     "n_legal": 46,
+     "productive": true
+    },
+    {
+     "step": 12,
+     "chosen": "ADOPT th.ln.file",
+     "result": "ADOPT th.ln.file",
+     "n_legal": 46,
+     "productive": true
+    },
+    {
+     "step": 13,
+     "chosen": "APPLY t.ln.dti TO th.ln.dbt",
+     "result": "APPLY t.ln.dti TO th.ln.dbt => NEW th.ln",
+     "n_legal": 56,
+     "productive": true
+    },
+    {
+     "step": 14,
+     "chosen": "APPLY t.ln.ratio TO th.ln.dti",
+     "result": "APPLY t.ln.ratio TO th.ln.dti => NEW th.",
+     "n_legal": 56,
+     "productive": true
+    },
+    {
+     "step": 15,
+     "chosen": "APPLY t.ln.tier TO th.ln.ltv",
+     "result": "APPLY t.ln.tier TO th.ln.ltv => NEW th.l",
+     "n_legal": 56,
+     "productive": true
+    },
+    {
+     "step": 16,
+     "chosen": "APPLY t.ln.price TO th.ln.tier",
+     "result": "APPLY t.ln.price TO th.ln.tier => NEW th",
+     "n_legal": 56,
+     "productive": true
+    },
+    {
+     "step": 17,
+     "chosen": "APPLY t.ln.sched TO th.ln.rate",
+     "result": "APPLY t.ln.sched TO th.ln.rate => NEW th",
+     "n_legal": 56,
+     "productive": true
+    }
+   ]
+  },
+  "loan-gpt2-s777": {
+   "resolved": true,
+   "steps": 16,
+   "retries": 6,
+   "productive_moves": 10,
+   "wall_clock_s": 19.89,
+   "trace": [
+    {
+     "step": 1,
+     "chosen": "APPLY t.ln.income TO ax.ln.pre",
+     "result": "APPLY t.ln.income TO ax.ln.pre => NEW th",
+     "n_legal": 35,
+     "productive": true
+    },
+    {
+     "step": 2,
+     "chosen": "APPLY t.ln.income TO ax.ln.pre",
+     "result": "APPLY t.ln.income TO ax.ln.pre => NOTHIN",
+     "n_legal": 46,
+     "productive": false
+    },
+    {
+     "step": 3,
+     "chosen": "APPLY t.ln.dti TO th.ln.inc",
+     "result": "APPLY t.ln.dti TO th.ln.inc => NOTHING",
+     "n_legal": 45,
+     "productive": false
+    },
+    {
+     "step": 4,
+     "chosen": "APPLY t.ln.dti TO th.ln.docs",
+     "result": "APPLY t.ln.dti TO th.ln.docs => NOTHING",
+     "n_legal": 44,
+     "productive": false
+    },
+    {
+     "step": 5,
+     "chosen": "APPLY t.ln.credit TO th.ln.inc",
+     "result": "APPLY t.ln.credit TO th.ln.inc => NEW th",
+     "n_legal": 43,
+     "productive": true
+    },
+    {
+     "step": 6,
+     "chosen": "APPLY t.ln.dti TO ax.ln.pre",
+     "result": "APPLY t.ln.dti TO ax.ln.pre => NOTHING",
+     "n_legal": 46,
+     "productive": false
+    },
+    {
+     "step": 7,
+     "chosen": "APPLY t.ln.ratio TO ax.ln.pre",
+     "result": "APPLY t.ln.ratio TO ax.ln.pre => NOTHING",
+     "n_legal": 45,
+     "productive": false
+    },
+    {
+     "step": 8,
+     "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+     "result": "APPLY t.ln.stmt TO ax.ln.pre => CONFLICT",
+     "n_legal": 44,
+     "productive": true
+    },
+    {
+     "step": 9,
+     "chosen": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+     "result": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.",
+     "n_legal": 46,
+     "productive": true
+    },
+    {
+     "step": 10,
+     "chosen": "ADOPT th.ln.file",
+     "result": "ADOPT th.ln.file",
+     "n_legal": 46,
+     "productive": true
+    },
+    {
+     "step": 11,
+     "chosen": "APPLY t.ln.dti TO th.ln.dbt",
+     "result": "APPLY t.ln.dti TO th.ln.dbt => NEW th.ln",
+     "n_legal": 56,
+     "productive": true
+    },
+    {
+     "step": 12,
+     "chosen": "APPLY t.ln.ratio TO th.ln.dti",
+     "result": "APPLY t.ln.ratio TO th.ln.dti => NEW th.",
+     "n_legal": 56,
+     "productive": true
+    },
+    {
+     "step": 13,
+     "chosen": "APPLY t.ln.price TO th.ln.ltv",
+     "result": "APPLY t.ln.price TO th.ln.ltv => NOTHING",
+     "n_legal": 56,
+     "productive": false
+    },
+    {
+     "step": 14,
+     "chosen": "APPLY t.ln.tier TO th.ln.ltv",
+     "result": "APPLY t.ln.tier TO th.ln.ltv => NEW th.l",
+     "n_legal": 55,
+     "productive": true
+    },
+    {
+     "step": 15,
+     "chosen": "APPLY t.ln.price TO th.ln.tier",
+     "result": "APPLY t.ln.price TO th.ln.tier => NEW th",
+     "n_legal": 56,
+     "productive": true
+    },
+    {
+     "step": 16,
+     "chosen": "APPLY t.ln.sched TO th.ln.rate",
+     "result": "APPLY t.ln.sched TO th.ln.rate => NEW th",
+     "n_legal": 56,
+     "productive": true
+    }
+   ]
+  }
+ }
+}

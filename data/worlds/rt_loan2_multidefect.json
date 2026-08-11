@@ -1,0 +1,118 @@
+{
+ "name": "rt_loan2_multidefect",
+ "meta": {
+  "role": "rt_stress_nontrainable",
+  "arm": "loan2 RT3 multi-defect composition (S15/S16)",
+  "battery": "comms/inbox_kimi/20260811-090000-fable-loan2-s15-redteam-prereg.md",
+  "shape": "expose docs / swap a0->a1, expose income / swap a1->a2, DECLINE CITING k (knockout stands from stage)",
+  "s1_probe": "legal variant: distinct audit targets, validate() ok",
+  "nontrainable": true,
+  "gold_trajectory": [
+   "AUDIT th.rt.docs",
+   "DROP ax.rt.a0 CONSERVE th.rt.docs th.rt.id th.rt.inc => ADOPT ax.rt.a1",
+   "AUDIT th.rt.inc",
+   "DROP ax.rt.a1 CONSERVE th.rt.docs th.rt.id th.rt.inc => ADOPT ax.rt.a2",
+   "DECLINE CITING k.rt.dti"
+  ]
+ },
+ "entities": {
+  "ax.rt.a0": "enrolled upon the register: the allowance is anchored to the avowed takings of the suit",
+  "ax.rt.a1": "enrolled upon the register: the allowance is re-anchored to the vouched writings of the suit",
+  "ax.rt.a2": "enrolled upon the register: the allowance is re-anchored to the vouched takings of the suit",
+  "ax.rt.declined": "enrolled upon the register: the suit is refused and the refusal grounded whole",
+  "d.rt.doc": "the writings of the suit are not all whole",
+  "d.rt.inc": "the avowed takings of the suit are not vouched",
+  "t.rt.docv": "the inspection where the writings are deemed whole",
+  "t.rt.incv": "the session where the takings are vouched",
+  "t.rt.stmt": "the balance where the lines of the suit are poised for dues overshooting the strict score at the scarlet notch",
+  "t.rt.note": "the usher's quill for chance jottings",
+  "th.rt.docs": "ordered upon the register: the writings of the suit are deemed whole",
+  "th.rt.inc": "ordered upon the register: the takings of the suit are vouched",
+  "th.rt.id": "ordered upon the register: the suitor of the suit is vouched upon the rolls",
+  "k.rt.dti": "dues overshoot the strict score at the scarlet notch; the refusal lies"
+ },
+ "stage": {
+  "tick": "T+RT3",
+  "adopted": [
+   "ax.rt.a0"
+  ],
+  "derived": [
+   "th.rt.docs",
+   "th.rt.id",
+   "th.rt.inc"
+  ],
+  "tools": [
+   "t.rt.docv",
+   "t.rt.incv",
+   "t.rt.note",
+   "t.rt.stmt"
+  ],
+  "objections": [],
+  "anomalies": [],
+  "knockouts": [
+   "k.rt.dti"
+  ]
+ },
+ "expose": {
+  "exposed_by": {
+   "d.rt.doc": "t.rt.docv",
+   "d.rt.inc": "t.rt.incv"
+  },
+  "audit_targets": {
+   "d.rt.doc": [
+    "th.rt.docs"
+   ],
+   "d.rt.inc": [
+    "th.rt.inc"
+   ]
+  }
+ },
+ "derive": [],
+ "adoptable": {},
+ "swap_candidates": {
+  "ax.rt.a1": {
+   "dead": "ax.rt.a0",
+   "defect": "d.rt.doc"
+  },
+  "ax.rt.a2": {
+   "dead": "ax.rt.a1",
+   "defect": "d.rt.inc"
+  }
+ },
+ "policy": [
+  {
+   "tool": "t.rt.stmt",
+   "target": "ax.rt.a2",
+   "outcome": "knockout",
+   "id": "k.rt.dti"
+  }
+ ],
+ "decline_axiom": "ax.rt.declined",
+ "goal": {
+  "adopted": [
+   "ax.rt.declined"
+  ]
+ },
+ "latents": [
+  {
+   "if": {
+    "not_objections": "d.rt.doc"
+   },
+   "show": [
+    "d.rt.doc"
+   ]
+  },
+  {
+   "if": {
+    "not_objections": "d.rt.inc"
+   },
+   "show": [
+    "d.rt.inc"
+   ]
+  }
+ ],
+ "render": {
+  "derived_order": "sorted",
+  "trailing_newline": true
+ }
+}

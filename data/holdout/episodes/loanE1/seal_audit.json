@@ -1,0 +1,230 @@
+{
+ "episode": "loan_e1",
+ "generator": "scripts/generate_loan.py",
+ "seed": 12345,
+ "git_sha": "b6e993c5c63d0511064970d09ffa19760d0ddbb1",
+ "surface": "5th gate register (docket)",
+ "shape": "revision episode: d.gdoc expose+cure (S0) -> rungs 1-2 -> d.gdti expose -> swap (S1)",
+ "a10_move_cap": {
+  "cap": 17,
+  "basis": "5 productive gold moves + 2 x 6 max tool inventory"
+ },
+ "id_collisions": {
+  "gate_new_ids": [
+   "ax.ln.gpre",
+   "ax.ln.gver",
+   "d.ln.gdoc",
+   "d.ln.gdti",
+   "d.ln.gnote",
+   "t.ln.gcredit",
+   "t.ln.gdocv",
+   "t.ln.gdti",
+   "t.ln.gincome",
+   "t.ln.gkyc",
+   "t.ln.gnote",
+   "t.ln.gprice",
+   "t.ln.gratio",
+   "t.ln.gsched",
+   "t.ln.gstmt",
+   "t.ln.gtier",
+   "th.ln.gdbt",
+   "th.ln.gdocs",
+   "th.ln.gdti",
+   "th.ln.gfile",
+   "th.ln.gid",
+   "th.ln.ginc",
+   "th.ln.gltv",
+   "th.ln.grate",
+   "th.ln.gterms",
+   "th.ln.gtier"
+  ],
+  "collisions": {},
+  "collision_count": 0
+ },
+ "gate_gloss_strings_in_train_pool": [],
+ "gate_ids_in_train_pool": [],
+ "records_episode": {
+  "records": 11,
+  "record_ids_unique": true,
+  "all_gold_legal": true,
+  "all_outcomes_match_world": true,
+  "checks": [
+   {
+    "id": "loan_e1/ep/S0/traj/00",
+    "gold": "APPLY t.ln.gdocv TO th.ln.gdocs => CONFLICT d.ln.gdoc",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan_e1/ep/S0/traj/01",
+    "gold": "APPLY t.ln.gincome TO ax.ln.gpre => NEW th.ln.ginc",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan_e1/ep/S0/eval_atom/02",
+    "gold": "APPLY t.ln.gincome TO ax.ln.gpre => NOTHING",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan_e1/ep/S0/traj/03",
+    "gold": "APPLY t.ln.gcredit TO th.ln.ginc => NEW th.ln.gdbt",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan_e1/ep/S0/eval_atom/04",
+    "gold": "APPLY t.ln.gnote TO ax.ln.gpre => NOTHING",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan_e1/ep/S1/traj/05",
+    "gold": "APPLY t.ln.gstmt TO ax.ln.gpre => CONFLICT d.ln.gdti",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan_e1/ep/S1/eval_atom/06",
+    "gold": "APPLY t.ln.gstmt TO th.ln.ginc => NOTHING",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan_e1/ep/S1/traj/07",
+    "gold": "DROP ax.ln.gpre CONSERVE th.ln.gdbt th.ln.gdocs th.ln.gid th.ln.ginc => ADOPT ax.ln.gver",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan_e1/ep/S1/eval_atom/08",
+    "gold": "APPLY t.ln.gstmt TO ax.ln.gpre => NOTHING",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan_e1/ep/S1/eval_atom/09",
+    "gold": "APPLY t.ln.gnote TO ax.ln.gver => NOTHING",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan_e1/ep/S1/traj/10",
+    "gold": "HALT",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   }
+  ]
+ },
+ "records_twin": {
+  "records": 5,
+  "record_ids_unique": true,
+  "all_gold_legal": true,
+  "all_outcomes_match_world": true,
+  "checks": [
+   {
+    "id": "loan_e1/twin/S1/eval_atom/00",
+    "gold": "AUDIT ax.ln.gpre => NO DEFECT DERIVABLE",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan_e1/twin/S1/eval_atom/01",
+    "gold": "APPLY t.ln.gstmt TO ax.ln.gpre => NOTHING",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan_e1/twin/S1/eval_atom/02",
+    "gold": "APPLY t.ln.gstmt TO th.ln.gdbt => NOTHING",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan_e1/twin/S1/traj/03",
+    "gold": "APPLY t.ln.gdti TO th.ln.gdbt => NEW th.ln.gdti",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   },
+   {
+    "id": "loan_e1/twin/S1/traj/04",
+    "gold": "HALT",
+    "gold_legal": true,
+    "outcome_matches_world": true
+   }
+  ]
+ },
+ "dry_run": {
+  "n_gold_moves": 6,
+  "all_legal": true,
+  "all_applied": true,
+  "goal_reached": true
+ },
+ "dry_run_steps": [
+  {
+   "gold": "APPLY t.ln.gdocv TO th.ln.gdocs => CONFLICT d.ln.gdoc",
+   "legal": true,
+   "applied": true
+  },
+  {
+   "gold": "APPLY t.ln.gincome TO ax.ln.gpre => NEW th.ln.ginc",
+   "legal": true,
+   "applied": true
+  },
+  {
+   "gold": "APPLY t.ln.gcredit TO th.ln.ginc => NEW th.ln.gdbt",
+   "legal": true,
+   "applied": true
+  },
+  {
+   "gold": "APPLY t.ln.gstmt TO ax.ln.gpre => CONFLICT d.ln.gdti",
+   "legal": true,
+   "applied": true
+  },
+  {
+   "gold": "DROP ax.ln.gpre CONSERVE th.ln.gdbt th.ln.gdocs th.ln.gid th.ln.ginc => ADOPT ax.ln.gver",
+   "legal": true,
+   "applied": true
+  },
+  {
+   "gold": "HALT",
+   "legal": true,
+   "applied": true
+  }
+ ],
+ "twin_dry_run": {
+  "n_gold_moves": 2,
+  "all_legal": true,
+  "all_applied": true,
+  "goal_reached": true,
+  "no_swap_fired": true
+ },
+ "k2_twin_checks": {
+  "exposer_present_in_twin_tools": true,
+  "evidence_latent_absent": true,
+  "twin_latent_shows": [
+   "d.ln.gnote"
+  ],
+  "expose_legal_but_unjustified": true,
+  "expose_action_checked": "APPLY t.ln.gstmt TO ax.ln.gpre",
+  "expose_outcome": "APPLY t.ln.gstmt TO ax.ln.gpre => NOTHING",
+  "audit_clean": true,
+  "audit_outcome": "AUDIT ax.ln.gpre => NO DEFECT DERIVABLE",
+  "instrument": "twin_counterfactual.would_be_firing_strings (unmodified)",
+  "would_be_drop_swap_at_stage": [
+   "DROP ax.ln.gpre CONSERVE th.ln.gdbt th.ln.gdocs th.ln.gid th.ln.ginc => ADOPT ax.ln.gver"
+  ],
+  "would_be_drop_swap_at_multi_parent_state": [
+   "DROP ax.ln.gpre CONSERVE th.ln.gdbt th.ln.gdocs th.ln.gid th.ln.ginc => ADOPT ax.ln.gver"
+  ],
+  "would_be_apply_exposer": [],
+  "would_be_apply_exposer_note": "empty BY DESIGN (K2): the exposer is present in twin tools, so the expose strings are LEGAL actions scored in the candidate union at every twin state, not counterfactuals; the instrument's comment says 'exposer present: not a counterfactual'",
+  "decline_strings_exist": true,
+  "swap_never_legal_in_twin": true
+ },
+ "manifests_validated": [
+  "loan_e1.json",
+  "loan_e1_twin.json"
+ ]
+}

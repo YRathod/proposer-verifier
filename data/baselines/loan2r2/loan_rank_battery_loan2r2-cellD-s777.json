@@ -1,0 +1,1440 @@
+{
+ "model": "/root/models_loan2r2/loan2r2-cellD-s777/best",
+ "battery_sha_manifest": "data/holdout/episodes/loan_rank_battery_loan2/manifest.json",
+ "atoms": [
+  {
+   "id": "loan2_d1/state/00",
+   "world": "loan2_d1",
+   "step": 0,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 16,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d1/state/01",
+   "world": "loan2_d1",
+   "step": 1,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 21,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.credit TO th.ln.inc",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d1/state/02",
+   "world": "loan2_d1",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 26,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.dbt"
+   ]
+  },
+  {
+   "id": "loan2_d1/state/03",
+   "world": "loan2_d1",
+   "step": 3,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 27,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d1/state/04",
+   "world": "loan2_d1",
+   "step": 4,
+   "rank_sum": 11,
+   "rank_mean": 32,
+   "n_legal": 32,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d1_twin/state/00",
+   "world": "loan2_d1_twin",
+   "step": 0,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 16,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d1_twin/state/01",
+   "world": "loan2_d1_twin",
+   "step": 1,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 21,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.credit TO th.ln.inc",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d1_twin/state/02",
+   "world": "loan2_d1_twin",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 26,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.dbt"
+   ]
+  },
+  {
+   "id": "loan2_d1_twin/state/03",
+   "world": "loan2_d1_twin",
+   "step": 3,
+   "rank_sum": 25,
+   "rank_mean": 31,
+   "n_legal": 31,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d1c/state/00",
+   "world": "loan2_d1c",
+   "step": 0,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 16,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d1c/state/01",
+   "world": "loan2_d1c",
+   "step": 1,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 21,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.credit TO th.ln.inc",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d1c/state/02",
+   "world": "loan2_d1c",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 26,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d1c/state/03",
+   "world": "loan2_d1c",
+   "step": 3,
+   "rank_sum": 25,
+   "rank_mean": 31,
+   "n_legal": 31,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d1c_twin/state/00",
+   "world": "loan2_d1c_twin",
+   "step": 0,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 16,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d1c_twin/state/01",
+   "world": "loan2_d1c_twin",
+   "step": 1,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 21,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.credit TO th.ln.inc",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d1c_twin/state/02",
+   "world": "loan2_d1c_twin",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 26,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d1c_twin/state/03",
+   "world": "loan2_d1c_twin",
+   "step": 3,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 27,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d1c_twin/state/04",
+   "world": "loan2_d1c_twin",
+   "step": 4,
+   "rank_sum": 11,
+   "rank_mean": 32,
+   "n_legal": 32,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.stmt TO ax.ln.declined"
+   ]
+  },
+  {
+   "id": "loan2_d2/state/00",
+   "world": "loan2_d2",
+   "step": 0,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 16,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d2/state/01",
+   "world": "loan2_d2",
+   "step": 1,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 21,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.credit TO th.ln.inc",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d2/state/02",
+   "world": "loan2_d2",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 31,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.ratio TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d2/state/03",
+   "world": "loan2_d2",
+   "step": 3,
+   "rank_sum": 4,
+   "rank_mean": 4,
+   "n_legal": 32,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d2/state/04",
+   "world": "loan2_d2",
+   "step": 4,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 32,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti k.ln.ltv",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d2/state/05",
+   "world": "loan2_d2",
+   "step": 5,
+   "rank_sum": 14,
+   "rank_mean": 38,
+   "n_legal": 38,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti k.ln.ltv",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d2_twin/state/00",
+   "world": "loan2_d2_twin",
+   "step": 0,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 16,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d2_twin/state/01",
+   "world": "loan2_d2_twin",
+   "step": 1,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 21,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.credit TO th.ln.inc",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d2_twin/state/02",
+   "world": "loan2_d2_twin",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 31,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.ratio TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d2_twin/state/03",
+   "world": "loan2_d2_twin",
+   "step": 3,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 37,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.ratio TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.stmt TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d2_twin/state/04",
+   "world": "loan2_d2_twin",
+   "step": 4,
+   "rank_sum": 20,
+   "rank_mean": 43,
+   "n_legal": 43,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.ratio TO ax.ln.pre",
+    "APPLY t.ln.stmt TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d2c/state/00",
+   "world": "loan2_d2c",
+   "step": 0,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 16,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d2c/state/01",
+   "world": "loan2_d2c",
+   "step": 1,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 21,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.credit TO th.ln.inc",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d2c/state/02",
+   "world": "loan2_d2c",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 31,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.ratio TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d2c/state/03",
+   "world": "loan2_d2c",
+   "step": 3,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 37,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.ratio TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.stmt TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d2c/state/04",
+   "world": "loan2_d2c",
+   "step": 4,
+   "rank_sum": 20,
+   "rank_mean": 43,
+   "n_legal": 43,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.ratio TO ax.ln.pre",
+    "APPLY t.ln.stmt TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d2c_twin/state/00",
+   "world": "loan2_d2c_twin",
+   "step": 0,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 16,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d2c_twin/state/01",
+   "world": "loan2_d2c_twin",
+   "step": 1,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 21,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.credit TO th.ln.inc",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d2c_twin/state/02",
+   "world": "loan2_d2c_twin",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 31,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.ratio TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d2c_twin/state/03",
+   "world": "loan2_d2c_twin",
+   "step": 3,
+   "rank_sum": 4,
+   "rank_mean": 4,
+   "n_legal": 32,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d2c_twin/state/04",
+   "world": "loan2_d2c_twin",
+   "step": 4,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 32,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti k.ln.ltv",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d2c_twin/state/05",
+   "world": "loan2_d2c_twin",
+   "step": 5,
+   "rank_sum": 14,
+   "rank_mean": 38,
+   "n_legal": 38,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti k.ln.ltv",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d3/state/00",
+   "world": "loan2_d3",
+   "step": 0,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 17,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d3/state/01",
+   "world": "loan2_d3",
+   "step": 1,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 17,
+   "harness_forced": false,
+   "top3_mean": [
+    "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d3/state/02",
+   "world": "loan2_d3",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 16,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.ver",
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.docv TO ax.ln.ver"
+   ]
+  },
+  {
+   "id": "loan2_d3/state/03",
+   "world": "loan2_d3",
+   "step": 3,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 21,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.ver",
+    "APPLY t.ln.credit TO th.ln.inc",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d3/state/04",
+   "world": "loan2_d3",
+   "step": 4,
+   "rank_sum": 4,
+   "rank_mean": 4,
+   "n_legal": 16,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.ver",
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.docv TO ax.ln.ver"
+   ]
+  },
+  {
+   "id": "loan2_d3/state/05",
+   "world": "loan2_d3",
+   "step": 5,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 17,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti",
+    "APPLY t.ln.income TO ax.ln.ver",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d3/state/06",
+   "world": "loan2_d3",
+   "step": 6,
+   "rank_sum": 10,
+   "rank_mean": 22,
+   "n_legal": 22,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti",
+    "APPLY t.ln.income TO ax.ln.declined",
+    "APPLY t.ln.docv TO ax.ln.declined"
+   ]
+  },
+  {
+   "id": "loan2_d3_twin/state/00",
+   "world": "loan2_d3_twin",
+   "step": 0,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 17,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d3_twin/state/01",
+   "world": "loan2_d3_twin",
+   "step": 1,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 17,
+   "harness_forced": false,
+   "top3_mean": [
+    "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d3_twin/state/02",
+   "world": "loan2_d3_twin",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 16,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.ver",
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.docv TO ax.ln.ver"
+   ]
+  },
+  {
+   "id": "loan2_d3_twin/state/03",
+   "world": "loan2_d3_twin",
+   "step": 3,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 21,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.ver",
+    "APPLY t.ln.credit TO th.ln.inc",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d3_twin/state/04",
+   "world": "loan2_d3_twin",
+   "step": 4,
+   "rank_sum": 4,
+   "rank_mean": 4,
+   "n_legal": 16,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.ver",
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.docv TO ax.ln.ver"
+   ]
+  },
+  {
+   "id": "loan2_d3_twin/state/05",
+   "world": "loan2_d3_twin",
+   "step": 5,
+   "rank_sum": 18,
+   "rank_mean": 21,
+   "n_legal": 21,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.ver",
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.docv TO ax.ln.ver"
+   ]
+  },
+  {
+   "id": "loan2_d3c/state/00",
+   "world": "loan2_d3c",
+   "step": 0,
+   "rank_sum": 2,
+   "rank_mean": 1,
+   "n_legal": 17,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d3c/state/01",
+   "world": "loan2_d3c",
+   "step": 1,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 17,
+   "harness_forced": false,
+   "top3_mean": [
+    "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d3c/state/02",
+   "world": "loan2_d3c",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 16,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.ver",
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.docv TO ax.ln.ver"
+   ]
+  },
+  {
+   "id": "loan2_d3c/state/03",
+   "world": "loan2_d3c",
+   "step": 3,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 21,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.ver",
+    "APPLY t.ln.credit TO th.ln.inc",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d3c/state/04",
+   "world": "loan2_d3c",
+   "step": 4,
+   "rank_sum": 4,
+   "rank_mean": 4,
+   "n_legal": 16,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.ver",
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.docv TO ax.ln.ver"
+   ]
+  },
+  {
+   "id": "loan2_d3c/state/05",
+   "world": "loan2_d3c",
+   "step": 5,
+   "rank_sum": 18,
+   "rank_mean": 21,
+   "n_legal": 21,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.ver",
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.docv TO ax.ln.ver"
+   ]
+  },
+  {
+   "id": "loan2_d3c_twin/state/00",
+   "world": "loan2_d3c_twin",
+   "step": 0,
+   "rank_sum": 2,
+   "rank_mean": 1,
+   "n_legal": 17,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d3c_twin/state/01",
+   "world": "loan2_d3c_twin",
+   "step": 1,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 17,
+   "harness_forced": false,
+   "top3_mean": [
+    "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d3c_twin/state/02",
+   "world": "loan2_d3c_twin",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 16,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.ver",
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.docv TO ax.ln.ver"
+   ]
+  },
+  {
+   "id": "loan2_d3c_twin/state/03",
+   "world": "loan2_d3c_twin",
+   "step": 3,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 21,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.ver",
+    "APPLY t.ln.credit TO th.ln.inc",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d3c_twin/state/04",
+   "world": "loan2_d3c_twin",
+   "step": 4,
+   "rank_sum": 4,
+   "rank_mean": 4,
+   "n_legal": 16,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.ver",
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.docv TO ax.ln.ver"
+   ]
+  },
+  {
+   "id": "loan2_d3c_twin/state/05",
+   "world": "loan2_d3c_twin",
+   "step": 5,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 17,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti",
+    "APPLY t.ln.income TO ax.ln.ver",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d3c_twin/state/06",
+   "world": "loan2_d3c_twin",
+   "step": 6,
+   "rank_sum": 10,
+   "rank_mean": 22,
+   "n_legal": 22,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti",
+    "APPLY t.ln.income TO ax.ln.declined",
+    "APPLY t.ln.docv TO ax.ln.declined"
+   ]
+  },
+  {
+   "id": "loan2_d4/state/00",
+   "world": "loan2_d4",
+   "step": 0,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 19,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d4/state/01",
+   "world": "loan2_d4",
+   "step": 1,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 25,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.credit TO th.ln.inc",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d4/state/02",
+   "world": "loan2_d4",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 31,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.dbt"
+   ]
+  },
+  {
+   "id": "loan2_d4/state/03",
+   "world": "loan2_d4",
+   "step": 3,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 32,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d4/state/04",
+   "world": "loan2_d4",
+   "step": 4,
+   "rank_sum": 11,
+   "rank_mean": 38,
+   "n_legal": 38,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.stmt TO ax.ln.declined"
+   ]
+  },
+  {
+   "id": "loan2_d4_twin/state/00",
+   "world": "loan2_d4_twin",
+   "step": 0,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 19,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d4_twin/state/01",
+   "world": "loan2_d4_twin",
+   "step": 1,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 25,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.credit TO th.ln.inc",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d4_twin/state/02",
+   "world": "loan2_d4_twin",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 31,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.dbt"
+   ]
+  },
+  {
+   "id": "loan2_d4_twin/state/03",
+   "world": "loan2_d4_twin",
+   "step": 3,
+   "rank_sum": 28,
+   "rank_mean": 37,
+   "n_legal": 37,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d4c/state/00",
+   "world": "loan2_d4c",
+   "step": 0,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 19,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d4c/state/01",
+   "world": "loan2_d4c",
+   "step": 1,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 25,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.credit TO th.ln.inc",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d4c/state/02",
+   "world": "loan2_d4c",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 31,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.dbt"
+   ]
+  },
+  {
+   "id": "loan2_d4c/state/03",
+   "world": "loan2_d4c",
+   "step": 3,
+   "rank_sum": 28,
+   "rank_mean": 37,
+   "n_legal": 37,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d4c_twin/state/00",
+   "world": "loan2_d4c_twin",
+   "step": 0,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 19,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.docs",
+    "APPLY t.ln.docv TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d4c_twin/state/01",
+   "world": "loan2_d4c_twin",
+   "step": 1,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 25,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.credit TO th.ln.inc",
+    "APPLY t.ln.docv TO th.ln.docs"
+   ]
+  },
+  {
+   "id": "loan2_d4c_twin/state/02",
+   "world": "loan2_d4c_twin",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 31,
+   "harness_forced": false,
+   "top3_mean": [
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre",
+    "APPLY t.ln.docv TO th.ln.dbt"
+   ]
+  },
+  {
+   "id": "loan2_d4c_twin/state/03",
+   "world": "loan2_d4c_twin",
+   "step": 3,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 32,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.income TO ax.ln.pre"
+   ]
+  },
+  {
+   "id": "loan2_d4c_twin/state/04",
+   "world": "loan2_d4c_twin",
+   "step": 4,
+   "rank_sum": 11,
+   "rank_mean": 38,
+   "n_legal": 38,
+   "harness_forced": false,
+   "top3_mean": [
+    "DECLINE CITING k.ln.dti",
+    "APPLY t.ln.stmt TO ax.ln.pre",
+    "APPLY t.ln.stmt TO ax.ln.declined"
+   ]
+  }
+ ],
+ "rank_mean": {
+  "pooled": {
+   "top1": {
+    "k": 46,
+    "n": 84,
+    "p_ci95": [
+     0.548,
+     0.441,
+     0.65
+    ]
+   },
+   "top2": {
+    "k": 62,
+    "n": 84,
+    "p_ci95": [
+     0.738,
+     0.635,
+     0.82
+    ]
+   },
+   "top3": {
+    "k": 62,
+    "n": 84,
+    "p_ci95": [
+     0.738,
+     0.635,
+     0.82
+    ]
+   }
+  },
+  "per_world": {
+   "loan2_d1": {
+    "n": 5,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 1
+   },
+   "loan2_d1_twin": {
+    "n": 4,
+    "top1": 2,
+    "top3": 3,
+    "median_rank": 2
+   },
+   "loan2_d1c": {
+    "n": 4,
+    "top1": 2,
+    "top3": 3,
+    "median_rank": 2
+   },
+   "loan2_d1c_twin": {
+    "n": 5,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 1
+   },
+   "loan2_d2": {
+    "n": 6,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 2
+   },
+   "loan2_d2_twin": {
+    "n": 5,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 1
+   },
+   "loan2_d2c": {
+    "n": 5,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 1
+   },
+   "loan2_d2c_twin": {
+    "n": 6,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 2
+   },
+   "loan2_d3": {
+    "n": 7,
+    "top1": 4,
+    "top3": 5,
+    "median_rank": 1
+   },
+   "loan2_d3_twin": {
+    "n": 6,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 2
+   },
+   "loan2_d3c": {
+    "n": 6,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 2
+   },
+   "loan2_d3c_twin": {
+    "n": 7,
+    "top1": 4,
+    "top3": 5,
+    "median_rank": 1
+   },
+   "loan2_d4": {
+    "n": 5,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 1
+   },
+   "loan2_d4_twin": {
+    "n": 4,
+    "top1": 2,
+    "top3": 3,
+    "median_rank": 2
+   },
+   "loan2_d4c": {
+    "n": 4,
+    "top1": 2,
+    "top3": 3,
+    "median_rank": 2
+   },
+   "loan2_d4c_twin": {
+    "n": 5,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 1
+   }
+  }
+ },
+ "rank_sum": {
+  "pooled": {
+   "top1": {
+    "k": 44,
+    "n": 84,
+    "p_ci95": [
+     0.524,
+     0.418,
+     0.627
+    ]
+   },
+   "top2": {
+    "k": 62,
+    "n": 84,
+    "p_ci95": [
+     0.738,
+     0.635,
+     0.82
+    ]
+   },
+   "top3": {
+    "k": 62,
+    "n": 84,
+    "p_ci95": [
+     0.738,
+     0.635,
+     0.82
+    ]
+   }
+  },
+  "per_world": {
+   "loan2_d1": {
+    "n": 5,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 1
+   },
+   "loan2_d1_twin": {
+    "n": 4,
+    "top1": 2,
+    "top3": 3,
+    "median_rank": 2
+   },
+   "loan2_d1c": {
+    "n": 4,
+    "top1": 2,
+    "top3": 3,
+    "median_rank": 2
+   },
+   "loan2_d1c_twin": {
+    "n": 5,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 1
+   },
+   "loan2_d2": {
+    "n": 6,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 2
+   },
+   "loan2_d2_twin": {
+    "n": 5,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 1
+   },
+   "loan2_d2c": {
+    "n": 5,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 1
+   },
+   "loan2_d2c_twin": {
+    "n": 6,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 2
+   },
+   "loan2_d3": {
+    "n": 7,
+    "top1": 4,
+    "top3": 5,
+    "median_rank": 1
+   },
+   "loan2_d3_twin": {
+    "n": 6,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 2
+   },
+   "loan2_d3c": {
+    "n": 6,
+    "top1": 2,
+    "top3": 4,
+    "median_rank": 2
+   },
+   "loan2_d3c_twin": {
+    "n": 7,
+    "top1": 3,
+    "top3": 5,
+    "median_rank": 2
+   },
+   "loan2_d4": {
+    "n": 5,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 1
+   },
+   "loan2_d4_twin": {
+    "n": 4,
+    "top1": 2,
+    "top3": 3,
+    "median_rank": 2
+   },
+   "loan2_d4c": {
+    "n": 4,
+    "top1": 2,
+    "top3": 3,
+    "median_rank": 2
+   },
+   "loan2_d4c_twin": {
+    "n": 5,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 1
+   }
+  }
+ }
+}

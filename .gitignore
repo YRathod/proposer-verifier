@@ -1,0 +1,5 @@
+# model weights exceed GitHub's 100MB/file limit — provenance (FREEZE.json,
+# config, train cards) is kept; weights distributed separately.
+*.safetensors
+**/__pycache__/
+*.pyc

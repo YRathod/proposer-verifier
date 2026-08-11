@@ -1,0 +1,70 @@
+{
+  "model": "models\\gpt2",
+  "out": "scratch\\models_loan\\loan-r9reg-s12345",
+  "epochs": 3,
+  "train_examples": 3005,
+  "ladders": 0,
+  "lite": false,
+  "eval_files": [
+    "data\\tasks\\val_loan.jsonl"
+  ],
+  "best_val_outcome_match_rate": 1.0,
+  "data_provenance": {
+    "generator_version": "generate_1k.py@v7.0",
+    "seed": 12345,
+    "severity_loss_weights": {
+      "3": 1.0,
+      "2": 0.5,
+      "1": 0.25
+    },
+    "format_version": "1.1",
+    "spine_range": "S0@-330 .. S7@1638",
+    "holdout": "hypothesis episode st.1604+st.1607 (sealed file) + st.1638 + mapping m3 + worlds w.11..w.30",
+    "counts": {
+      "train_tasks": 620,
+      "val": 80,
+      "ladders": 60,
+      "pairs": 150,
+      "hypothesis_sealed": 126,
+      "swap_pool": 608,
+      "traverse": 100,
+      "k_sweep_files": {
+        "0": 620,
+        "5": 625,
+        "20": 640,
+        "50": 670,
+        "100": 720
+      },
+      "eval_stagecross": 18,
+      "eval_s4_obf": 12,
+      "eval_worlds": 100,
+      "combined_train": 910
+    }
+  },
+  "provenance_v2": {
+    "train_file": {
+      "path": "data\\tasks\\train_loan_r9.jsonl",
+      "sha256": "87b60e9613009d0e99ac54b5d3412201f3ec2b52067deee5c5b99219870cf96f",
+      "records": 3005
+    },
+    "eval_files": [
+      {
+        "path": "data\\tasks\\val_loan.jsonl",
+        "sha256": "1e0dc8853ac6462b2696bac0931a5d7c9457fcdfc403d2f36815cf345abf4ffc"
+      }
+    ],
+    "seed": 12345,
+    "lr": 5e-05,
+    "batch_size": 2,
+    "dtype": "checkpoint",
+    "provenance_v2": {
+      "tf32": true,
+      "dtype": "checkpoint",
+      "batch_size": 2,
+      "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    "git_sha": "10bb98b4587de6e2c39eef89e42033a044462b59"
+  },
+  "elapsed_sec": 835.2,
+  "device": "cuda"
+}

@@ -1,0 +1,9 @@
+{
+ "student": "loan2r2-cellC-s4242",
+ "sha256_model": "3522100cc99a3eb5d70f14995ebfb8623b861283d9945b65eaaf6d7681ec6f11",
+ "role": "E.3 tiebreak seed (registered spare)",
+ "trained": "2026-08-10 instance 47401452",
+ "config": "cellC: boundary coverage 32, base ratio 1.855, 8 epochs, batch 8, tf32",
+ "init": "models/gpt2 clone sha c7d00560d8910fbed77ffad4065dee5011c41ba401b1064e749c498ba9e20373",
+ "verdict": "E2S rank 1/67 resolved; E1S 2/32; FA 0.0002; FD 0.0"
+}

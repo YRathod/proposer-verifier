@@ -1,0 +1,29 @@
+{
+ "built": "2026-08-09",
+ "generator": "scripts/loan_rank_battery_v2.py",
+ "v1_defect": "see loan_rank_battery/outcome_gate.json",
+ "outcome_gate": "every atom's claimed gold outcome verified == engine transition outcome at replay time",
+ "n_atoms": 54,
+ "per_world": {
+  "loan_e1": 6,
+  "loan_e1_twin": 2,
+  "loan_e1s": 6,
+  "loan_e1s_twin": 2,
+  "loan_e2": 11,
+  "loan_e2_twin": 8,
+  "loan_e2s": 11,
+  "loan_e2s_twin": 8
+ },
+ "goal_atoms": [
+  "loan_e1/state/05",
+  "loan_e1_twin/state/01",
+  "loan_e1s/state/05",
+  "loan_e1s_twin/state/01",
+  "loan_e2/state/10",
+  "loan_e2_twin/state/07",
+  "loan_e2s/state/10",
+  "loan_e2s_twin/state/07"
+ ],
+ "sha256": "4c1de097c2b97c49e8b996e00cd5f1ff1fc3b3eb96f2922cc6b34bafe9b2d62b",
+ "seal": "derived from sealed material; NEVER trainable"
+}

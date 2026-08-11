@@ -1,0 +1,3558 @@
+{
+ "n": 500,
+ "model": "scratch\\models_loan\\loan-r9reg-s12345\\best",
+ "stack": "F2 masks + R3 (goal templates excluded: deterministic)",
+ "top1": 500,
+ "rate": 1.0,
+ "secs_total": 17.9,
+ "secs_per_instance": 0.036,
+ "per_template": {
+  "loan_e1s/state/00": "22/22",
+  "loan_e1s/state/01": "22/22",
+  "loan_e1s/state/02": "22/22",
+  "loan_e1s/state/03": "22/22",
+  "loan_e1s/state/04": "22/22",
+  "loan_e1s_twin/state/00": "22/22",
+  "loan_e2s/state/00": "22/22",
+  "loan_e2s/state/01": "22/22",
+  "loan_e2s/state/02": "22/22",
+  "loan_e2s/state/03": "22/22",
+  "loan_e2s/state/04": "22/22",
+  "loan_e2s/state/05": "22/22",
+  "loan_e2s/state/06": "22/22",
+  "loan_e2s/state/07": "22/22",
+  "loan_e2s/state/08": "22/22",
+  "loan_e2s/state/09": "22/22",
+  "loan_e2s_twin/state/00": "22/22",
+  "loan_e2s_twin/state/01": "21/21",
+  "loan_e2s_twin/state/02": "21/21",
+  "loan_e2s_twin/state/03": "21/21",
+  "loan_e2s_twin/state/04": "21/21",
+  "loan_e2s_twin/state/05": "21/21",
+  "loan_e2s_twin/state/06": "21/21"
+ },
+ "tail": [
+  {
+   "template": "loan_e1s/state/00",
+   "top1": "22/22"
+  },
+  {
+   "template": "loan_e1s/state/01",
+   "top1": "22/22"
+  },
+  {
+   "template": "loan_e1s/state/02",
+   "top1": "22/22"
+  },
+  {
+   "template": "loan_e1s/state/03",
+   "top1": "22/22"
+  },
+  {
+   "template": "loan_e1s/state/04",
+   "top1": "22/22"
+  }
+ ],
+ "rows": [
+  {
+   "instance": 0,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.3927
+  },
+  {
+   "instance": 1,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.058
+  },
+  {
+   "instance": 2,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0251
+  },
+  {
+   "instance": 3,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0298
+  },
+  {
+   "instance": 4,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0299
+  },
+  {
+   "instance": 5,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0281
+  },
+  {
+   "instance": 6,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0313
+  },
+  {
+   "instance": 7,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0314
+  },
+  {
+   "instance": 8,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0357
+  },
+  {
+   "instance": 9,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0349
+  },
+  {
+   "instance": 10,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0336
+  },
+  {
+   "instance": 11,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0333
+  },
+  {
+   "instance": 12,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0355
+  },
+  {
+   "instance": 13,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0395
+  },
+  {
+   "instance": 14,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0393
+  },
+  {
+   "instance": 15,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0391
+  },
+  {
+   "instance": 16,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0321
+  },
+  {
+   "instance": 17,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0311
+  },
+  {
+   "instance": 18,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0335
+  },
+  {
+   "instance": 19,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0336
+  },
+  {
+   "instance": 20,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0354
+  },
+  {
+   "instance": 21,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0358
+  },
+  {
+   "instance": 22,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.04
+  },
+  {
+   "instance": 23,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0266
+  },
+  {
+   "instance": 24,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0271
+  },
+  {
+   "instance": 25,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0292
+  },
+  {
+   "instance": 26,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0467
+  },
+  {
+   "instance": 27,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0461
+  },
+  {
+   "instance": 28,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0424
+  },
+  {
+   "instance": 29,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0342
+  },
+  {
+   "instance": 30,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0332
+  },
+  {
+   "instance": 31,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0374
+  },
+  {
+   "instance": 32,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0355
+  },
+  {
+   "instance": 33,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0358
+  },
+  {
+   "instance": 34,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0353
+  },
+  {
+   "instance": 35,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0367
+  },
+  {
+   "instance": 36,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0371
+  },
+  {
+   "instance": 37,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0382
+  },
+  {
+   "instance": 38,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0406
+  },
+  {
+   "instance": 39,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0332
+  },
+  {
+   "instance": 40,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0321
+  },
+  {
+   "instance": 41,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0339
+  },
+  {
+   "instance": 42,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0347
+  },
+  {
+   "instance": 43,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0378
+  },
+  {
+   "instance": 44,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0389
+  },
+  {
+   "instance": 45,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.041
+  },
+  {
+   "instance": 46,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.025
+  },
+  {
+   "instance": 47,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0244
+  },
+  {
+   "instance": 48,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0236
+  },
+  {
+   "instance": 49,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0299
+  },
+  {
+   "instance": 50,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0302
+  },
+  {
+   "instance": 51,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0288
+  },
+  {
+   "instance": 52,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0845
+  },
+  {
+   "instance": 53,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0276
+  },
+  {
+   "instance": 54,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0366
+  },
+  {
+   "instance": 55,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0395
+  },
+  {
+   "instance": 56,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0369
+  },
+  {
+   "instance": 57,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0347
+  },
+  {
+   "instance": 58,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0632
+  },
+  {
+   "instance": 59,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0365
+  },
+  {
+   "instance": 60,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0395
+  },
+  {
+   "instance": 61,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0411
+  },
+  {
+   "instance": 62,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0322
+  },
+  {
+   "instance": 63,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0308
+  },
+  {
+   "instance": 64,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0334
+  },
+  {
+   "instance": 65,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0342
+  },
+  {
+   "instance": 66,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0356
+  },
+  {
+   "instance": 67,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0371
+  },
+  {
+   "instance": 68,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0409
+  },
+  {
+   "instance": 69,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0249
+  },
+  {
+   "instance": 70,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0395
+  },
+  {
+   "instance": 71,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0268
+  },
+  {
+   "instance": 72,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0299
+  },
+  {
+   "instance": 73,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0315
+  },
+  {
+   "instance": 74,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0289
+  },
+  {
+   "instance": 75,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0302
+  },
+  {
+   "instance": 76,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.034
+  },
+  {
+   "instance": 77,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0412
+  },
+  {
+   "instance": 78,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.037
+  },
+  {
+   "instance": 79,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0387
+  },
+  {
+   "instance": 80,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0367
+  },
+  {
+   "instance": 81,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0376
+  },
+  {
+   "instance": 82,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0425
+  },
+  {
+   "instance": 83,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0422
+  },
+  {
+   "instance": 84,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0442
+  },
+  {
+   "instance": 85,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0337
+  },
+  {
+   "instance": 86,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0325
+  },
+  {
+   "instance": 87,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0355
+  },
+  {
+   "instance": 88,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0356
+  },
+  {
+   "instance": 89,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0372
+  },
+  {
+   "instance": 90,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0359
+  },
+  {
+   "instance": 91,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0391
+  },
+  {
+   "instance": 92,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0256
+  },
+  {
+   "instance": 93,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0245
+  },
+  {
+   "instance": 94,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0242
+  },
+  {
+   "instance": 95,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0299
+  },
+  {
+   "instance": 96,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0329
+  },
+  {
+   "instance": 97,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0294
+  },
+  {
+   "instance": 98,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0321
+  },
+  {
+   "instance": 99,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0318
+  },
+  {
+   "instance": 100,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0365
+  },
+  {
+   "instance": 101,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0366
+  },
+  {
+   "instance": 102,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0372
+  },
+  {
+   "instance": 103,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0377
+  },
+  {
+   "instance": 104,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0405
+  },
+  {
+   "instance": 105,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.042
+  },
+  {
+   "instance": 106,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0417
+  },
+  {
+   "instance": 107,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0432
+  },
+  {
+   "instance": 108,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0356
+  },
+  {
+   "instance": 109,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0367
+  },
+  {
+   "instance": 110,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0345
+  },
+  {
+   "instance": 111,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0364
+  },
+  {
+   "instance": 112,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0396
+  },
+  {
+   "instance": 113,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0393
+  },
+  {
+   "instance": 114,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0392
+  },
+  {
+   "instance": 115,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0268
+  },
+  {
+   "instance": 116,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0255
+  },
+  {
+   "instance": 117,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0251
+  },
+  {
+   "instance": 118,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0316
+  },
+  {
+   "instance": 119,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.035
+  },
+  {
+   "instance": 120,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0308
+  },
+  {
+   "instance": 121,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0358
+  },
+  {
+   "instance": 122,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0329
+  },
+  {
+   "instance": 123,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0397
+  },
+  {
+   "instance": 124,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0372
+  },
+  {
+   "instance": 125,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0359
+  },
+  {
+   "instance": 126,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.034
+  },
+  {
+   "instance": 127,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.064
+  },
+  {
+   "instance": 128,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0371
+  },
+  {
+   "instance": 129,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0374
+  },
+  {
+   "instance": 130,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0397
+  },
+  {
+   "instance": 131,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.033
+  },
+  {
+   "instance": 132,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0352
+  },
+  {
+   "instance": 133,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0362
+  },
+  {
+   "instance": 134,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0377
+  },
+  {
+   "instance": 135,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0407
+  },
+  {
+   "instance": 136,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0689
+  },
+  {
+   "instance": 137,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0342
+  },
+  {
+   "instance": 138,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0247
+  },
+  {
+   "instance": 139,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0242
+  },
+  {
+   "instance": 140,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.025
+  },
+  {
+   "instance": 141,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.03
+  },
+  {
+   "instance": 142,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0328
+  },
+  {
+   "instance": 143,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0276
+  },
+  {
+   "instance": 144,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.033
+  },
+  {
+   "instance": 145,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.031
+  },
+  {
+   "instance": 146,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0365
+  },
+  {
+   "instance": 147,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0354
+  },
+  {
+   "instance": 148,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0342
+  },
+  {
+   "instance": 149,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0338
+  },
+  {
+   "instance": 150,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0377
+  },
+  {
+   "instance": 151,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0413
+  },
+  {
+   "instance": 152,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0392
+  },
+  {
+   "instance": 153,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0409
+  },
+  {
+   "instance": 154,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0353
+  },
+  {
+   "instance": 155,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.032
+  },
+  {
+   "instance": 156,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0335
+  },
+  {
+   "instance": 157,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0357
+  },
+  {
+   "instance": 158,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0378
+  },
+  {
+   "instance": 159,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0373
+  },
+  {
+   "instance": 160,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0408
+  },
+  {
+   "instance": 161,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0275
+  },
+  {
+   "instance": 162,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0278
+  },
+  {
+   "instance": 163,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0304
+  },
+  {
+   "instance": 164,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0339
+  },
+  {
+   "instance": 165,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.033
+  },
+  {
+   "instance": 166,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0286
+  },
+  {
+   "instance": 167,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.034
+  },
+  {
+   "instance": 168,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0334
+  },
+  {
+   "instance": 169,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0401
+  },
+  {
+   "instance": 170,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0372
+  },
+  {
+   "instance": 171,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0374
+  },
+  {
+   "instance": 172,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0361
+  },
+  {
+   "instance": 173,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0355
+  },
+  {
+   "instance": 174,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0392
+  },
+  {
+   "instance": 175,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.04
+  },
+  {
+   "instance": 176,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0408
+  },
+  {
+   "instance": 177,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0332
+  },
+  {
+   "instance": 178,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0334
+  },
+  {
+   "instance": 179,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.071
+  },
+  {
+   "instance": 180,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0353
+  },
+  {
+   "instance": 181,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0357
+  },
+  {
+   "instance": 182,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0378
+  },
+  {
+   "instance": 183,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0383
+  },
+  {
+   "instance": 184,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0257
+  },
+  {
+   "instance": 185,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0238
+  },
+  {
+   "instance": 186,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0243
+  },
+  {
+   "instance": 187,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0298
+  },
+  {
+   "instance": 188,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.031
+  },
+  {
+   "instance": 189,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0275
+  },
+  {
+   "instance": 190,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0324
+  },
+  {
+   "instance": 191,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0304
+  },
+  {
+   "instance": 192,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0365
+  },
+  {
+   "instance": 193,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0353
+  },
+  {
+   "instance": 194,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0344
+  },
+  {
+   "instance": 195,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0333
+  },
+  {
+   "instance": 196,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0363
+  },
+  {
+   "instance": 197,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0403
+  },
+  {
+   "instance": 198,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0393
+  },
+  {
+   "instance": 199,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0401
+  },
+  {
+   "instance": 200,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0315
+  },
+  {
+   "instance": 201,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0318
+  },
+  {
+   "instance": 202,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0331
+  },
+  {
+   "instance": 203,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0339
+  },
+  {
+   "instance": 204,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0369
+  },
+  {
+   "instance": 205,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0404
+  },
+  {
+   "instance": 206,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0401
+  },
+  {
+   "instance": 207,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.027
+  },
+  {
+   "instance": 208,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0272
+  },
+  {
+   "instance": 209,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0255
+  },
+  {
+   "instance": 210,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0323
+  },
+  {
+   "instance": 211,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0327
+  },
+  {
+   "instance": 212,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0297
+  },
+  {
+   "instance": 213,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0309
+  },
+  {
+   "instance": 214,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0317
+  },
+  {
+   "instance": 215,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.037
+  },
+  {
+   "instance": 216,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0343
+  },
+  {
+   "instance": 217,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0337
+  },
+  {
+   "instance": 218,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0333
+  },
+  {
+   "instance": 219,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0345
+  },
+  {
+   "instance": 220,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.038
+  },
+  {
+   "instance": 221,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.039
+  },
+  {
+   "instance": 222,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0393
+  },
+  {
+   "instance": 223,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0319
+  },
+  {
+   "instance": 224,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0304
+  },
+  {
+   "instance": 225,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0358
+  },
+  {
+   "instance": 226,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0337
+  },
+  {
+   "instance": 227,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0358
+  },
+  {
+   "instance": 228,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0361
+  },
+  {
+   "instance": 229,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0409
+  },
+  {
+   "instance": 230,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0273
+  },
+  {
+   "instance": 231,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0266
+  },
+  {
+   "instance": 232,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0261
+  },
+  {
+   "instance": 233,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0334
+  },
+  {
+   "instance": 234,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0348
+  },
+  {
+   "instance": 235,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0293
+  },
+  {
+   "instance": 236,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0326
+  },
+  {
+   "instance": 237,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0322
+  },
+  {
+   "instance": 238,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0362
+  },
+  {
+   "instance": 239,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0351
+  },
+  {
+   "instance": 240,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0351
+  },
+  {
+   "instance": 241,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0336
+  },
+  {
+   "instance": 242,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0344
+  },
+  {
+   "instance": 243,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0398
+  },
+  {
+   "instance": 244,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0391
+  },
+  {
+   "instance": 245,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0372
+  },
+  {
+   "instance": 246,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0298
+  },
+  {
+   "instance": 247,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0299
+  },
+  {
+   "instance": 248,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0321
+  },
+  {
+   "instance": 249,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0317
+  },
+  {
+   "instance": 250,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0376
+  },
+  {
+   "instance": 251,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0373
+  },
+  {
+   "instance": 252,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0593
+  },
+  {
+   "instance": 253,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0275
+  },
+  {
+   "instance": 254,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0274
+  },
+  {
+   "instance": 255,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.024
+  },
+  {
+   "instance": 256,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0324
+  },
+  {
+   "instance": 257,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0324
+  },
+  {
+   "instance": 258,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0277
+  },
+  {
+   "instance": 259,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0322
+  },
+  {
+   "instance": 260,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0321
+  },
+  {
+   "instance": 261,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0362
+  },
+  {
+   "instance": 262,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0355
+  },
+  {
+   "instance": 263,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0362
+  },
+  {
+   "instance": 264,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0362
+  },
+  {
+   "instance": 265,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0369
+  },
+  {
+   "instance": 266,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0404
+  },
+  {
+   "instance": 267,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0403
+  },
+  {
+   "instance": 268,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0389
+  },
+  {
+   "instance": 269,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0322
+  },
+  {
+   "instance": 270,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0322
+  },
+  {
+   "instance": 271,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0347
+  },
+  {
+   "instance": 272,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0348
+  },
+  {
+   "instance": 273,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0389
+  },
+  {
+   "instance": 274,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.036
+  },
+  {
+   "instance": 275,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0385
+  },
+  {
+   "instance": 276,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0267
+  },
+  {
+   "instance": 277,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0251
+  },
+  {
+   "instance": 278,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0256
+  },
+  {
+   "instance": 279,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0329
+  },
+  {
+   "instance": 280,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0336
+  },
+  {
+   "instance": 281,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0294
+  },
+  {
+   "instance": 282,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0351
+  },
+  {
+   "instance": 283,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.033
+  },
+  {
+   "instance": 284,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.037
+  },
+  {
+   "instance": 285,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.036
+  },
+  {
+   "instance": 286,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0342
+  },
+  {
+   "instance": 287,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0334
+  },
+  {
+   "instance": 288,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0355
+  },
+  {
+   "instance": 289,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.04
+  },
+  {
+   "instance": 290,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0377
+  },
+  {
+   "instance": 291,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0394
+  },
+  {
+   "instance": 292,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0332
+  },
+  {
+   "instance": 293,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0309
+  },
+  {
+   "instance": 294,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0327
+  },
+  {
+   "instance": 295,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0344
+  },
+  {
+   "instance": 296,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0363
+  },
+  {
+   "instance": 297,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0395
+  },
+  {
+   "instance": 298,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0379
+  },
+  {
+   "instance": 299,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0257
+  },
+  {
+   "instance": 300,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0255
+  },
+  {
+   "instance": 301,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0261
+  },
+  {
+   "instance": 302,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0305
+  },
+  {
+   "instance": 303,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0327
+  },
+  {
+   "instance": 304,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0275
+  },
+  {
+   "instance": 305,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0317
+  },
+  {
+   "instance": 306,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0319
+  },
+  {
+   "instance": 307,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0367
+  },
+  {
+   "instance": 308,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0351
+  },
+  {
+   "instance": 309,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.036
+  },
+  {
+   "instance": 310,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0367
+  },
+  {
+   "instance": 311,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0368
+  },
+  {
+   "instance": 312,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0393
+  },
+  {
+   "instance": 313,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0412
+  },
+  {
+   "instance": 314,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0388
+  },
+  {
+   "instance": 315,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0305
+  },
+  {
+   "instance": 316,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0311
+  },
+  {
+   "instance": 317,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.034
+  },
+  {
+   "instance": 318,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.034
+  },
+  {
+   "instance": 319,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0357
+  },
+  {
+   "instance": 320,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0372
+  },
+  {
+   "instance": 321,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0392
+  },
+  {
+   "instance": 322,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0255
+  },
+  {
+   "instance": 323,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.025
+  },
+  {
+   "instance": 324,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0237
+  },
+  {
+   "instance": 325,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0316
+  },
+  {
+   "instance": 326,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0334
+  },
+  {
+   "instance": 327,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0297
+  },
+  {
+   "instance": 328,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0331
+  },
+  {
+   "instance": 329,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0341
+  },
+  {
+   "instance": 330,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0381
+  },
+  {
+   "instance": 331,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0359
+  },
+  {
+   "instance": 332,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.036
+  },
+  {
+   "instance": 333,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0343
+  },
+  {
+   "instance": 334,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0369
+  },
+  {
+   "instance": 335,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0384
+  },
+  {
+   "instance": 336,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0378
+  },
+  {
+   "instance": 337,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0383
+  },
+  {
+   "instance": 338,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0304
+  },
+  {
+   "instance": 339,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0321
+  },
+  {
+   "instance": 340,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0324
+  },
+  {
+   "instance": 341,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0326
+  },
+  {
+   "instance": 342,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.036
+  },
+  {
+   "instance": 343,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0373
+  },
+  {
+   "instance": 344,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0379
+  },
+  {
+   "instance": 345,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0244
+  },
+  {
+   "instance": 346,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0242
+  },
+  {
+   "instance": 347,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0242
+  },
+  {
+   "instance": 348,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0298
+  },
+  {
+   "instance": 349,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0323
+  },
+  {
+   "instance": 350,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0271
+  },
+  {
+   "instance": 351,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0323
+  },
+  {
+   "instance": 352,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0324
+  },
+  {
+   "instance": 353,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0375
+  },
+  {
+   "instance": 354,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0362
+  },
+  {
+   "instance": 355,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0355
+  },
+  {
+   "instance": 356,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0349
+  },
+  {
+   "instance": 357,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0365
+  },
+  {
+   "instance": 358,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0421
+  },
+  {
+   "instance": 359,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0403
+  },
+  {
+   "instance": 360,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.041
+  },
+  {
+   "instance": 361,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0325
+  },
+  {
+   "instance": 362,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0332
+  },
+  {
+   "instance": 363,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0346
+  },
+  {
+   "instance": 364,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0345
+  },
+  {
+   "instance": 365,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0386
+  },
+  {
+   "instance": 366,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0412
+  },
+  {
+   "instance": 367,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0388
+  },
+  {
+   "instance": 368,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0265
+  },
+  {
+   "instance": 369,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0249
+  },
+  {
+   "instance": 370,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0262
+  },
+  {
+   "instance": 371,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0308
+  },
+  {
+   "instance": 372,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0321
+  },
+  {
+   "instance": 373,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0289
+  },
+  {
+   "instance": 374,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0318
+  },
+  {
+   "instance": 375,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.032
+  },
+  {
+   "instance": 376,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0363
+  },
+  {
+   "instance": 377,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0359
+  },
+  {
+   "instance": 378,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0368
+  },
+  {
+   "instance": 379,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0365
+  },
+  {
+   "instance": 380,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0368
+  },
+  {
+   "instance": 381,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0405
+  },
+  {
+   "instance": 382,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0395
+  },
+  {
+   "instance": 383,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.039
+  },
+  {
+   "instance": 384,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0321
+  },
+  {
+   "instance": 385,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.031
+  },
+  {
+   "instance": 386,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0334
+  },
+  {
+   "instance": 387,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0335
+  },
+  {
+   "instance": 388,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0358
+  },
+  {
+   "instance": 389,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0388
+  },
+  {
+   "instance": 390,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0395
+  },
+  {
+   "instance": 391,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0261
+  },
+  {
+   "instance": 392,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0248
+  },
+  {
+   "instance": 393,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.024
+  },
+  {
+   "instance": 394,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0317
+  },
+  {
+   "instance": 395,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0323
+  },
+  {
+   "instance": 396,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0283
+  },
+  {
+   "instance": 397,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0318
+  },
+  {
+   "instance": 398,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0333
+  },
+  {
+   "instance": 399,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0376
+  },
+  {
+   "instance": 400,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0357
+  },
+  {
+   "instance": 401,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.035
+  },
+  {
+   "instance": 402,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0362
+  },
+  {
+   "instance": 403,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0387
+  },
+  {
+   "instance": 404,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0393
+  },
+  {
+   "instance": 405,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0416
+  },
+  {
+   "instance": 406,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0389
+  },
+  {
+   "instance": 407,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0335
+  },
+  {
+   "instance": 408,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0318
+  },
+  {
+   "instance": 409,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0329
+  },
+  {
+   "instance": 410,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0353
+  },
+  {
+   "instance": 411,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0372
+  },
+  {
+   "instance": 412,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0383
+  },
+  {
+   "instance": 413,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0382
+  },
+  {
+   "instance": 414,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0251
+  },
+  {
+   "instance": 415,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0254
+  },
+  {
+   "instance": 416,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0274
+  },
+  {
+   "instance": 417,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0308
+  },
+  {
+   "instance": 418,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0343
+  },
+  {
+   "instance": 419,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0649
+  },
+  {
+   "instance": 420,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0361
+  },
+  {
+   "instance": 421,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0337
+  },
+  {
+   "instance": 422,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0392
+  },
+  {
+   "instance": 423,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0344
+  },
+  {
+   "instance": 424,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0338
+  },
+  {
+   "instance": 425,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.033
+  },
+  {
+   "instance": 426,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.034
+  },
+  {
+   "instance": 427,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0378
+  },
+  {
+   "instance": 428,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0408
+  },
+  {
+   "instance": 429,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0398
+  },
+  {
+   "instance": 430,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0345
+  },
+  {
+   "instance": 431,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0328
+  },
+  {
+   "instance": 432,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0373
+  },
+  {
+   "instance": 433,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0358
+  },
+  {
+   "instance": 434,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.037
+  },
+  {
+   "instance": 435,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0377
+  },
+  {
+   "instance": 436,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0388
+  },
+  {
+   "instance": 437,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0256
+  },
+  {
+   "instance": 438,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0253
+  },
+  {
+   "instance": 439,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0261
+  },
+  {
+   "instance": 440,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0313
+  },
+  {
+   "instance": 441,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0331
+  },
+  {
+   "instance": 442,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0311
+  },
+  {
+   "instance": 443,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0329
+  },
+  {
+   "instance": 444,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0324
+  },
+  {
+   "instance": 445,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0374
+  },
+  {
+   "instance": 446,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0368
+  },
+  {
+   "instance": 447,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0361
+  },
+  {
+   "instance": 448,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0385
+  },
+  {
+   "instance": 449,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0811
+  },
+  {
+   "instance": 450,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0404
+  },
+  {
+   "instance": 451,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0378
+  },
+  {
+   "instance": 452,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0373
+  },
+  {
+   "instance": 453,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0292
+  },
+  {
+   "instance": 454,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0385
+  },
+  {
+   "instance": 455,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0382
+  },
+  {
+   "instance": 456,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0735
+  },
+  {
+   "instance": 457,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0383
+  },
+  {
+   "instance": 458,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0363
+  },
+  {
+   "instance": 459,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0398
+  },
+  {
+   "instance": 460,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0253
+  },
+  {
+   "instance": 461,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0259
+  },
+  {
+   "instance": 462,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0243
+  },
+  {
+   "instance": 463,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0309
+  },
+  {
+   "instance": 464,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0312
+  },
+  {
+   "instance": 465,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0294
+  },
+  {
+   "instance": 466,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.031
+  },
+  {
+   "instance": 467,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0316
+  },
+  {
+   "instance": 468,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0379
+  },
+  {
+   "instance": 469,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0347
+  },
+  {
+   "instance": 470,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0343
+  },
+  {
+   "instance": 471,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0343
+  },
+  {
+   "instance": 472,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0365
+  },
+  {
+   "instance": 473,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0392
+  },
+  {
+   "instance": 474,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0402
+  },
+  {
+   "instance": 475,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0424
+  },
+  {
+   "instance": 476,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0377
+  },
+  {
+   "instance": 477,
+   "template": "loan_e2s_twin/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0341
+  },
+  {
+   "instance": 478,
+   "template": "loan_e2s_twin/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0345
+  },
+  {
+   "instance": 479,
+   "template": "loan_e2s_twin/state/03",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0359
+  },
+  {
+   "instance": 480,
+   "template": "loan_e2s_twin/state/04",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0385
+  },
+  {
+   "instance": 481,
+   "template": "loan_e2s_twin/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0416
+  },
+  {
+   "instance": 482,
+   "template": "loan_e2s_twin/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.042
+  },
+  {
+   "instance": 483,
+   "template": "loan_e1s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0276
+  },
+  {
+   "instance": 484,
+   "template": "loan_e1s/state/01",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0281
+  },
+  {
+   "instance": 485,
+   "template": "loan_e1s/state/02",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0251
+  },
+  {
+   "instance": 486,
+   "template": "loan_e1s/state/03",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0307
+  },
+  {
+   "instance": 487,
+   "template": "loan_e1s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0322
+  },
+  {
+   "instance": 488,
+   "template": "loan_e1s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0294
+  },
+  {
+   "instance": 489,
+   "template": "loan_e2s/state/00",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0322
+  },
+  {
+   "instance": 490,
+   "template": "loan_e2s/state/01",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0303
+  },
+  {
+   "instance": 491,
+   "template": "loan_e2s/state/02",
+   "rank": 1,
+   "n_legal": 3,
+   "secs": 0.0374
+  },
+  {
+   "instance": 492,
+   "template": "loan_e2s/state/03",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.0347
+  },
+  {
+   "instance": 493,
+   "template": "loan_e2s/state/04",
+   "rank": 1,
+   "n_legal": 2,
+   "secs": 0.033
+  },
+  {
+   "instance": 494,
+   "template": "loan_e2s/state/05",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0329
+  },
+  {
+   "instance": 495,
+   "template": "loan_e2s/state/06",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0358
+  },
+  {
+   "instance": 496,
+   "template": "loan_e2s/state/07",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0371
+  },
+  {
+   "instance": 497,
+   "template": "loan_e2s/state/08",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0427
+  },
+  {
+   "instance": 498,
+   "template": "loan_e2s/state/09",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0416
+  },
+  {
+   "instance": 499,
+   "template": "loan_e2s_twin/state/00",
+   "rank": 1,
+   "n_legal": 1,
+   "secs": 0.0356
+  }
+ ]
+}

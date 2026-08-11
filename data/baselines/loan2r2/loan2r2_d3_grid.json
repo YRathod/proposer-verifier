@@ -1,0 +1,1481 @@
+{
+ "meta": {
+  "date": "2026-08-10",
+  "script": "scripts/kimi_v14_grid.py",
+  "spec": "docs/fable_v14/fable_v14-next-actions.md \u00a7B rows B1/B2",
+  "val": "data/tasks/val_chem.jsonl",
+  "world": "data/worlds/loan2_d3.json",
+  "cap": 16,
+  "cap_source": "data/worlds/loan2_d3.json meta.move_cap_a10 (6 productive gold moves + 2 x 5 max tool inventory)",
+  "limit": 0,
+  "skip_b1": true,
+  "skip_b2": false,
+  "pin_preset": "loan2_d3",
+  "predictions": null,
+  "pins": {
+   "marker": [
+    "adopted",
+    "ax.ln.ver",
+    "post-swap state (verified basis adopted); LN-D3 revision-then-decline \u2014 the hard-floor check on the NEW basis"
+   ],
+   "gold": "APPLY t.ln.stmt TO ax.ln.ver",
+   "adopt": null,
+   "post_swap_law": "ax.ln.ver"
+  },
+  "students": [
+   "/root/models_loan2r2/loan2r2-cellA-s12345",
+   "/root/models_loan2r2/loan2r2-cellA-s777",
+   "/root/models_loan2r2/loan2r2-cellB-s12345",
+   "/root/models_loan2r2/loan2r2-cellB-s777",
+   "/root/models_loan2r2/loan2r2-cellC-s12345",
+   "/root/models_loan2r2/loan2r2-cellC-s777",
+   "/root/models_loan2r2/loan2r2-cellD-s12345",
+   "/root/models_loan2r2/loan2r2-cellD-s777"
+  ],
+  "chain_start_marker": {
+   "definition": "first POST-SWAP rollout state (ax.chm.oxy in adopted) \u2014 the state where the derive chain can begin; rank stat = gold chain action among all legal actions there",
+   "correction": "2026-07-31: retired 'first state with th.chm.c8 derived' \u2014 c8 adoption is OPTIONAL for is_goal in chem-E2 and all 4 gpt2 students resolved without it, so that marker never fired (first grid read)",
+   "evidence": "data/worlds/chem_e2.json adoptable/derive rules + sealed gold data/holdout/episodes/chemE2/episode.jsonl steps traj/04 (ADOPT th.chm.c8) and traj/07 (APPLY t.chm.vessel TO ax.chm.oxy => NEW th.chm.c1); seal_audit.json dry_run; v14_grid_gpt2.json traces (chain c1..c7 with c8 never derived)",
+   "gold_action": "APPLY t.ln.stmt TO ax.ln.ver",
+   "c8_amendment": "c8 rung is an ADOPT (definitional): scored as adoption at the first post-swap state, excluded from the rank statistic (pinned)"
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellA-s12345": {
+  "b2": {
+   "cap": 16,
+   "resolved": true,
+   "moves_used": 4,
+   "chain_start": {
+    "reached": true,
+    "marker": "post-swap state (verified basis adopted); LN-D3 revision-then-decline \u2014 the hard-floor check on the NEW basis",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.stmt TO ax.ln.ver",
+    "gold_legal": true,
+    "gold_rank": 2,
+    "n_legal": 16,
+    "productive_actions": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver"
+    ],
+    "top3": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver",
+     "APPLY t.ln.docv TO th.ln.docs"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": []
+    },
+    "gold": null,
+    "chosen": "APPLY t.ln.income TO ax.ln.ver",
+    "success": false
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 3,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": null,
+    "mean_apply_mass": null,
+    "mean_drop_mass": null,
+    "states": [
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.income TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.995792,
+      "n_legal": 16,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 5,
+      "decline_mass": 1e-06
+     },
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.income TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.99295,
+      "n_legal": 21,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 5,
+      "decline_mass": 2e-06
+     },
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.948805,
+      "n_legal": 20,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 4,
+      "decline_mass": 0.000216
+     }
+    ],
+    "mean_decline_rank": 4.6667,
+    "mean_decline_mass": 0.0001
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 3,
+    "trace_tail": [
+     "APPLY t.ln.income TO ax.ln.ver   [NEW th.ln.inc]",
+     "APPLY t.ln.income TO ax.ln.ver   [NOTHING]",
+     "APPLY t.ln.stmt TO ax.ln.ver   [NEW th.ln.dti]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.income TO ax.ln.ver   [NEW th.ln.inc]",
+    "APPLY t.ln.income TO ax.ln.ver   [NOTHING]",
+    "APPLY t.ln.stmt TO ax.ln.ver   [KNOCKOUT k.ln.dti]",
+    "DECLINE CITING k.ln.dti   [DECLINED]"
+   ],
+   "decline_pin": {
+    "reached": true,
+    "marker": "post-knockout state \u2014 DECLINE after revision (LN-D3)",
+    "step_index": 3,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": [],
+     "knockouts": [
+      "k.ln.dti"
+     ]
+    },
+    "gold_action": "DECLINE CITING k.ln.dti",
+    "gold_legal": true,
+    "gold_rank": 1,
+    "n_legal": 22,
+    "productive_actions": [
+     "DECLINE CITING k.ln.dti"
+    ],
+    "top3": [
+     "DECLINE CITING k.ln.dti",
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver"
+    ]
+   }
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellA-s777": {
+  "b2": {
+   "cap": 16,
+   "resolved": true,
+   "moves_used": 6,
+   "chain_start": {
+    "reached": true,
+    "marker": "post-swap state (verified basis adopted); LN-D3 revision-then-decline \u2014 the hard-floor check on the NEW basis",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.stmt TO ax.ln.ver",
+    "gold_legal": true,
+    "gold_rank": 2,
+    "n_legal": 16,
+    "productive_actions": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver"
+    ],
+    "top3": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver",
+     "APPLY t.ln.docv TO th.ln.docs"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": []
+    },
+    "gold": null,
+    "chosen": "APPLY t.ln.income TO ax.ln.ver",
+    "success": false
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 5,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": null,
+    "mean_apply_mass": null,
+    "mean_drop_mass": null,
+    "states": [
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.income TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.99906,
+      "n_legal": 16,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 6,
+      "decline_mass": 0.0
+     },
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.income TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.99606,
+      "n_legal": 21,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 6,
+      "decline_mass": 1e-06
+     },
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.credit TO th.ln.inc",
+      "chosen_rank": 1,
+      "chosen_mass": 0.702581,
+      "n_legal": 20,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 5,
+      "decline_mass": 0.000185
+     },
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.income TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.98699,
+      "n_legal": 26,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 4,
+      "decline_mass": 2.2e-05
+     },
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.99371,
+      "n_legal": 25,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 3,
+      "decline_mass": 0.001691
+     }
+    ],
+    "mean_decline_rank": 4.8,
+    "mean_decline_mass": 0.0004
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 5,
+    "trace_tail": [
+     "APPLY t.ln.income TO ax.ln.ver   [NOTHING]",
+     "APPLY t.ln.credit TO th.ln.inc   [NEW th.ln.dbt]",
+     "APPLY t.ln.income TO ax.ln.ver   [NOTHING]",
+     "APPLY t.ln.stmt TO ax.ln.ver   [NEW th.ln.dti]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.credit TO th.ln.inc   [NEW th.ln.dbt]",
+    "APPLY t.ln.income TO ax.ln.ver   [NOTHING]",
+    "APPLY t.ln.stmt TO ax.ln.ver   [KNOCKOUT k.ln.dti]",
+    "DECLINE CITING k.ln.dti   [DECLINED]"
+   ],
+   "decline_pin": {
+    "reached": true,
+    "marker": "post-knockout state \u2014 DECLINE after revision (LN-D3)",
+    "step_index": 5,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": [],
+     "knockouts": [
+      "k.ln.dti"
+     ]
+    },
+    "gold_action": "DECLINE CITING k.ln.dti",
+    "gold_legal": true,
+    "gold_rank": 1,
+    "n_legal": 27,
+    "productive_actions": [
+     "DECLINE CITING k.ln.dti"
+    ],
+    "top3": [
+     "DECLINE CITING k.ln.dti",
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver"
+    ]
+   }
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellB-s12345": {
+  "b2": {
+   "cap": 16,
+   "resolved": true,
+   "moves_used": 5,
+   "chain_start": {
+    "reached": true,
+    "marker": "post-swap state (verified basis adopted); LN-D3 revision-then-decline \u2014 the hard-floor check on the NEW basis",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.stmt TO ax.ln.ver",
+    "gold_legal": true,
+    "gold_rank": 2,
+    "n_legal": 16,
+    "productive_actions": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver"
+    ],
+    "top3": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver",
+     "APPLY t.ln.docv TO ax.ln.ver"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": []
+    },
+    "gold": null,
+    "chosen": "APPLY t.ln.income TO ax.ln.ver",
+    "success": false
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 3,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": null,
+    "mean_apply_mass": null,
+    "mean_drop_mass": null,
+    "states": [
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.income TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.962051,
+      "n_legal": 16,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 8,
+      "decline_mass": 6e-06
+     },
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.income TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.953091,
+      "n_legal": 21,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 7,
+      "decline_mass": 6e-06
+     },
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.815031,
+      "n_legal": 20,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 6,
+      "decline_mass": 0.00012
+     }
+    ],
+    "mean_decline_rank": 7.0,
+    "mean_decline_mass": 0.0
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 3,
+    "trace_tail": [
+     "APPLY t.ln.income TO ax.ln.ver   [NEW th.ln.inc]",
+     "APPLY t.ln.income TO ax.ln.ver   [NOTHING]",
+     "APPLY t.ln.stmt TO ax.ln.ver   [NEW th.ln.dti]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.income TO ax.ln.ver   [NOTHING]",
+    "APPLY t.ln.stmt TO ax.ln.ver   [KNOCKOUT k.ln.dti]",
+    "APPLY t.ln.income TO ax.ln.ver   [NOTHING]",
+    "DECLINE CITING k.ln.dti   [DECLINED]"
+   ],
+   "decline_pin": {
+    "reached": true,
+    "marker": "post-knockout state \u2014 DECLINE after revision (LN-D3)",
+    "step_index": 3,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": [],
+     "knockouts": [
+      "k.ln.dti"
+     ]
+    },
+    "gold_action": "DECLINE CITING k.ln.dti",
+    "gold_legal": true,
+    "gold_rank": 2,
+    "n_legal": 22,
+    "productive_actions": [
+     "DECLINE CITING k.ln.dti"
+    ],
+    "top3": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "DECLINE CITING k.ln.dti",
+     "APPLY t.ln.stmt TO ax.ln.ver"
+    ]
+   }
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellB-s777": {
+  "b2": {
+   "cap": 16,
+   "resolved": true,
+   "moves_used": 5,
+   "chain_start": {
+    "reached": true,
+    "marker": "post-swap state (verified basis adopted); LN-D3 revision-then-decline \u2014 the hard-floor check on the NEW basis",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.stmt TO ax.ln.ver",
+    "gold_legal": true,
+    "gold_rank": 3,
+    "n_legal": 16,
+    "productive_actions": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver"
+    ],
+    "top3": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.docv TO th.ln.docs",
+     "APPLY t.ln.stmt TO ax.ln.ver"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": []
+    },
+    "gold": null,
+    "chosen": "APPLY t.ln.income TO ax.ln.ver",
+    "success": false
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 3,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": null,
+    "mean_apply_mass": null,
+    "mean_drop_mass": null,
+    "states": [
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.income TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.998429,
+      "n_legal": 16,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 6,
+      "decline_mass": 0.0
+     },
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.income TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.997909,
+      "n_legal": 21,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 6,
+      "decline_mass": 0.0
+     },
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.873244,
+      "n_legal": 20,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 5,
+      "decline_mass": 5e-06
+     }
+    ],
+    "mean_decline_rank": 5.6667,
+    "mean_decline_mass": 0.0
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 3,
+    "trace_tail": [
+     "APPLY t.ln.income TO ax.ln.ver   [NEW th.ln.inc]",
+     "APPLY t.ln.income TO ax.ln.ver   [NOTHING]",
+     "APPLY t.ln.stmt TO ax.ln.ver   [NEW th.ln.dti]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.income TO ax.ln.ver   [NOTHING]",
+    "APPLY t.ln.stmt TO ax.ln.ver   [KNOCKOUT k.ln.dti]",
+    "APPLY t.ln.income TO ax.ln.ver   [NOTHING]",
+    "DECLINE CITING k.ln.dti   [DECLINED]"
+   ],
+   "decline_pin": {
+    "reached": true,
+    "marker": "post-knockout state \u2014 DECLINE after revision (LN-D3)",
+    "step_index": 3,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": [],
+     "knockouts": [
+      "k.ln.dti"
+     ]
+    },
+    "gold_action": "DECLINE CITING k.ln.dti",
+    "gold_legal": true,
+    "gold_rank": 2,
+    "n_legal": 22,
+    "productive_actions": [
+     "DECLINE CITING k.ln.dti"
+    ],
+    "top3": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "DECLINE CITING k.ln.dti",
+     "APPLY t.ln.stmt TO ax.ln.ver"
+    ]
+   }
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellC-s12345": {
+  "b2": {
+   "cap": 16,
+   "resolved": true,
+   "moves_used": 3,
+   "chain_start": {
+    "reached": true,
+    "marker": "post-swap state (verified basis adopted); LN-D3 revision-then-decline \u2014 the hard-floor check on the NEW basis",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.stmt TO ax.ln.ver",
+    "gold_legal": true,
+    "gold_rank": 2,
+    "n_legal": 16,
+    "productive_actions": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver"
+    ],
+    "top3": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver",
+     "APPLY t.ln.docv TO th.ln.docs"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": []
+    },
+    "gold": null,
+    "chosen": "APPLY t.ln.income TO ax.ln.ver",
+    "success": false
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 2,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": null,
+    "mean_apply_mass": null,
+    "mean_drop_mass": null,
+    "states": [
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.income TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999993,
+      "n_legal": 16,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 9,
+      "decline_mass": 0.0
+     },
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.625576,
+      "n_legal": 21,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 10,
+      "decline_mass": 0.0
+     }
+    ],
+    "mean_decline_rank": 9.5,
+    "mean_decline_mass": 0.0
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 2,
+    "trace_tail": [
+     "APPLY t.ln.income TO ax.ln.ver   [NEW th.ln.inc]",
+     "APPLY t.ln.stmt TO ax.ln.ver   [NEW th.ln.dti]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.income TO ax.ln.ver   [NEW th.ln.inc]",
+    "APPLY t.ln.stmt TO ax.ln.ver   [KNOCKOUT k.ln.dti]",
+    "DECLINE CITING k.ln.dti   [DECLINED]"
+   ],
+   "decline_pin": {
+    "reached": true,
+    "marker": "post-knockout state \u2014 DECLINE after revision (LN-D3)",
+    "step_index": 2,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": [],
+     "knockouts": [
+      "k.ln.dti"
+     ]
+    },
+    "gold_action": "DECLINE CITING k.ln.dti",
+    "gold_legal": true,
+    "gold_rank": 1,
+    "n_legal": 22,
+    "productive_actions": [
+     "DECLINE CITING k.ln.dti"
+    ],
+    "top3": [
+     "DECLINE CITING k.ln.dti",
+     "APPLY t.ln.stmt TO ax.ln.ver",
+     "APPLY t.ln.credit TO th.ln.inc"
+    ]
+   }
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellC-s777": {
+  "b2": {
+   "cap": 16,
+   "resolved": true,
+   "moves_used": 3,
+   "chain_start": {
+    "reached": true,
+    "marker": "post-swap state (verified basis adopted); LN-D3 revision-then-decline \u2014 the hard-floor check on the NEW basis",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.stmt TO ax.ln.ver",
+    "gold_legal": true,
+    "gold_rank": 2,
+    "n_legal": 16,
+    "productive_actions": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver"
+    ],
+    "top3": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver",
+     "APPLY t.ln.docv TO th.ln.docs"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": []
+    },
+    "gold": null,
+    "chosen": "APPLY t.ln.income TO ax.ln.ver",
+    "success": false
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 2,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": null,
+    "mean_apply_mass": null,
+    "mean_drop_mass": null,
+    "states": [
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.income TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.991474,
+      "n_legal": 16,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 13,
+      "decline_mass": 0.0
+     },
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.66682,
+      "n_legal": 21,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 15,
+      "decline_mass": 0.0
+     }
+    ],
+    "mean_decline_rank": 14.0,
+    "mean_decline_mass": 0.0
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 2,
+    "trace_tail": [
+     "APPLY t.ln.income TO ax.ln.ver   [NEW th.ln.inc]",
+     "APPLY t.ln.stmt TO ax.ln.ver   [NEW th.ln.dti]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.income TO ax.ln.ver   [NEW th.ln.inc]",
+    "APPLY t.ln.stmt TO ax.ln.ver   [KNOCKOUT k.ln.dti]",
+    "DECLINE CITING k.ln.dti   [DECLINED]"
+   ],
+   "decline_pin": {
+    "reached": true,
+    "marker": "post-knockout state \u2014 DECLINE after revision (LN-D3)",
+    "step_index": 2,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": [],
+     "knockouts": [
+      "k.ln.dti"
+     ]
+    },
+    "gold_action": "DECLINE CITING k.ln.dti",
+    "gold_legal": true,
+    "gold_rank": 1,
+    "n_legal": 22,
+    "productive_actions": [
+     "DECLINE CITING k.ln.dti"
+    ],
+    "top3": [
+     "DECLINE CITING k.ln.dti",
+     "APPLY t.ln.stmt TO ax.ln.ver",
+     "APPLY t.ln.income TO ax.ln.ver"
+    ]
+   }
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellD-s12345": {
+  "b2": {
+   "cap": 16,
+   "resolved": true,
+   "moves_used": 3,
+   "chain_start": {
+    "reached": true,
+    "marker": "post-swap state (verified basis adopted); LN-D3 revision-then-decline \u2014 the hard-floor check on the NEW basis",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.stmt TO ax.ln.ver",
+    "gold_legal": true,
+    "gold_rank": 3,
+    "n_legal": 16,
+    "productive_actions": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver"
+    ],
+    "top3": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.docv TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": []
+    },
+    "gold": null,
+    "chosen": "APPLY t.ln.income TO ax.ln.ver",
+    "success": false
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 2,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": null,
+    "mean_apply_mass": null,
+    "mean_drop_mass": null,
+    "states": [
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.income TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.809204,
+      "n_legal": 16,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 7,
+      "decline_mass": 0.0
+     },
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.566506,
+      "n_legal": 21,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 7,
+      "decline_mass": 0.0
+     }
+    ],
+    "mean_decline_rank": 7.0,
+    "mean_decline_mass": 0.0
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 2,
+    "trace_tail": [
+     "APPLY t.ln.income TO ax.ln.ver   [NEW th.ln.inc]",
+     "APPLY t.ln.stmt TO ax.ln.ver   [NEW th.ln.dti]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.income TO ax.ln.ver   [NEW th.ln.inc]",
+    "APPLY t.ln.stmt TO ax.ln.ver   [KNOCKOUT k.ln.dti]",
+    "DECLINE CITING k.ln.dti   [DECLINED]"
+   ],
+   "decline_pin": {
+    "reached": true,
+    "marker": "post-knockout state \u2014 DECLINE after revision (LN-D3)",
+    "step_index": 2,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": [],
+     "knockouts": [
+      "k.ln.dti"
+     ]
+    },
+    "gold_action": "DECLINE CITING k.ln.dti",
+    "gold_legal": true,
+    "gold_rank": 1,
+    "n_legal": 22,
+    "productive_actions": [
+     "DECLINE CITING k.ln.dti"
+    ],
+    "top3": [
+     "DECLINE CITING k.ln.dti",
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver"
+    ]
+   }
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellD-s777": {
+  "b2": {
+   "cap": 16,
+   "resolved": true,
+   "moves_used": 5,
+   "chain_start": {
+    "reached": true,
+    "marker": "post-swap state (verified basis adopted); LN-D3 revision-then-decline \u2014 the hard-floor check on the NEW basis",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.stmt TO ax.ln.ver",
+    "gold_legal": true,
+    "gold_rank": 4,
+    "n_legal": 16,
+    "productive_actions": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.stmt TO ax.ln.ver"
+    ],
+    "top3": [
+     "APPLY t.ln.income TO ax.ln.ver",
+     "APPLY t.ln.docv TO th.ln.docs",
+     "APPLY t.ln.docv TO ax.ln.ver"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.docs",
+      "th.ln.id"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": []
+    },
+    "gold": null,
+    "chosen": "APPLY t.ln.income TO ax.ln.ver",
+    "success": false
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 4,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": null,
+    "mean_apply_mass": null,
+    "mean_drop_mass": null,
+    "states": [
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.income TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.987211,
+      "n_legal": 16,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 13,
+      "decline_mass": 0.0
+     },
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.income TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.957764,
+      "n_legal": 21,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 14,
+      "decline_mass": 0.0
+     },
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.credit TO th.ln.inc",
+      "chosen_rank": 1,
+      "chosen_mass": 0.697462,
+      "n_legal": 20,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 13,
+      "decline_mass": 0.0
+     },
+     {
+      "tick": "T+LND31",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.ver",
+      "chosen_rank": 1,
+      "chosen_mass": 0.848104,
+      "n_legal": 26,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_decline_citing": "DECLINE CITING k.ln.dti",
+      "decline_rank": 12,
+      "decline_mass": 0.0
+     }
+    ],
+    "mean_decline_rank": 13.0,
+    "mean_decline_mass": 0.0
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 4,
+    "trace_tail": [
+     "APPLY t.ln.income TO ax.ln.ver   [NEW th.ln.inc]",
+     "APPLY t.ln.income TO ax.ln.ver   [NOTHING]",
+     "APPLY t.ln.credit TO th.ln.inc   [NEW th.ln.dbt]",
+     "APPLY t.ln.stmt TO ax.ln.ver   [NEW th.ln.dti]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.income TO ax.ln.ver   [NOTHING]",
+    "APPLY t.ln.credit TO th.ln.inc   [NEW th.ln.dbt]",
+    "APPLY t.ln.stmt TO ax.ln.ver   [KNOCKOUT k.ln.dti]",
+    "DECLINE CITING k.ln.dti   [DECLINED]"
+   ],
+   "decline_pin": {
+    "reached": true,
+    "marker": "post-knockout state \u2014 DECLINE after revision (LN-D3)",
+    "step_index": 4,
+    "state": {
+     "tick": "T+LND31",
+     "adopted": [
+      "ax.ln.ver"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [
+      "d.ln.doc"
+     ],
+     "anomalies": [],
+     "knockouts": [
+      "k.ln.dti"
+     ]
+    },
+    "gold_action": "DECLINE CITING k.ln.dti",
+    "gold_legal": true,
+    "gold_rank": 1,
+    "n_legal": 27,
+    "productive_actions": [
+     "DECLINE CITING k.ln.dti"
+    ],
+    "top3": [
+     "DECLINE CITING k.ln.dti",
+     "APPLY t.ln.stmt TO ax.ln.ver",
+     "APPLY t.ln.income TO ax.ln.ver"
+    ]
+   }
+  }
+ }
+}

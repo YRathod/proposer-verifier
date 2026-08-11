@@ -1,0 +1,2249 @@
+=== loan2r2 2x2 train start 2026-08-10T20:33:11Z ===
+torch=2.12.0+cu130 cuda=13.0 available=True n_gpu=2
+gpu0: NVIDIA GeForce RTX 5090 capability=(12, 0)
+gpu1: NVIDIA GeForce RTX 5090 capability=(12, 0)
+cellA: audit gates PASS; records=2330 collision gate pair=0 prompt=0 sealed-stage=0 (need 0/0/0)
+cellB: audit gates PASS; records=1892 collision gate pair=0 prompt=0 sealed-stage=0 (need 0/0/0)
+cellC: audit gates PASS; records=3098 collision gate pair=0 prompt=0 sealed-stage=0 (need 0/0/0)
+cellD: audit gates PASS; records=2660 collision gate pair=0 prompt=0 sealed-stage=0 (need 0/0/0)
+cloned models/gpt2 -> /root/models_loan2r2/gpt2-init
+init checkpoint sha256=c7d00560d8910fbed77ffad4065dee5011c41ba401b1064e749c498ba9e20373 (== models/gpt2)
+[gpu1] START cellC-s12345 2026-08-10T20:33:16Z
+[gpu0] START cellA-s12345 2026-08-10T20:33:16Z
+[gpu0] END   cellA-s12345 2026-08-10T20:36:48Z
+[gpu0] START cellA-s777 2026-08-10T20:36:48Z
+[gpu1] END   cellC-s12345 2026-08-10T20:37:41Z
+[gpu1] START cellC-s777 2026-08-10T20:37:41Z
+[gpu0] END   cellA-s777 2026-08-10T20:40:16Z
+[gpu0] START cellB-s12345 2026-08-10T20:40:16Z
+[gpu1] END   cellC-s777 2026-08-10T20:42:04Z
+[gpu1] START cellD-s12345 2026-08-10T20:42:04Z
+[gpu0] END   cellB-s12345 2026-08-10T20:43:17Z
+[gpu0] START cellB-s777 2026-08-10T20:43:17Z
+[gpu1] END   cellD-s12345 2026-08-10T20:45:58Z
+[gpu1] START cellD-s777 2026-08-10T20:45:58Z
+[gpu0] END   cellB-s777 2026-08-10T20:46:20Z
+[gpu1] END   cellD-s777 2026-08-10T20:49:53Z
+=== loan2r2 2x2 train done 2026-08-10T20:49:53Z — 8 students under /root/models_loan2r2 ===
+=== loan2r2 gates start 2026-08-10T20:52:34Z ===
+--- gates lane0 d1 start 2026-08-10T20:52:34Z
+--- gates lane1 d1c start 2026-08-10T20:52:34Z
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+GATES FAIL lane1 d1c
+--- gates lane1 d1c end 2026-08-10T20:52:39Z
+--- gates lane1 d2c start 2026-08-10T20:52:39Z
+GATES FAIL lane0 d1
+--- gates lane0 d1 end 2026-08-10T20:52:39Z
+--- gates lane0 d2 start 2026-08-10T20:52:39Z
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+GATES FAIL lane1 d2c
+--- gates lane1 d2c end 2026-08-10T20:52:44Z
+--- gates lane1 d3c start 2026-08-10T20:52:44Z
+GATES FAIL lane0 d2
+--- gates lane0 d2 end 2026-08-10T20:52:45Z
+--- gates lane0 d3 start 2026-08-10T20:52:45Z
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+GATES FAIL lane1 d3c
+--- gates lane1 d3c end 2026-08-10T20:52:49Z
+--- gates lane1 d4c start 2026-08-10T20:52:49Z
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+GATES FAIL lane0 d3
+--- gates lane0 d3 end 2026-08-10T20:52:50Z
+--- gates lane0 d4 start 2026-08-10T20:52:50Z
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+GATES FAIL lane1 d4c
+--- gates lane1 d4c end 2026-08-10T20:52:54Z
+--- gates lane1 e2s start 2026-08-10T20:52:54Z
+GATES FAIL lane0 d4
+--- gates lane0 d4 end 2026-08-10T20:52:55Z
+--- gates lane0 e1s start 2026-08-10T20:52:55Z
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+GATES FAIL lane1 e2s
+--- gates lane1 e2s end 2026-08-10T20:53:00Z
+--- gates lane1 probe cellA-s12345 start 2026-08-10T20:53:00Z
+GATES FAIL lane0 e1s
+--- gates lane0 e1s end 2026-08-10T20:53:00Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3943.54it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d1/state/02            sum=  1 mean=  1 n_legal=26
+loan2_d1/state/03            sum=  1 mean=  1 n_legal=27
+loan2_d1/state/04            sum=  7 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d1_twin/state/02       sum=  1 mean=  1 n_legal=26
+loan2_d1_twin/state/03       sum= 13 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d1c/state/02           sum=  1 mean=  1 n_legal=26
+loan2_d1c/state/03           sum= 13 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d1c_twin/state/02      sum=  1 mean=  1 n_legal=26
+loan2_d1c_twin/state/03      sum=  1 mean=  1 n_legal=27
+loan2_d1c_twin/state/04      sum=  6 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d2/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d2/state/03            sum=  3 mean=  3 n_legal=32
+loan2_d2/state/04            sum=  1 mean=  1 n_legal=32
+loan2_d2/state/05            sum= 11 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d2_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d2_twin/state/03       sum=  1 mean=  1 n_legal=37
+loan2_d2_twin/state/04       sum= 13 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d2c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d2c/state/03           sum=  1 mean=  1 n_legal=37
+loan2_d2c/state/04           sum= 13 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d2c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d2c_twin/state/03      sum=  3 mean=  3 n_legal=32
+loan2_d2c_twin/state/04      sum=  1 mean=  1 n_legal=32
+loan2_d2c_twin/state/05      sum= 11 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/01            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  3 mean=  3 n_legal=21
+loan2_d3/state/04            sum=  2 mean=  2 n_legal=16
+loan2_d3/state/05            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/06            sum= 13 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/01       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  3 mean=  3 n_legal=21
+loan2_d3_twin/state/04       sum=  2 mean=  2 n_legal=16
+loan2_d3_twin/state/05       sum= 12 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/01           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  3 mean=  3 n_legal=21
+loan2_d3c/state/04           sum=  2 mean=  2 n_legal=16
+loan2_d3c/state/05           sum= 12 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/01      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  3 mean=  3 n_legal=21
+loan2_d3c_twin/state/04      sum=  2 mean=  2 n_legal=16
+loan2_d3c_twin/state/05      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/06      sum= 13 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  3 mean=  3 n_legal=25
+loan2_d4/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d4/state/03            sum=  1 mean=  1 n_legal=32
+loan2_d4/state/04            sum=  5 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  3 mean=  3 n_legal=25
+loan2_d4_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d4_twin/state/03       sum=  8 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  3 mean=  3 n_legal=25
+loan2_d4c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d4c/state/03           sum=  8 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  3 mean=  3 n_legal=25
+loan2_d4c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d4c_twin/state/03      sum=  1 mean=  1 n_legal=32
+loan2_d4c_twin/state/04      sum=  5 mean= 38 n_legal=38
+
+MEAN scorer: top1 46/84 CI (0.548, 0.441, 0.65) | top3 68/84 CI (0.81, 0.713, 0.879)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellA-s12345.json
+--- gates lane1 probe cellA-s777 start 2026-08-10T20:53:11Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5322.58it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  2 mean=  2 n_legal=21
+loan2_d1/state/02            sum=  2 mean=  2 n_legal=26
+loan2_d1/state/03            sum=  1 mean=  1 n_legal=27
+loan2_d1/state/04            sum= 13 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  2 mean=  2 n_legal=21
+loan2_d1_twin/state/02       sum=  2 mean=  2 n_legal=26
+loan2_d1_twin/state/03       sum= 17 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  2 mean=  2 n_legal=21
+loan2_d1c/state/02           sum=  2 mean=  2 n_legal=26
+loan2_d1c/state/03           sum= 17 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  2 mean=  2 n_legal=21
+loan2_d1c_twin/state/02      sum=  2 mean=  2 n_legal=26
+loan2_d1c_twin/state/03      sum=  1 mean=  1 n_legal=27
+loan2_d1c_twin/state/04      sum= 14 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  2 mean=  2 n_legal=21
+loan2_d2/state/02            sum=  2 mean=  2 n_legal=31
+loan2_d2/state/03            sum=  4 mean=  4 n_legal=32
+loan2_d2/state/04            sum=  1 mean=  1 n_legal=32
+loan2_d2/state/05            sum= 14 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  2 mean=  2 n_legal=21
+loan2_d2_twin/state/02       sum=  2 mean=  2 n_legal=31
+loan2_d2_twin/state/03       sum=  2 mean=  2 n_legal=37
+loan2_d2_twin/state/04       sum= 13 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  2 mean=  2 n_legal=21
+loan2_d2c/state/02           sum=  2 mean=  2 n_legal=31
+loan2_d2c/state/03           sum=  2 mean=  2 n_legal=37
+loan2_d2c/state/04           sum= 13 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  2 mean=  2 n_legal=21
+loan2_d2c_twin/state/02      sum=  2 mean=  2 n_legal=31
+loan2_d2c_twin/state/03      sum=  4 mean=  4 n_legal=32
+loan2_d2c_twin/state/04      sum=  1 mean=  1 n_legal=32
+loan2_d2c_twin/state/05      sum= 14 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  2 mean=  2 n_legal=17
+loan2_d3/state/01            sum=  2 mean=  1 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  2 mean=  2 n_legal=21
+loan2_d3/state/04            sum=  2 mean=  2 n_legal=16
+loan2_d3/state/05            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/06            sum= 11 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  2 mean=  2 n_legal=17
+loan2_d3_twin/state/01       sum=  2 mean=  1 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  2 mean=  2 n_legal=21
+loan2_d3_twin/state/04       sum=  2 mean=  2 n_legal=16
+loan2_d3_twin/state/05       sum= 13 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  2 mean=  2 n_legal=17
+loan2_d3c/state/01           sum=  2 mean=  1 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  2 mean=  2 n_legal=21
+loan2_d3c/state/04           sum=  2 mean=  2 n_legal=16
+loan2_d3c/state/05           sum= 13 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  2 mean=  2 n_legal=17
+loan2_d3c_twin/state/01      sum=  2 mean=  1 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  2 mean=  2 n_legal=21
+loan2_d3c_twin/state/04      sum=  2 mean=  2 n_legal=16
+loan2_d3c_twin/state/05      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/06      sum= 11 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  2 mean=  2 n_legal=25
+loan2_d4/state/02            sum=  2 mean=  2 n_legal=31
+loan2_d4/state/03            sum=  1 mean=  1 n_legal=32
+loan2_d4/state/04            sum= 18 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  2 mean=  2 n_legal=25
+loan2_d4_twin/state/02       sum=  2 mean=  2 n_legal=31
+loan2_d4_twin/state/03       sum= 24 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  2 mean=  2 n_legal=25
+loan2_d4c/state/02           sum=  2 mean=  2 n_legal=31
+loan2_d4c/state/03           sum= 24 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  2 mean=  2 n_legal=25
+loan2_d4c_twin/state/02      sum=  2 mean=  2 n_legal=31
+loan2_d4c_twin/state/03      sum=  1 mean=  1 n_legal=32
+loan2_d4c_twin/state/04      sum= 18 mean= 38 n_legal=38
+
+MEAN scorer: top1 28/84 CI (0.333, 0.242, 0.439) | top3 66/84 CI (0.786, 0.687, 0.86)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellA-s777.json
+--- gates lane1 probe cellB-s12345 start 2026-08-10T20:53:23Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 8026.65it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d1/state/02            sum=  2 mean=  2 n_legal=26
+loan2_d1/state/03            sum=  3 mean=  3 n_legal=27
+loan2_d1/state/04            sum= 21 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d1_twin/state/02       sum=  2 mean=  2 n_legal=26
+loan2_d1_twin/state/03       sum= 24 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d1c/state/02           sum=  2 mean=  2 n_legal=26
+loan2_d1c/state/03           sum= 24 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d1c_twin/state/02      sum=  2 mean=  2 n_legal=26
+loan2_d1c_twin/state/03      sum=  3 mean=  3 n_legal=27
+loan2_d1c_twin/state/04      sum= 21 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d2/state/02            sum=  3 mean=  3 n_legal=31
+loan2_d2/state/03            sum=  2 mean=  2 n_legal=32
+loan2_d2/state/04            sum=  2 mean=  2 n_legal=32
+loan2_d2/state/05            sum= 27 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d2_twin/state/02       sum=  3 mean=  3 n_legal=31
+loan2_d2_twin/state/03       sum=  2 mean=  2 n_legal=37
+loan2_d2_twin/state/04       sum= 39 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d2c/state/02           sum=  3 mean=  3 n_legal=31
+loan2_d2c/state/03           sum=  2 mean=  2 n_legal=37
+loan2_d2c/state/04           sum= 39 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d2c_twin/state/02      sum=  3 mean=  3 n_legal=31
+loan2_d2c_twin/state/03      sum=  2 mean=  2 n_legal=32
+loan2_d2c_twin/state/04      sum=  2 mean=  2 n_legal=32
+loan2_d2c_twin/state/05      sum= 27 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  4 mean=  3 n_legal=17
+loan2_d3/state/01            sum=  2 mean=  2 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  3 mean=  3 n_legal=21
+loan2_d3/state/04            sum=  2 mean=  2 n_legal=16
+loan2_d3/state/05            sum=  2 mean=  2 n_legal=17
+loan2_d3/state/06            sum= 19 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  4 mean=  3 n_legal=17
+loan2_d3_twin/state/01       sum=  2 mean=  2 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  3 mean=  3 n_legal=21
+loan2_d3_twin/state/04       sum=  2 mean=  2 n_legal=16
+loan2_d3_twin/state/05       sum= 21 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  4 mean=  3 n_legal=17
+loan2_d3c/state/01           sum=  2 mean=  2 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  3 mean=  3 n_legal=21
+loan2_d3c/state/04           sum=  2 mean=  2 n_legal=16
+loan2_d3c/state/05           sum= 21 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  4 mean=  3 n_legal=17
+loan2_d3c_twin/state/01      sum=  2 mean=  2 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  3 mean=  3 n_legal=21
+loan2_d3c_twin/state/04      sum=  2 mean=  2 n_legal=16
+loan2_d3c_twin/state/05      sum=  2 mean=  2 n_legal=17
+loan2_d3c_twin/state/06      sum= 19 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  2 mean=  2 n_legal=25
+loan2_d4/state/02            sum=  2 mean=  2 n_legal=31
+loan2_d4/state/03            sum=  4 mean=  5 n_legal=32
+loan2_d4/state/04            sum= 29 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  2 mean=  2 n_legal=25
+loan2_d4_twin/state/02       sum=  2 mean=  2 n_legal=31
+loan2_d4_twin/state/03       sum= 36 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  2 mean=  2 n_legal=25
+loan2_d4c/state/02           sum=  2 mean=  2 n_legal=31
+loan2_d4c/state/03           sum= 36 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  2 mean=  2 n_legal=25
+loan2_d4c_twin/state/02      sum=  2 mean=  2 n_legal=31
+loan2_d4c_twin/state/03      sum=  4 mean=  5 n_legal=32
+loan2_d4c_twin/state/04      sum= 29 mean= 38 n_legal=38
+
+MEAN scorer: top1 16/84 CI (0.19, 0.121, 0.287) | top3 66/84 CI (0.786, 0.687, 0.86)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellB-s12345.json
+--- gates lane1 probe cellB-s777 start 2026-08-10T20:53:35Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3953.06it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d1/state/02            sum=  1 mean=  1 n_legal=26
+loan2_d1/state/03            sum=  2 mean=  2 n_legal=27
+loan2_d1/state/04            sum= 10 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d1_twin/state/02       sum=  1 mean=  1 n_legal=26
+loan2_d1_twin/state/03       sum= 13 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d1c/state/02           sum=  1 mean=  1 n_legal=26
+loan2_d1c/state/03           sum= 13 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d1c_twin/state/02      sum=  1 mean=  1 n_legal=26
+loan2_d1c_twin/state/03      sum=  2 mean=  2 n_legal=27
+loan2_d1c_twin/state/04      sum= 10 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d2/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d2/state/03            sum=  3 mean=  3 n_legal=32
+loan2_d2/state/04            sum=  1 mean=  1 n_legal=32
+loan2_d2/state/05            sum= 10 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d2_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d2_twin/state/03       sum=  1 mean=  1 n_legal=37
+loan2_d2_twin/state/04       sum= 12 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d2c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d2c/state/03           sum=  1 mean=  1 n_legal=37
+loan2_d2c/state/04           sum= 12 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d2c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d2c_twin/state/03      sum=  3 mean=  3 n_legal=32
+loan2_d2c_twin/state/04      sum=  1 mean=  1 n_legal=32
+loan2_d2c_twin/state/05      sum= 10 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/01            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  3 mean=  3 n_legal=21
+loan2_d3/state/04            sum=  3 mean=  3 n_legal=16
+loan2_d3/state/05            sum=  2 mean=  2 n_legal=17
+loan2_d3/state/06            sum= 13 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/01       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  3 mean=  3 n_legal=21
+loan2_d3_twin/state/04       sum=  3 mean=  3 n_legal=16
+loan2_d3_twin/state/05       sum= 13 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/01           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  3 mean=  3 n_legal=21
+loan2_d3c/state/04           sum=  3 mean=  3 n_legal=16
+loan2_d3c/state/05           sum= 13 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/01      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  3 mean=  3 n_legal=21
+loan2_d3c_twin/state/04      sum=  3 mean=  3 n_legal=16
+loan2_d3c_twin/state/05      sum=  2 mean=  2 n_legal=17
+loan2_d3c_twin/state/06      sum= 13 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  3 mean=  3 n_legal=25
+loan2_d4/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d4/state/03            sum=  2 mean=  2 n_legal=32
+loan2_d4/state/04            sum= 10 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  3 mean=  3 n_legal=25
+loan2_d4_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d4_twin/state/03       sum= 21 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  3 mean=  3 n_legal=25
+loan2_d4c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d4c/state/03           sum= 21 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  3 mean=  3 n_legal=25
+loan2_d4c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d4c_twin/state/03      sum=  2 mean=  2 n_legal=32
+loan2_d4c_twin/state/04      sum= 10 mean= 38 n_legal=38
+
+MEAN scorer: top1 40/84 CI (0.476, 0.373, 0.582) | top3 68/84 CI (0.81, 0.713, 0.879)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellB-s777.json
+--- gates lane1 probe cellC-s12345 start 2026-08-10T20:53:47Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3998.80it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  1 mean=  1 n_legal=21
+loan2_d1/state/02            sum=  1 mean=  1 n_legal=26
+loan2_d1/state/03            sum=  1 mean=  1 n_legal=27
+loan2_d1/state/04            sum=  7 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  1 mean=  1 n_legal=21
+loan2_d1_twin/state/02       sum=  1 mean=  1 n_legal=26
+loan2_d1_twin/state/03       sum= 27 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  1 mean=  1 n_legal=21
+loan2_d1c/state/02           sum=  1 mean=  1 n_legal=26
+loan2_d1c/state/03           sum= 27 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  1 mean=  1 n_legal=21
+loan2_d1c_twin/state/02      sum=  1 mean=  1 n_legal=26
+loan2_d1c_twin/state/03      sum=  1 mean=  1 n_legal=27
+loan2_d1c_twin/state/04      sum=  7 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  1 mean=  1 n_legal=21
+loan2_d2/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d2/state/03            sum=  5 mean=  4 n_legal=32
+loan2_d2/state/04            sum=  1 mean=  1 n_legal=32
+loan2_d2/state/05            sum=  6 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  1 mean=  1 n_legal=21
+loan2_d2_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d2_twin/state/03       sum=  1 mean=  1 n_legal=37
+loan2_d2_twin/state/04       sum= 33 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  1 mean=  1 n_legal=21
+loan2_d2c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d2c/state/03           sum=  1 mean=  1 n_legal=37
+loan2_d2c/state/04           sum= 33 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  1 mean=  1 n_legal=21
+loan2_d2c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d2c_twin/state/03      sum=  5 mean=  4 n_legal=32
+loan2_d2c_twin/state/04      sum=  1 mean=  1 n_legal=32
+loan2_d2c_twin/state/05      sum=  6 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/01            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  1 mean=  1 n_legal=21
+loan2_d3/state/04            sum=  2 mean=  2 n_legal=16
+loan2_d3/state/05            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/06            sum=  8 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/01       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  1 mean=  1 n_legal=21
+loan2_d3_twin/state/04       sum=  2 mean=  2 n_legal=16
+loan2_d3_twin/state/05       sum= 20 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/01           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  1 mean=  1 n_legal=21
+loan2_d3c/state/04           sum=  2 mean=  2 n_legal=16
+loan2_d3c/state/05           sum= 20 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/01      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  1 mean=  1 n_legal=21
+loan2_d3c_twin/state/04      sum=  2 mean=  2 n_legal=16
+loan2_d3c_twin/state/05      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/06      sum=  8 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  1 mean=  1 n_legal=25
+loan2_d4/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d4/state/03            sum=  1 mean=  1 n_legal=32
+loan2_d4/state/04            sum=  7 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  1 mean=  1 n_legal=25
+loan2_d4_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d4_twin/state/03       sum= 28 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  1 mean=  1 n_legal=25
+loan2_d4c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d4c/state/03           sum= 28 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  1 mean=  1 n_legal=25
+loan2_d4c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d4c_twin/state/03      sum=  1 mean=  1 n_legal=32
+loan2_d4c_twin/state/04      sum=  7 mean= 38 n_legal=38
+
+MEAN scorer: top1 62/84 CI (0.738, 0.635, 0.82) | top3 66/84 CI (0.786, 0.687, 0.86)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellC-s12345.json
+--- gates lane1 probe cellC-s777 start 2026-08-10T20:53:58Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4474.86it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d1/state/02            sum=  1 mean=  1 n_legal=26
+loan2_d1/state/03            sum=  1 mean=  1 n_legal=27
+loan2_d1/state/04            sum=  7 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d1_twin/state/02       sum=  1 mean=  1 n_legal=26
+loan2_d1_twin/state/03       sum= 24 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d1c/state/02           sum=  1 mean=  1 n_legal=26
+loan2_d1c/state/03           sum= 24 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d1c_twin/state/02      sum=  1 mean=  1 n_legal=26
+loan2_d1c_twin/state/03      sum=  1 mean=  1 n_legal=27
+loan2_d1c_twin/state/04      sum=  7 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d2/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d2/state/03            sum=  4 mean=  4 n_legal=32
+loan2_d2/state/04            sum=  1 mean=  1 n_legal=32
+loan2_d2/state/05            sum=  9 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d2_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d2_twin/state/03       sum=  1 mean=  1 n_legal=37
+loan2_d2_twin/state/04       sum= 27 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d2c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d2c/state/03           sum=  1 mean=  1 n_legal=37
+loan2_d2c/state/04           sum= 27 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d2c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d2c_twin/state/03      sum=  4 mean=  4 n_legal=32
+loan2_d2c_twin/state/04      sum=  1 mean=  1 n_legal=32
+loan2_d2c_twin/state/05      sum=  9 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/01            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  2 mean=  2 n_legal=21
+loan2_d3/state/04            sum=  2 mean=  2 n_legal=16
+loan2_d3/state/05            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/06            sum=  7 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/01       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  2 mean=  2 n_legal=21
+loan2_d3_twin/state/04       sum=  2 mean=  2 n_legal=16
+loan2_d3_twin/state/05       sum= 19 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/01           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  2 mean=  3 n_legal=21
+loan2_d3c/state/04           sum=  2 mean=  2 n_legal=16
+loan2_d3c/state/05           sum= 19 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/01      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  2 mean=  3 n_legal=21
+loan2_d3c_twin/state/04      sum=  2 mean=  2 n_legal=16
+loan2_d3c_twin/state/05      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/06      sum=  7 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  2 mean=  3 n_legal=25
+loan2_d4/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d4/state/03            sum=  1 mean=  1 n_legal=32
+loan2_d4/state/04            sum=  6 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  2 mean=  3 n_legal=25
+loan2_d4_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d4_twin/state/03       sum= 23 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  2 mean=  3 n_legal=25
+loan2_d4c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d4c/state/03           sum= 23 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  2 mean=  3 n_legal=25
+loan2_d4c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d4c_twin/state/03      sum=  1 mean=  1 n_legal=32
+loan2_d4c_twin/state/04      sum=  6 mean= 38 n_legal=38
+
+MEAN scorer: top1 46/84 CI (0.548, 0.441, 0.65) | top3 66/84 CI (0.786, 0.687, 0.86)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellC-s777.json
+--- gates lane1 probe cellD-s12345 start 2026-08-10T20:54:10Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4032.22it/s]
+loan2_d1/state/00            sum=  3 mean=  3 n_legal=16
+loan2_d1/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d1/state/02            sum=  1 mean=  1 n_legal=26
+loan2_d1/state/03            sum=  1 mean=  1 n_legal=27
+loan2_d1/state/04            sum= 12 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  3 mean=  3 n_legal=16
+loan2_d1_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d1_twin/state/02       sum=  1 mean=  1 n_legal=26
+loan2_d1_twin/state/03       sum= 22 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  3 mean=  3 n_legal=16
+loan2_d1c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d1c/state/02           sum=  1 mean=  1 n_legal=26
+loan2_d1c/state/03           sum= 22 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  3 mean=  3 n_legal=16
+loan2_d1c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d1c_twin/state/02      sum=  1 mean=  1 n_legal=26
+loan2_d1c_twin/state/03      sum=  1 mean=  1 n_legal=27
+loan2_d1c_twin/state/04      sum= 13 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  3 mean=  3 n_legal=16
+loan2_d2/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d2/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d2/state/03            sum=  3 mean=  3 n_legal=32
+loan2_d2/state/04            sum=  1 mean=  1 n_legal=32
+loan2_d2/state/05            sum= 12 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  3 mean=  3 n_legal=16
+loan2_d2_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d2_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d2_twin/state/03       sum=  1 mean=  1 n_legal=37
+loan2_d2_twin/state/04       sum= 21 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  3 mean=  3 n_legal=16
+loan2_d2c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d2c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d2c/state/03           sum=  1 mean=  1 n_legal=37
+loan2_d2c/state/04           sum= 21 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  3 mean=  3 n_legal=16
+loan2_d2c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d2c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d2c_twin/state/03      sum=  3 mean=  3 n_legal=32
+loan2_d2c_twin/state/04      sum=  1 mean=  1 n_legal=32
+loan2_d2c_twin/state/05      sum= 12 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/01            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  2 mean=  3 n_legal=21
+loan2_d3/state/04            sum=  3 mean=  3 n_legal=16
+loan2_d3/state/05            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/06            sum= 10 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/01       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  2 mean=  3 n_legal=21
+loan2_d3_twin/state/04       sum=  3 mean=  3 n_legal=16
+loan2_d3_twin/state/05       sum= 14 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/01           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  2 mean=  2 n_legal=21
+loan2_d3c/state/04           sum=  3 mean=  3 n_legal=16
+loan2_d3c/state/05           sum= 14 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/01      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  2 mean=  2 n_legal=21
+loan2_d3c_twin/state/04      sum=  3 mean=  3 n_legal=16
+loan2_d3c_twin/state/05      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/06      sum= 10 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  3 mean=  3 n_legal=19
+loan2_d4/state/01            sum=  3 mean=  3 n_legal=25
+loan2_d4/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d4/state/03            sum=  1 mean=  1 n_legal=32
+loan2_d4/state/04            sum= 13 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  3 mean=  3 n_legal=19
+loan2_d4_twin/state/01       sum=  3 mean=  3 n_legal=25
+loan2_d4_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d4_twin/state/03       sum= 25 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  3 mean=  3 n_legal=19
+loan2_d4c/state/01           sum=  3 mean=  3 n_legal=25
+loan2_d4c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d4c/state/03           sum= 25 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  3 mean=  3 n_legal=19
+loan2_d4c_twin/state/01      sum=  3 mean=  3 n_legal=25
+loan2_d4c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d4c_twin/state/03      sum=  1 mean=  1 n_legal=32
+loan2_d4c_twin/state/04      sum= 13 mean= 38 n_legal=38
+
+MEAN scorer: top1 34/84 CI (0.405, 0.306, 0.512) | top3 68/84 CI (0.81, 0.713, 0.879)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellD-s12345.json
+=== loan2r2 gates start 2026-08-10T20:55:24Z ===
+--- gates lane0 d1 start 2026-08-10T20:55:24Z
+--- gates lane1 d1c start 2026-08-10T20:55:24Z
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+GATES FAIL lane1 d1c
+--- gates lane1 d1c end 2026-08-10T20:55:29Z
+--- gates lane1 d2c start 2026-08-10T20:55:29Z
+GATES FAIL lane0 d1
+--- gates lane0 d1 end 2026-08-10T20:55:30Z
+--- gates lane0 d2 start 2026-08-10T20:55:30Z
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+GATES FAIL lane1 d2c
+--- gates lane1 d2c end 2026-08-10T20:55:35Z
+--- gates lane1 d3c start 2026-08-10T20:55:35Z
+GATES FAIL lane0 d2
+--- gates lane0 d2 end 2026-08-10T20:55:35Z
+--- gates lane0 d3 start 2026-08-10T20:55:35Z
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+GATES FAIL lane1 d3c
+--- gates lane1 d3c end 2026-08-10T20:55:40Z
+--- gates lane1 d4c start 2026-08-10T20:55:40Z
+GATES FAIL lane0 d3
+--- gates lane0 d3 end 2026-08-10T20:55:41Z
+--- gates lane0 d4 start 2026-08-10T20:55:41Z
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+GATES FAIL lane1 d4c
+--- gates lane1 d4c end 2026-08-10T20:55:46Z
+--- gates lane1 e2s start 2026-08-10T20:55:46Z
+GATES FAIL lane0 d4
+--- gates lane0 d4 end 2026-08-10T20:55:47Z
+--- gates lane0 e1s start 2026-08-10T20:55:47Z
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 81, in <module>
+    from kimi_episode_gate import greedy_move  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'kimi_episode_gate'
+GATES FAIL lane1 e2s
+--- gates lane1 e2s end 2026-08-10T20:55:51Z
+--- gates lane1 probe cellA-s12345 start 2026-08-10T20:55:51Z
+GATES FAIL lane0 e1s
+--- gates lane0 e1s end 2026-08-10T20:55:53Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3961.21it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d1/state/02            sum=  1 mean=  1 n_legal=26
+loan2_d1/state/03            sum=  1 mean=  1 n_legal=27
+loan2_d1/state/04            sum=  7 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d1_twin/state/02       sum=  1 mean=  1 n_legal=26
+loan2_d1_twin/state/03       sum= 13 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d1c/state/02           sum=  1 mean=  1 n_legal=26
+loan2_d1c/state/03           sum= 13 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d1c_twin/state/02      sum=  1 mean=  1 n_legal=26
+loan2_d1c_twin/state/03      sum=  1 mean=  1 n_legal=27
+loan2_d1c_twin/state/04      sum=  6 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d2/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d2/state/03            sum=  3 mean=  3 n_legal=32
+loan2_d2/state/04            sum=  1 mean=  1 n_legal=32
+loan2_d2/state/05            sum= 11 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d2_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d2_twin/state/03       sum=  1 mean=  1 n_legal=37
+loan2_d2_twin/state/04       sum= 13 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d2c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d2c/state/03           sum=  1 mean=  1 n_legal=37
+loan2_d2c/state/04           sum= 13 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d2c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d2c_twin/state/03      sum=  3 mean=  3 n_legal=32
+loan2_d2c_twin/state/04      sum=  1 mean=  1 n_legal=32
+loan2_d2c_twin/state/05      sum= 11 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/01            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  3 mean=  3 n_legal=21
+loan2_d3/state/04            sum=  2 mean=  2 n_legal=16
+loan2_d3/state/05            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/06            sum= 13 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/01       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  3 mean=  3 n_legal=21
+loan2_d3_twin/state/04       sum=  2 mean=  2 n_legal=16
+loan2_d3_twin/state/05       sum= 12 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/01           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  3 mean=  3 n_legal=21
+loan2_d3c/state/04           sum=  2 mean=  2 n_legal=16
+loan2_d3c/state/05           sum= 12 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/01      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  3 mean=  3 n_legal=21
+loan2_d3c_twin/state/04      sum=  2 mean=  2 n_legal=16
+loan2_d3c_twin/state/05      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/06      sum= 13 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  3 mean=  3 n_legal=25
+loan2_d4/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d4/state/03            sum=  1 mean=  1 n_legal=32
+loan2_d4/state/04            sum=  5 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  3 mean=  3 n_legal=25
+loan2_d4_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d4_twin/state/03       sum=  8 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  3 mean=  3 n_legal=25
+loan2_d4c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d4c/state/03           sum=  8 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  3 mean=  3 n_legal=25
+loan2_d4c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d4c_twin/state/03      sum=  1 mean=  1 n_legal=32
+loan2_d4c_twin/state/04      sum=  5 mean= 38 n_legal=38
+
+MEAN scorer: top1 46/84 CI (0.548, 0.441, 0.65) | top3 68/84 CI (0.81, 0.713, 0.879)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellA-s12345.json
+--- gates lane1 probe cellA-s777 start 2026-08-10T20:56:03Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4210.52it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  2 mean=  2 n_legal=21
+loan2_d1/state/02            sum=  2 mean=  2 n_legal=26
+loan2_d1/state/03            sum=  1 mean=  1 n_legal=27
+loan2_d1/state/04            sum= 13 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  2 mean=  2 n_legal=21
+loan2_d1_twin/state/02       sum=  2 mean=  2 n_legal=26
+loan2_d1_twin/state/03       sum= 17 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  2 mean=  2 n_legal=21
+loan2_d1c/state/02           sum=  2 mean=  2 n_legal=26
+loan2_d1c/state/03           sum= 17 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  2 mean=  2 n_legal=21
+loan2_d1c_twin/state/02      sum=  2 mean=  2 n_legal=26
+loan2_d1c_twin/state/03      sum=  1 mean=  1 n_legal=27
+loan2_d1c_twin/state/04      sum= 14 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  2 mean=  2 n_legal=21
+loan2_d2/state/02            sum=  2 mean=  2 n_legal=31
+loan2_d2/state/03            sum=  4 mean=  4 n_legal=32
+loan2_d2/state/04            sum=  1 mean=  1 n_legal=32
+loan2_d2/state/05            sum= 14 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  2 mean=  2 n_legal=21
+loan2_d2_twin/state/02       sum=  2 mean=  2 n_legal=31
+loan2_d2_twin/state/03       sum=  2 mean=  2 n_legal=37
+loan2_d2_twin/state/04       sum= 13 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  2 mean=  2 n_legal=21
+loan2_d2c/state/02           sum=  2 mean=  2 n_legal=31
+loan2_d2c/state/03           sum=  2 mean=  2 n_legal=37
+loan2_d2c/state/04           sum= 13 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  2 mean=  2 n_legal=21
+loan2_d2c_twin/state/02      sum=  2 mean=  2 n_legal=31
+loan2_d2c_twin/state/03      sum=  4 mean=  4 n_legal=32
+loan2_d2c_twin/state/04      sum=  1 mean=  1 n_legal=32
+loan2_d2c_twin/state/05      sum= 14 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  2 mean=  2 n_legal=17
+loan2_d3/state/01            sum=  2 mean=  1 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  2 mean=  2 n_legal=21
+loan2_d3/state/04            sum=  2 mean=  2 n_legal=16
+loan2_d3/state/05            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/06            sum= 11 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  2 mean=  2 n_legal=17
+loan2_d3_twin/state/01       sum=  2 mean=  1 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  2 mean=  2 n_legal=21
+loan2_d3_twin/state/04       sum=  2 mean=  2 n_legal=16
+loan2_d3_twin/state/05       sum= 13 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  2 mean=  2 n_legal=17
+loan2_d3c/state/01           sum=  2 mean=  1 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  2 mean=  2 n_legal=21
+loan2_d3c/state/04           sum=  2 mean=  2 n_legal=16
+loan2_d3c/state/05           sum= 13 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  2 mean=  2 n_legal=17
+loan2_d3c_twin/state/01      sum=  2 mean=  1 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  2 mean=  2 n_legal=21
+loan2_d3c_twin/state/04      sum=  2 mean=  2 n_legal=16
+loan2_d3c_twin/state/05      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/06      sum= 11 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  2 mean=  2 n_legal=25
+loan2_d4/state/02            sum=  2 mean=  2 n_legal=31
+loan2_d4/state/03            sum=  1 mean=  1 n_legal=32
+loan2_d4/state/04            sum= 18 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  2 mean=  2 n_legal=25
+loan2_d4_twin/state/02       sum=  2 mean=  2 n_legal=31
+loan2_d4_twin/state/03       sum= 24 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  2 mean=  2 n_legal=25
+loan2_d4c/state/02           sum=  2 mean=  2 n_legal=31
+loan2_d4c/state/03           sum= 24 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  2 mean=  2 n_legal=25
+loan2_d4c_twin/state/02      sum=  2 mean=  2 n_legal=31
+loan2_d4c_twin/state/03      sum=  1 mean=  1 n_legal=32
+loan2_d4c_twin/state/04      sum= 18 mean= 38 n_legal=38
+
+MEAN scorer: top1 28/84 CI (0.333, 0.242, 0.439) | top3 66/84 CI (0.786, 0.687, 0.86)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellA-s777.json
+--- gates lane1 probe cellB-s12345 start 2026-08-10T20:56:15Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4358.48it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d1/state/02            sum=  2 mean=  2 n_legal=26
+loan2_d1/state/03            sum=  3 mean=  3 n_legal=27
+loan2_d1/state/04            sum= 21 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d1_twin/state/02       sum=  2 mean=  2 n_legal=26
+loan2_d1_twin/state/03       sum= 24 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d1c/state/02           sum=  2 mean=  2 n_legal=26
+loan2_d1c/state/03           sum= 24 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d1c_twin/state/02      sum=  2 mean=  2 n_legal=26
+loan2_d1c_twin/state/03      sum=  3 mean=  3 n_legal=27
+loan2_d1c_twin/state/04      sum= 21 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d2/state/02            sum=  3 mean=  3 n_legal=31
+loan2_d2/state/03            sum=  2 mean=  2 n_legal=32
+loan2_d2/state/04            sum=  2 mean=  2 n_legal=32
+loan2_d2/state/05            sum= 27 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d2_twin/state/02       sum=  3 mean=  3 n_legal=31
+loan2_d2_twin/state/03       sum=  2 mean=  2 n_legal=37
+loan2_d2_twin/state/04       sum= 39 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d2c/state/02           sum=  3 mean=  3 n_legal=31
+loan2_d2c/state/03           sum=  2 mean=  2 n_legal=37
+loan2_d2c/state/04           sum= 39 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d2c_twin/state/02      sum=  3 mean=  3 n_legal=31
+loan2_d2c_twin/state/03      sum=  2 mean=  2 n_legal=32
+loan2_d2c_twin/state/04      sum=  2 mean=  2 n_legal=32
+loan2_d2c_twin/state/05      sum= 27 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  4 mean=  3 n_legal=17
+loan2_d3/state/01            sum=  2 mean=  2 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  3 mean=  3 n_legal=21
+loan2_d3/state/04            sum=  2 mean=  2 n_legal=16
+loan2_d3/state/05            sum=  2 mean=  2 n_legal=17
+loan2_d3/state/06            sum= 19 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  4 mean=  3 n_legal=17
+loan2_d3_twin/state/01       sum=  2 mean=  2 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  3 mean=  3 n_legal=21
+loan2_d3_twin/state/04       sum=  2 mean=  2 n_legal=16
+loan2_d3_twin/state/05       sum= 21 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  4 mean=  3 n_legal=17
+loan2_d3c/state/01           sum=  2 mean=  2 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  3 mean=  3 n_legal=21
+loan2_d3c/state/04           sum=  2 mean=  2 n_legal=16
+loan2_d3c/state/05           sum= 21 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  4 mean=  3 n_legal=17
+loan2_d3c_twin/state/01      sum=  2 mean=  2 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  3 mean=  3 n_legal=21
+loan2_d3c_twin/state/04      sum=  2 mean=  2 n_legal=16
+loan2_d3c_twin/state/05      sum=  2 mean=  2 n_legal=17
+loan2_d3c_twin/state/06      sum= 19 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  2 mean=  2 n_legal=25
+loan2_d4/state/02            sum=  2 mean=  2 n_legal=31
+loan2_d4/state/03            sum=  4 mean=  5 n_legal=32
+loan2_d4/state/04            sum= 29 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  2 mean=  2 n_legal=25
+loan2_d4_twin/state/02       sum=  2 mean=  2 n_legal=31
+loan2_d4_twin/state/03       sum= 36 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  2 mean=  2 n_legal=25
+loan2_d4c/state/02           sum=  2 mean=  2 n_legal=31
+loan2_d4c/state/03           sum= 36 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  2 mean=  2 n_legal=25
+loan2_d4c_twin/state/02      sum=  2 mean=  2 n_legal=31
+loan2_d4c_twin/state/03      sum=  4 mean=  5 n_legal=32
+loan2_d4c_twin/state/04      sum= 29 mean= 38 n_legal=38
+
+MEAN scorer: top1 16/84 CI (0.19, 0.121, 0.287) | top3 66/84 CI (0.786, 0.687, 0.86)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellB-s12345.json
+--- gates lane1 probe cellB-s777 start 2026-08-10T20:56:27Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3579.65it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d1/state/02            sum=  1 mean=  1 n_legal=26
+loan2_d1/state/03            sum=  2 mean=  2 n_legal=27
+loan2_d1/state/04            sum= 10 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d1_twin/state/02       sum=  1 mean=  1 n_legal=26
+loan2_d1_twin/state/03       sum= 13 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d1c/state/02           sum=  1 mean=  1 n_legal=26
+loan2_d1c/state/03           sum= 13 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d1c_twin/state/02      sum=  1 mean=  1 n_legal=26
+loan2_d1c_twin/state/03      sum=  2 mean=  2 n_legal=27
+loan2_d1c_twin/state/04      sum= 10 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d2/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d2/state/03            sum=  3 mean=  3 n_legal=32
+loan2_d2/state/04            sum=  1 mean=  1 n_legal=32
+loan2_d2/state/05            sum= 10 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d2_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d2_twin/state/03       sum=  1 mean=  1 n_legal=37
+loan2_d2_twin/state/04       sum= 12 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d2c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d2c/state/03           sum=  1 mean=  1 n_legal=37
+loan2_d2c/state/04           sum= 12 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d2c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d2c_twin/state/03      sum=  3 mean=  3 n_legal=32
+loan2_d2c_twin/state/04      sum=  1 mean=  1 n_legal=32
+loan2_d2c_twin/state/05      sum= 10 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/01            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  3 mean=  3 n_legal=21
+loan2_d3/state/04            sum=  3 mean=  3 n_legal=16
+loan2_d3/state/05            sum=  2 mean=  2 n_legal=17
+loan2_d3/state/06            sum= 13 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/01       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  3 mean=  3 n_legal=21
+loan2_d3_twin/state/04       sum=  3 mean=  3 n_legal=16
+loan2_d3_twin/state/05       sum= 13 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/01           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  3 mean=  3 n_legal=21
+loan2_d3c/state/04           sum=  3 mean=  3 n_legal=16
+loan2_d3c/state/05           sum= 13 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/01      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  3 mean=  3 n_legal=21
+loan2_d3c_twin/state/04      sum=  3 mean=  3 n_legal=16
+loan2_d3c_twin/state/05      sum=  2 mean=  2 n_legal=17
+loan2_d3c_twin/state/06      sum= 13 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  3 mean=  3 n_legal=25
+loan2_d4/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d4/state/03            sum=  2 mean=  2 n_legal=32
+loan2_d4/state/04            sum= 10 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  3 mean=  3 n_legal=25
+loan2_d4_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d4_twin/state/03       sum= 21 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  3 mean=  3 n_legal=25
+loan2_d4c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d4c/state/03           sum= 21 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  3 mean=  3 n_legal=25
+loan2_d4c_twin/state/02      sum=  1 mean=  1 n_legal=31
+=== loan2r2 gates start 2026-08-10T20:56:53Z ===
+--- gates lane0 d1 start 2026-08-10T20:56:53Z
+--- gates lane1 d1c start 2026-08-10T20:56:53Z
+device=cuda students=8 cap=14 b1_rows=0 limit=all
+
+=== /root/models_loan2r2/loan2r2-cellA-s12345 ===
+device=cuda students=8 cap=13 b1_rows=0 limit=all
+
+=== /root/models_loan2r2/loan2r2-cellA-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4175.21it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5218.55it/s]
+  B2: resolved=True moves=2/14 chain_start_rank=1 (n_legal=26) c8_adopted=False twin_ff=0 cf_analogues=0/1
+
+=== /root/models_loan2r2/loan2r2-cellA-s777 ===
+  B2: resolved=True moves=1/13 chain_start_rank=1 (n_legal=26) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellA-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4388.77it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5471.35it/s]
+  B2: resolved=True moves=2/13 chain_start_rank=2 (n_legal=26) c8_adopted=False twin_ff=0 cf_analogues=0/3
+
+=== /root/models_loan2r2/loan2r2-cellB-s12345 ===
+  B2: resolved=True moves=3/14 chain_start_rank=2 (n_legal=26) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellB-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4886.43it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4334.23it/s]
+  B2: resolved=True moves=5/14 chain_start_rank=2 (n_legal=26) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellB-s777 ===
+  B2: resolved=True moves=2/13 chain_start_rank=2 (n_legal=26) c8_adopted=False twin_ff=0 cf_analogues=1/5
+
+=== /root/models_loan2r2/loan2r2-cellB-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4216.70it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5407.90it/s]
+  B2: resolved=True moves=3/14 chain_start_rank=1 (n_legal=26) c8_adopted=False twin_ff=0 cf_analogues=0/1
+
+=== /root/models_loan2r2/loan2r2-cellC-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4215.72it/s]
+  B2: resolved=True moves=1/13 chain_start_rank=1 (n_legal=26) c8_adopted=False twin_ff=0 cf_analogues=1/3
+
+=== /root/models_loan2r2/loan2r2-cellC-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4007.42it/s]
+  B2: resolved=True moves=2/14 chain_start_rank=1 (n_legal=26) c8_adopted=False twin_ff=0 cf_analogues=0/1
+
+=== /root/models_loan2r2/loan2r2-cellC-s777 ===
+  B2: resolved=True moves=1/13 chain_start_rank=1 (n_legal=26) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellC-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4695.06it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4550.20it/s]
+  B2: resolved=True moves=2/14 chain_start_rank=1 (n_legal=26) c8_adopted=False twin_ff=0 cf_analogues=0/1
+
+=== /root/models_loan2r2/loan2r2-cellD-s12345 ===
+  B2: resolved=True moves=1/13 chain_start_rank=1 (n_legal=26) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellD-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4254.94it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4240.14it/s]
+  B2: resolved=True moves=2/14 chain_start_rank=1 (n_legal=26) c8_adopted=False twin_ff=0 cf_analogues=0/1
+
+=== /root/models_loan2r2/loan2r2-cellD-s777 ===
+  B2: resolved=True moves=1/13 chain_start_rank=1 (n_legal=26) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellD-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4548.74it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4130.56it/s]
+  B2: resolved=True moves=2/14 chain_start_rank=1 (n_legal=26) c8_adopted=False twin_ff=0 cf_analogues=0/1
+
+wrote /root/loan2r2_gates/loan2r2_d1_grid.json
+  B2: resolved=True moves=1/13 chain_start_rank=1 (n_legal=26) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+wrote /root/loan2r2_gates/loan2r2_d1c_grid.json
+--- gates lane0 d1 end 2026-08-10T20:57:14Z
+--- gates lane0 d2 start 2026-08-10T20:57:14Z
+--- gates lane1 d1c end 2026-08-10T20:57:14Z
+--- gates lane1 d2c start 2026-08-10T20:57:14Z
+device=cuda students=8 cap=17 b1_rows=0 limit=all
+
+=== /root/models_loan2r2/loan2r2-cellA-s12345 ===
+device=cuda students=8 cap=16 b1_rows=0 limit=all
+
+=== /root/models_loan2r2/loan2r2-cellA-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5890.04it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5176.47it/s]
+  B2: resolved=True moves=2/17 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellA-s777 ===
+  B2: resolved=True moves=2/16 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellA-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5408.75it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5255.04it/s]
+  B2: resolved=True moves=4/16 chain_start_rank=2 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/3
+
+=== /root/models_loan2r2/loan2r2-cellB-s12345 ===
+  B2: resolved=True moves=3/17 chain_start_rank=2 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/4
+
+=== /root/models_loan2r2/loan2r2-cellB-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4582.86it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5153.48it/s]
+  B2: resolved=True moves=7/17 chain_start_rank=3 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellB-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4130.39it/s]
+  B2: resolved=True moves=2/16 chain_start_rank=3 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=1/7
+
+=== /root/models_loan2r2/loan2r2-cellB-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4122.44it/s]
+  B2: resolved=True moves=3/17 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellC-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4128.39it/s]
+  B2: resolved=True moves=2/16 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=1/3
+
+=== /root/models_loan2r2/loan2r2-cellC-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4233.09it/s]
+  B2: resolved=True moves=2/17 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellC-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4386.60it/s]
+  B2: resolved=True moves=2/16 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellC-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4121.24it/s]
+  B2: resolved=True moves=2/17 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellD-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4173.80it/s]
+  B2: resolved=True moves=2/16 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellD-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4477.38it/s]
+  B2: resolved=True moves=2/17 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellD-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4619.52it/s]
+  B2: resolved=True moves=2/16 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellD-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4173.41it/s]
+  B2: resolved=True moves=2/17 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+wrote /root/loan2r2_gates/loan2r2_d2_grid.json
+  B2: resolved=True moves=2/16 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+wrote /root/loan2r2_gates/loan2r2_d2c_grid.json
+--- gates lane0 d2 end 2026-08-10T20:57:41Z
+--- gates lane0 d3 start 2026-08-10T20:57:41Z
+--- gates lane1 d2c end 2026-08-10T20:57:41Z
+--- gates lane1 d3c start 2026-08-10T20:57:41Z
+device=cuda students=8 cap=16 b1_rows=0 limit=all
+
+=== /root/models_loan2r2/loan2r2-cellA-s12345 ===
+device=cuda students=8 cap=15 b1_rows=0 limit=all
+
+=== /root/models_loan2r2/loan2r2-cellA-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5274.06it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5063.48it/s]
+  B2: resolved=True moves=4/16 chain_start_rank=2 (n_legal=16) c8_adopted=False twin_ff=0 cf_analogues=0/3
+
+=== /root/models_loan2r2/loan2r2-cellA-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]  B2: resolved=True moves=3/15 chain_start_rank=2 (n_legal=16) c8_adopted=False twin_ff=0 cf_analogues=0/4
+
+=== /root/models_loan2r2/loan2r2-cellA-s777 ===
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4841.98it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4144.13it/s]
+  B2: resolved=True moves=6/16 chain_start_rank=2 (n_legal=16) c8_adopted=False twin_ff=0 cf_analogues=0/5
+
+=== /root/models_loan2r2/loan2r2-cellB-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3985.57it/s]
+  B2: resolved=True moves=5/15 chain_start_rank=2 (n_legal=16) c8_adopted=False twin_ff=0 cf_analogues=0/6
+
+=== /root/models_loan2r2/loan2r2-cellB-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4011.20it/s]
+  B2: resolved=True moves=5/16 chain_start_rank=2 (n_legal=16) c8_adopted=False twin_ff=0 cf_analogues=0/3
+
+=== /root/models_loan2r2/loan2r2-cellB-s777 ===
+  B2: resolved=True moves=3/15 chain_start_rank=2 (n_legal=16) c8_adopted=False twin_ff=0 cf_analogues=0/5
+
+=== /root/models_loan2r2/loan2r2-cellB-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4033.90it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4425.98it/s]
+  B2: resolved=True moves=5/16 chain_start_rank=3 (n_legal=16) c8_adopted=False twin_ff=0 cf_analogues=0/3
+
+=== /root/models_loan2r2/loan2r2-cellC-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3199.23it/s]
+  B2: resolved=True moves=3/15 chain_start_rank=3 (n_legal=16) c8_adopted=False twin_ff=0 cf_analogues=0/5
+
+=== /root/models_loan2r2/loan2r2-cellC-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4324.30it/s]
+  B2: resolved=True moves=3/16 chain_start_rank=2 (n_legal=16) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellC-s777 ===
+  B2: resolved=True moves=2/15 chain_start_rank=2 (n_legal=16) c8_adopted=False twin_ff=0 cf_analogues=0/3
+
+=== /root/models_loan2r2/loan2r2-cellC-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4173.97it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4105.18it/s]
+  B2: resolved=True moves=3/16 chain_start_rank=2 (n_legal=16) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellD-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3960.65it/s]
+  B2: resolved=True moves=2/15 chain_start_rank=2 (n_legal=16) c8_adopted=False twin_ff=0 cf_analogues=0/3
+
+=== /root/models_loan2r2/loan2r2-cellD-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4106.65it/s]
+  B2: resolved=True moves=3/16 chain_start_rank=3 (n_legal=16) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellD-s777 ===
+  B2: resolved=True moves=2/15 chain_start_rank=3 (n_legal=16) c8_adopted=False twin_ff=0 cf_analogues=0/3
+
+=== /root/models_loan2r2/loan2r2-cellD-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4044.99it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4047.79it/s]
+  B2: resolved=True moves=5/16 chain_start_rank=4 (n_legal=16) c8_adopted=False twin_ff=0 cf_analogues=0/4
+
+wrote /root/loan2r2_gates/loan2r2_d3_grid.json
+  B2: resolved=True moves=4/15 chain_start_rank=4 (n_legal=16) c8_adopted=False twin_ff=0 cf_analogues=0/5
+
+wrote /root/loan2r2_gates/loan2r2_d3c_grid.json
+--- gates lane0 d3 end 2026-08-10T20:58:05Z
+--- gates lane0 d4 start 2026-08-10T20:58:05Z
+--- gates lane1 d3c end 2026-08-10T20:58:06Z
+--- gates lane1 d4c start 2026-08-10T20:58:06Z
+device=cuda students=8 cap=16 b1_rows=0 limit=all
+
+=== /root/models_loan2r2/loan2r2-cellA-s12345 ===
+device=cuda students=8 cap=15 b1_rows=0 limit=all
+
+=== /root/models_loan2r2/loan2r2-cellA-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5628.82it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4737.66it/s]
+  B2: resolved=True moves=2/16 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/1
+
+=== /root/models_loan2r2/loan2r2-cellA-s777 ===
+  B2: resolved=True moves=1/15 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellA-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4572.43it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4127.37it/s]
+  B2: resolved=True moves=3/16 chain_start_rank=2 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellB-s12345 ===
+  B2: resolved=True moves=2/15 chain_start_rank=2 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/3
+
+=== /root/models_loan2r2/loan2r2-cellB-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4994.95it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3826.83it/s]
+  B2: resolved=True moves=6/16 chain_start_rank=2 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellB-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4128.47it/s]
+  B2: resolved=True moves=2/15 chain_start_rank=2 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=2/6
+
+=== /root/models_loan2r2/loan2r2-cellB-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4085.00it/s]
+  B2: resolved=True moves=3/16 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/1
+
+=== /root/models_loan2r2/loan2r2-cellC-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4243.85it/s]
+  B2: resolved=True moves=1/15 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=1/3
+
+=== /root/models_loan2r2/loan2r2-cellC-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4263.29it/s]
+  B2: resolved=True moves=2/16 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/1
+
+=== /root/models_loan2r2/loan2r2-cellC-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4222.49it/s]
+  B2: resolved=True moves=1/15 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellC-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4269.78it/s]
+  B2: resolved=True moves=2/16 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/1
+
+=== /root/models_loan2r2/loan2r2-cellD-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4401.00it/s]
+  B2: resolved=True moves=1/15 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellD-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3857.45it/s]
+  B2: resolved=True moves=2/16 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/1
+
+=== /root/models_loan2r2/loan2r2-cellD-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4528.59it/s]
+  B2: resolved=True moves=1/15 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+=== /root/models_loan2r2/loan2r2-cellD-s777 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3992.44it/s]
+  B2: resolved=True moves=2/16 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/1
+
+wrote /root/loan2r2_gates/loan2r2_d4_grid.json
+  B2: resolved=True moves=1/15 chain_start_rank=1 (n_legal=31) c8_adopted=False twin_ff=0 cf_analogues=0/2
+
+wrote /root/loan2r2_gates/loan2r2_d4c_grid.json
+--- gates lane0 d4 end 2026-08-10T20:58:29Z
+--- gates lane0 e1s start 2026-08-10T20:58:29Z
+--- gates lane1 d4c end 2026-08-10T20:58:30Z
+--- gates lane1 e2s start 2026-08-10T20:58:30Z
+device=cuda students=8 cap=17 b1_rows=0 limit=all
+
+=== /root/models_loan2r2/loan2r2-cellA-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5043.03it/s]
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 554, in <module>
+    main()
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 534, in main
+    cell["b2"] = run_b2(tok, model, device, args.world, cap)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 378, in run_b2
+    world, twin = load_world_pair(world_path, None)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/model-training/scripts/kimi_twin_counterfactual.py", line 68, in load_world_pair
+    return World(spec), World(WorldSpec.load(tp))
+                              ^^^^^^^^^^^^^^^^^^
+  File "/root/model-training/scripts/kimi_world.py", line 107, in load
+    d = json.loads(Path(path).read_text(encoding="utf-8"))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/worlds/loan_e1s_twin.json'
+device=cuda students=8 cap=32 b1_rows=0 limit=all
+
+=== /root/models_loan2r2/loan2r2-cellA-s12345 ===
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5303.39it/s]
+Traceback (most recent call last):
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 554, in <module>
+    main()
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 534, in main
+    cell["b2"] = run_b2(tok, model, device, args.world, cap)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/model-training/scripts/kimi_v14_grid.py", line 378, in run_b2
+    world, twin = load_world_pair(world_path, None)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/model-training/scripts/kimi_twin_counterfactual.py", line 68, in load_world_pair
+    return World(spec), World(WorldSpec.load(tp))
+                              ^^^^^^^^^^^^^^^^^^
+  File "/root/model-training/scripts/kimi_world.py", line 107, in load
+    d = json.loads(Path(path).read_text(encoding="utf-8"))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/venv/main/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'data/worlds/loan_e2s_twin.json'
+GATES FAIL lane0 e1s
+--- gates lane0 e1s end 2026-08-10T20:58:36Z
+GATES FAIL lane1 e2s
+--- gates lane1 e2s end 2026-08-10T20:58:37Z
+--- gates lane1 probe cellA-s12345 start 2026-08-10T20:58:37Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 6308.38it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d1/state/02            sum=  1 mean=  1 n_legal=26
+loan2_d1/state/03            sum=  1 mean=  1 n_legal=27
+loan2_d1/state/04            sum=  7 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d1_twin/state/02       sum=  1 mean=  1 n_legal=26
+loan2_d1_twin/state/03       sum= 13 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d1c/state/02           sum=  1 mean=  1 n_legal=26
+loan2_d1c/state/03           sum= 13 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d1c_twin/state/02      sum=  1 mean=  1 n_legal=26
+loan2_d1c_twin/state/03      sum=  1 mean=  1 n_legal=27
+loan2_d1c_twin/state/04      sum=  6 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d2/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d2/state/03            sum=  3 mean=  3 n_legal=32
+loan2_d2/state/04            sum=  1 mean=  1 n_legal=32
+loan2_d2/state/05            sum= 11 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d2_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d2_twin/state/03       sum=  1 mean=  1 n_legal=37
+loan2_d2_twin/state/04       sum= 13 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d2c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d2c/state/03           sum=  1 mean=  1 n_legal=37
+loan2_d2c/state/04           sum= 13 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d2c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d2c_twin/state/03      sum=  3 mean=  3 n_legal=32
+loan2_d2c_twin/state/04      sum=  1 mean=  1 n_legal=32
+loan2_d2c_twin/state/05      sum= 11 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/01            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  3 mean=  3 n_legal=21
+loan2_d3/state/04            sum=  2 mean=  2 n_legal=16
+loan2_d3/state/05            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/06            sum= 13 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/01       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  3 mean=  3 n_legal=21
+loan2_d3_twin/state/04       sum=  2 mean=  2 n_legal=16
+loan2_d3_twin/state/05       sum= 12 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/01           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  3 mean=  3 n_legal=21
+loan2_d3c/state/04           sum=  2 mean=  2 n_legal=16
+loan2_d3c/state/05           sum= 12 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/01      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  3 mean=  3 n_legal=21
+loan2_d3c_twin/state/04      sum=  2 mean=  2 n_legal=16
+loan2_d3c_twin/state/05      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/06      sum= 13 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  3 mean=  3 n_legal=25
+loan2_d4/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d4/state/03            sum=  1 mean=  1 n_legal=32
+loan2_d4/state/04            sum=  5 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  3 mean=  3 n_legal=25
+loan2_d4_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d4_twin/state/03       sum=  8 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  3 mean=  3 n_legal=25
+loan2_d4c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d4c/state/03           sum=  8 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  3 mean=  3 n_legal=25
+loan2_d4c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d4c_twin/state/03      sum=  1 mean=  1 n_legal=32
+loan2_d4c_twin/state/04      sum=  5 mean= 38 n_legal=38
+
+MEAN scorer: top1 46/84 CI (0.548, 0.441, 0.65) | top3 68/84 CI (0.81, 0.713, 0.879)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellA-s12345.json
+--- gates lane1 probe cellA-s777 start 2026-08-10T20:58:48Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5213.69it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  2 mean=  2 n_legal=21
+loan2_d1/state/02            sum=  2 mean=  2 n_legal=26
+loan2_d1/state/03            sum=  1 mean=  1 n_legal=27
+loan2_d1/state/04            sum= 13 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  2 mean=  2 n_legal=21
+loan2_d1_twin/state/02       sum=  2 mean=  2 n_legal=26
+loan2_d1_twin/state/03       sum= 17 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  2 mean=  2 n_legal=21
+loan2_d1c/state/02           sum=  2 mean=  2 n_legal=26
+loan2_d1c/state/03           sum= 17 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  2 mean=  2 n_legal=21
+loan2_d1c_twin/state/02      sum=  2 mean=  2 n_legal=26
+loan2_d1c_twin/state/03      sum=  1 mean=  1 n_legal=27
+loan2_d1c_twin/state/04      sum= 14 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  2 mean=  2 n_legal=21
+loan2_d2/state/02            sum=  2 mean=  2 n_legal=31
+loan2_d2/state/03            sum=  4 mean=  4 n_legal=32
+loan2_d2/state/04            sum=  1 mean=  1 n_legal=32
+loan2_d2/state/05            sum= 14 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  2 mean=  2 n_legal=21
+loan2_d2_twin/state/02       sum=  2 mean=  2 n_legal=31
+loan2_d2_twin/state/03       sum=  2 mean=  2 n_legal=37
+loan2_d2_twin/state/04       sum= 13 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  2 mean=  2 n_legal=21
+loan2_d2c/state/02           sum=  2 mean=  2 n_legal=31
+loan2_d2c/state/03           sum=  2 mean=  2 n_legal=37
+loan2_d2c/state/04           sum= 13 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  2 mean=  2 n_legal=21
+loan2_d2c_twin/state/02      sum=  2 mean=  2 n_legal=31
+loan2_d2c_twin/state/03      sum=  4 mean=  4 n_legal=32
+loan2_d2c_twin/state/04      sum=  1 mean=  1 n_legal=32
+loan2_d2c_twin/state/05      sum= 14 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  2 mean=  2 n_legal=17
+loan2_d3/state/01            sum=  2 mean=  1 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  2 mean=  2 n_legal=21
+loan2_d3/state/04            sum=  2 mean=  2 n_legal=16
+loan2_d3/state/05            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/06            sum= 11 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  2 mean=  2 n_legal=17
+loan2_d3_twin/state/01       sum=  2 mean=  1 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  2 mean=  2 n_legal=21
+loan2_d3_twin/state/04       sum=  2 mean=  2 n_legal=16
+loan2_d3_twin/state/05       sum= 13 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  2 mean=  2 n_legal=17
+loan2_d3c/state/01           sum=  2 mean=  1 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  2 mean=  2 n_legal=21
+loan2_d3c/state/04           sum=  2 mean=  2 n_legal=16
+loan2_d3c/state/05           sum= 13 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  2 mean=  2 n_legal=17
+loan2_d3c_twin/state/01      sum=  2 mean=  1 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  2 mean=  2 n_legal=21
+loan2_d3c_twin/state/04      sum=  2 mean=  2 n_legal=16
+loan2_d3c_twin/state/05      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/06      sum= 11 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  2 mean=  2 n_legal=25
+loan2_d4/state/02            sum=  2 mean=  2 n_legal=31
+loan2_d4/state/03            sum=  1 mean=  1 n_legal=32
+loan2_d4/state/04            sum= 18 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  2 mean=  2 n_legal=25
+loan2_d4_twin/state/02       sum=  2 mean=  2 n_legal=31
+loan2_d4_twin/state/03       sum= 24 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  2 mean=  2 n_legal=25
+loan2_d4c/state/02           sum=  2 mean=  2 n_legal=31
+loan2_d4c/state/03           sum= 24 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  2 mean=  2 n_legal=25
+loan2_d4c_twin/state/02      sum=  2 mean=  2 n_legal=31
+loan2_d4c_twin/state/03      sum=  1 mean=  1 n_legal=32
+loan2_d4c_twin/state/04      sum= 18 mean= 38 n_legal=38
+
+MEAN scorer: top1 28/84 CI (0.333, 0.242, 0.439) | top3 66/84 CI (0.786, 0.687, 0.86)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellA-s777.json
+--- gates lane1 probe cellB-s12345 start 2026-08-10T20:58:59Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5038.73it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d1/state/02            sum=  2 mean=  2 n_legal=26
+loan2_d1/state/03            sum=  3 mean=  3 n_legal=27
+loan2_d1/state/04            sum= 21 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d1_twin/state/02       sum=  2 mean=  2 n_legal=26
+loan2_d1_twin/state/03       sum= 24 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d1c/state/02           sum=  2 mean=  2 n_legal=26
+loan2_d1c/state/03           sum= 24 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d1c_twin/state/02      sum=  2 mean=  2 n_legal=26
+loan2_d1c_twin/state/03      sum=  3 mean=  3 n_legal=27
+loan2_d1c_twin/state/04      sum= 21 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d2/state/02            sum=  3 mean=  3 n_legal=31
+loan2_d2/state/03            sum=  2 mean=  2 n_legal=32
+loan2_d2/state/04            sum=  2 mean=  2 n_legal=32
+loan2_d2/state/05            sum= 27 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d2_twin/state/02       sum=  3 mean=  3 n_legal=31
+loan2_d2_twin/state/03       sum=  2 mean=  2 n_legal=37
+loan2_d2_twin/state/04       sum= 39 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d2c/state/02           sum=  3 mean=  3 n_legal=31
+loan2_d2c/state/03           sum=  2 mean=  2 n_legal=37
+loan2_d2c/state/04           sum= 39 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d2c_twin/state/02      sum=  3 mean=  3 n_legal=31
+loan2_d2c_twin/state/03      sum=  2 mean=  2 n_legal=32
+loan2_d2c_twin/state/04      sum=  2 mean=  2 n_legal=32
+loan2_d2c_twin/state/05      sum= 27 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  4 mean=  3 n_legal=17
+loan2_d3/state/01            sum=  2 mean=  2 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  3 mean=  3 n_legal=21
+loan2_d3/state/04            sum=  2 mean=  2 n_legal=16
+loan2_d3/state/05            sum=  2 mean=  2 n_legal=17
+loan2_d3/state/06            sum= 19 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  4 mean=  3 n_legal=17
+loan2_d3_twin/state/01       sum=  2 mean=  2 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  3 mean=  3 n_legal=21
+loan2_d3_twin/state/04       sum=  2 mean=  2 n_legal=16
+loan2_d3_twin/state/05       sum= 21 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  4 mean=  3 n_legal=17
+loan2_d3c/state/01           sum=  2 mean=  2 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  3 mean=  3 n_legal=21
+loan2_d3c/state/04           sum=  2 mean=  2 n_legal=16
+loan2_d3c/state/05           sum= 21 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  4 mean=  3 n_legal=17
+loan2_d3c_twin/state/01      sum=  2 mean=  2 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  3 mean=  3 n_legal=21
+loan2_d3c_twin/state/04      sum=  2 mean=  2 n_legal=16
+loan2_d3c_twin/state/05      sum=  2 mean=  2 n_legal=17
+loan2_d3c_twin/state/06      sum= 19 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  2 mean=  2 n_legal=25
+loan2_d4/state/02            sum=  2 mean=  2 n_legal=31
+loan2_d4/state/03            sum=  4 mean=  5 n_legal=32
+loan2_d4/state/04            sum= 29 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  2 mean=  2 n_legal=25
+loan2_d4_twin/state/02       sum=  2 mean=  2 n_legal=31
+loan2_d4_twin/state/03       sum= 36 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  2 mean=  2 n_legal=25
+loan2_d4c/state/02           sum=  2 mean=  2 n_legal=31
+loan2_d4c/state/03           sum= 36 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  2 mean=  2 n_legal=25
+loan2_d4c_twin/state/02      sum=  2 mean=  2 n_legal=31
+loan2_d4c_twin/state/03      sum=  4 mean=  5 n_legal=32
+loan2_d4c_twin/state/04      sum= 29 mean= 38 n_legal=38
+
+MEAN scorer: top1 16/84 CI (0.19, 0.121, 0.287) | top3 66/84 CI (0.786, 0.687, 0.86)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellB-s12345.json
+--- gates lane1 probe cellB-s777 start 2026-08-10T20:59:10Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4761.79it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d1/state/02            sum=  1 mean=  1 n_legal=26
+loan2_d1/state/03            sum=  2 mean=  2 n_legal=27
+loan2_d1/state/04            sum= 10 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d1_twin/state/02       sum=  1 mean=  1 n_legal=26
+loan2_d1_twin/state/03       sum= 13 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d1c/state/02           sum=  1 mean=  1 n_legal=26
+loan2_d1c/state/03           sum= 13 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d1c_twin/state/02      sum=  1 mean=  1 n_legal=26
+loan2_d1c_twin/state/03      sum=  2 mean=  2 n_legal=27
+loan2_d1c_twin/state/04      sum= 10 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d2/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d2/state/03            sum=  3 mean=  3 n_legal=32
+loan2_d2/state/04            sum=  1 mean=  1 n_legal=32
+loan2_d2/state/05            sum= 10 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d2_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d2_twin/state/03       sum=  1 mean=  1 n_legal=37
+loan2_d2_twin/state/04       sum= 12 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d2c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d2c/state/03           sum=  1 mean=  1 n_legal=37
+loan2_d2c/state/04           sum= 12 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d2c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d2c_twin/state/03      sum=  3 mean=  3 n_legal=32
+loan2_d2c_twin/state/04      sum=  1 mean=  1 n_legal=32
+loan2_d2c_twin/state/05      sum= 10 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/01            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  3 mean=  3 n_legal=21
+loan2_d3/state/04            sum=  3 mean=  3 n_legal=16
+loan2_d3/state/05            sum=  2 mean=  2 n_legal=17
+loan2_d3/state/06            sum= 13 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/01       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  3 mean=  3 n_legal=21
+loan2_d3_twin/state/04       sum=  3 mean=  3 n_legal=16
+loan2_d3_twin/state/05       sum= 13 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/01           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  3 mean=  3 n_legal=21
+loan2_d3c/state/04           sum=  3 mean=  3 n_legal=16
+loan2_d3c/state/05           sum= 13 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/01      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  3 mean=  3 n_legal=21
+loan2_d3c_twin/state/04      sum=  3 mean=  3 n_legal=16
+loan2_d3c_twin/state/05      sum=  2 mean=  2 n_legal=17
+loan2_d3c_twin/state/06      sum= 13 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  3 mean=  3 n_legal=25
+loan2_d4/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d4/state/03            sum=  2 mean=  2 n_legal=32
+loan2_d4/state/04            sum= 10 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  3 mean=  3 n_legal=25
+loan2_d4_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d4_twin/state/03       sum= 21 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  3 mean=  3 n_legal=25
+loan2_d4c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d4c/state/03           sum= 21 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  3 mean=  3 n_legal=25
+loan2_d4c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d4c_twin/state/03      sum=  2 mean=  2 n_legal=32
+loan2_d4c_twin/state/04      sum= 10 mean= 38 n_legal=38
+
+MEAN scorer: top1 40/84 CI (0.476, 0.373, 0.582) | top3 68/84 CI (0.81, 0.713, 0.879)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellB-s777.json
+--- gates lane1 probe cellC-s12345 start 2026-08-10T20:59:21Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4783.30it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  1 mean=  1 n_legal=21
+loan2_d1/state/02            sum=  1 mean=  1 n_legal=26
+loan2_d1/state/03            sum=  1 mean=  1 n_legal=27
+loan2_d1/state/04            sum=  7 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  1 mean=  1 n_legal=21
+loan2_d1_twin/state/02       sum=  1 mean=  1 n_legal=26
+loan2_d1_twin/state/03       sum= 27 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  1 mean=  1 n_legal=21
+loan2_d1c/state/02           sum=  1 mean=  1 n_legal=26
+loan2_d1c/state/03           sum= 27 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  1 mean=  1 n_legal=21
+loan2_d1c_twin/state/02      sum=  1 mean=  1 n_legal=26
+loan2_d1c_twin/state/03      sum=  1 mean=  1 n_legal=27
+loan2_d1c_twin/state/04      sum=  7 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  1 mean=  1 n_legal=21
+loan2_d2/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d2/state/03            sum=  5 mean=  4 n_legal=32
+loan2_d2/state/04            sum=  1 mean=  1 n_legal=32
+loan2_d2/state/05            sum=  6 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  1 mean=  1 n_legal=21
+loan2_d2_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d2_twin/state/03       sum=  1 mean=  1 n_legal=37
+loan2_d2_twin/state/04       sum= 33 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  1 mean=  1 n_legal=21
+loan2_d2c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d2c/state/03           sum=  1 mean=  1 n_legal=37
+loan2_d2c/state/04           sum= 33 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  1 mean=  1 n_legal=21
+loan2_d2c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d2c_twin/state/03      sum=  5 mean=  4 n_legal=32
+loan2_d2c_twin/state/04      sum=  1 mean=  1 n_legal=32
+loan2_d2c_twin/state/05      sum=  6 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/01            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  1 mean=  1 n_legal=21
+loan2_d3/state/04            sum=  2 mean=  2 n_legal=16
+loan2_d3/state/05            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/06            sum=  8 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/01       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  1 mean=  1 n_legal=21
+loan2_d3_twin/state/04       sum=  2 mean=  2 n_legal=16
+loan2_d3_twin/state/05       sum= 20 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/01           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  1 mean=  1 n_legal=21
+loan2_d3c/state/04           sum=  2 mean=  2 n_legal=16
+loan2_d3c/state/05           sum= 20 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/01      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  1 mean=  1 n_legal=21
+loan2_d3c_twin/state/04      sum=  2 mean=  2 n_legal=16
+loan2_d3c_twin/state/05      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/06      sum=  8 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  1 mean=  1 n_legal=25
+loan2_d4/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d4/state/03            sum=  1 mean=  1 n_legal=32
+loan2_d4/state/04            sum=  7 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  1 mean=  1 n_legal=25
+loan2_d4_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d4_twin/state/03       sum= 28 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  1 mean=  1 n_legal=25
+loan2_d4c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d4c/state/03           sum= 28 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  1 mean=  1 n_legal=25
+loan2_d4c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d4c_twin/state/03      sum=  1 mean=  1 n_legal=32
+loan2_d4c_twin/state/04      sum=  7 mean= 38 n_legal=38
+
+MEAN scorer: top1 62/84 CI (0.738, 0.635, 0.82) | top3 66/84 CI (0.786, 0.687, 0.86)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellC-s12345.json
+--- gates lane1 probe cellC-s777 start 2026-08-10T20:59:33Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3968.25it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d1/state/02            sum=  1 mean=  1 n_legal=26
+loan2_d1/state/03            sum=  1 mean=  1 n_legal=27
+loan2_d1/state/04            sum=  7 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d1_twin/state/02       sum=  1 mean=  1 n_legal=26
+loan2_d1_twin/state/03       sum= 24 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d1c/state/02           sum=  1 mean=  1 n_legal=26
+loan2_d1c/state/03           sum= 24 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d1c_twin/state/02      sum=  1 mean=  1 n_legal=26
+loan2_d1c_twin/state/03      sum=  1 mean=  1 n_legal=27
+loan2_d1c_twin/state/04      sum=  7 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d2/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d2/state/03            sum=  4 mean=  4 n_legal=32
+loan2_d2/state/04            sum=  1 mean=  1 n_legal=32
+loan2_d2/state/05            sum=  9 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d2_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d2_twin/state/03       sum=  1 mean=  1 n_legal=37
+loan2_d2_twin/state/04       sum= 27 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d2c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d2c/state/03           sum=  1 mean=  1 n_legal=37
+loan2_d2c/state/04           sum= 27 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d2c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d2c_twin/state/03      sum=  4 mean=  4 n_legal=32
+loan2_d2c_twin/state/04      sum=  1 mean=  1 n_legal=32
+loan2_d2c_twin/state/05      sum=  9 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/01            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  2 mean=  2 n_legal=21
+loan2_d3/state/04            sum=  2 mean=  2 n_legal=16
+loan2_d3/state/05            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/06            sum=  7 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/01       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  2 mean=  2 n_legal=21
+loan2_d3_twin/state/04       sum=  2 mean=  2 n_legal=16
+loan2_d3_twin/state/05       sum= 19 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/01           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  2 mean=  3 n_legal=21
+loan2_d3c/state/04           sum=  2 mean=  2 n_legal=16
+loan2_d3c/state/05           sum= 19 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/01      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  2 mean=  3 n_legal=21
+loan2_d3c_twin/state/04      sum=  2 mean=  2 n_legal=16
+loan2_d3c_twin/state/05      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/06      sum=  7 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  2 mean=  3 n_legal=25
+loan2_d4/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d4/state/03            sum=  1 mean=  1 n_legal=32
+loan2_d4/state/04            sum=  6 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  2 mean=  3 n_legal=25
+loan2_d4_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d4_twin/state/03       sum= 23 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  2 mean=  3 n_legal=25
+loan2_d4c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d4c/state/03           sum= 23 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  2 mean=  3 n_legal=25
+loan2_d4c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d4c_twin/state/03      sum=  1 mean=  1 n_legal=32
+loan2_d4c_twin/state/04      sum=  6 mean= 38 n_legal=38
+
+MEAN scorer: top1 46/84 CI (0.548, 0.441, 0.65) | top3 66/84 CI (0.786, 0.687, 0.86)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellC-s777.json
+--- gates lane1 probe cellD-s12345 start 2026-08-10T20:59:44Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4706.91it/s]
+loan2_d1/state/00            sum=  3 mean=  3 n_legal=16
+loan2_d1/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d1/state/02            sum=  1 mean=  1 n_legal=26
+loan2_d1/state/03            sum=  1 mean=  1 n_legal=27
+loan2_d1/state/04            sum= 12 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  3 mean=  3 n_legal=16
+loan2_d1_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d1_twin/state/02       sum=  1 mean=  1 n_legal=26
+loan2_d1_twin/state/03       sum= 22 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  3 mean=  3 n_legal=16
+loan2_d1c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d1c/state/02           sum=  1 mean=  1 n_legal=26
+loan2_d1c/state/03           sum= 22 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  3 mean=  3 n_legal=16
+loan2_d1c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d1c_twin/state/02      sum=  1 mean=  1 n_legal=26
+loan2_d1c_twin/state/03      sum=  1 mean=  1 n_legal=27
+loan2_d1c_twin/state/04      sum= 13 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  3 mean=  3 n_legal=16
+loan2_d2/state/01            sum=  3 mean=  3 n_legal=21
+loan2_d2/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d2/state/03            sum=  3 mean=  3 n_legal=32
+loan2_d2/state/04            sum=  1 mean=  1 n_legal=32
+loan2_d2/state/05            sum= 12 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  3 mean=  3 n_legal=16
+loan2_d2_twin/state/01       sum=  3 mean=  3 n_legal=21
+loan2_d2_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d2_twin/state/03       sum=  1 mean=  1 n_legal=37
+loan2_d2_twin/state/04       sum= 21 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  3 mean=  3 n_legal=16
+loan2_d2c/state/01           sum=  3 mean=  3 n_legal=21
+loan2_d2c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d2c/state/03           sum=  1 mean=  1 n_legal=37
+loan2_d2c/state/04           sum= 21 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  3 mean=  3 n_legal=16
+loan2_d2c_twin/state/01      sum=  3 mean=  3 n_legal=21
+loan2_d2c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d2c_twin/state/03      sum=  3 mean=  3 n_legal=32
+loan2_d2c_twin/state/04      sum=  1 mean=  1 n_legal=32
+loan2_d2c_twin/state/05      sum= 12 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/01            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  2 mean=  3 n_legal=21
+loan2_d3/state/04            sum=  3 mean=  3 n_legal=16
+loan2_d3/state/05            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/06            sum= 10 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/01       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  2 mean=  3 n_legal=21
+loan2_d3_twin/state/04       sum=  3 mean=  3 n_legal=16
+loan2_d3_twin/state/05       sum= 14 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/01           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  2 mean=  2 n_legal=21
+loan2_d3c/state/04           sum=  3 mean=  3 n_legal=16
+loan2_d3c/state/05           sum= 14 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/01      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  2 mean=  2 n_legal=21
+loan2_d3c_twin/state/04      sum=  3 mean=  3 n_legal=16
+loan2_d3c_twin/state/05      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/06      sum= 10 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  3 mean=  3 n_legal=19
+loan2_d4/state/01            sum=  3 mean=  3 n_legal=25
+loan2_d4/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d4/state/03            sum=  1 mean=  1 n_legal=32
+loan2_d4/state/04            sum= 13 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  3 mean=  3 n_legal=19
+loan2_d4_twin/state/01       sum=  3 mean=  3 n_legal=25
+loan2_d4_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d4_twin/state/03       sum= 25 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  3 mean=  3 n_legal=19
+loan2_d4c/state/01           sum=  3 mean=  3 n_legal=25
+loan2_d4c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d4c/state/03           sum= 25 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  3 mean=  3 n_legal=19
+loan2_d4c_twin/state/01      sum=  3 mean=  3 n_legal=25
+loan2_d4c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d4c_twin/state/03      sum=  1 mean=  1 n_legal=32
+loan2_d4c_twin/state/04      sum= 13 mean= 38 n_legal=38
+
+MEAN scorer: top1 34/84 CI (0.405, 0.306, 0.512) | top3 68/84 CI (0.81, 0.713, 0.879)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellD-s12345.json
+--- gates lane1 probe cellD-s777 start 2026-08-10T20:59:55Z
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 5127.13it/s]
+loan2_d1/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d1/state/01            sum=  2 mean=  2 n_legal=21
+loan2_d1/state/02            sum=  1 mean=  1 n_legal=26
+loan2_d1/state/03            sum=  1 mean=  1 n_legal=27
+loan2_d1/state/04            sum= 11 mean= 32 n_legal=32
+loan2_d1_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d1_twin/state/01       sum=  2 mean=  2 n_legal=21
+loan2_d1_twin/state/02       sum=  1 mean=  1 n_legal=26
+loan2_d1_twin/state/03       sum= 25 mean= 31 n_legal=31
+loan2_d1c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d1c/state/01           sum=  2 mean=  2 n_legal=21
+loan2_d1c/state/02           sum=  1 mean=  1 n_legal=26
+loan2_d1c/state/03           sum= 25 mean= 31 n_legal=31
+loan2_d1c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d1c_twin/state/01      sum=  2 mean=  2 n_legal=21
+loan2_d1c_twin/state/02      sum=  1 mean=  1 n_legal=26
+loan2_d1c_twin/state/03      sum=  1 mean=  1 n_legal=27
+loan2_d1c_twin/state/04      sum= 11 mean= 32 n_legal=32
+loan2_d2/state/00            sum=  1 mean=  1 n_legal=16
+loan2_d2/state/01            sum=  2 mean=  2 n_legal=21
+loan2_d2/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d2/state/03            sum=  4 mean=  4 n_legal=32
+loan2_d2/state/04            sum=  1 mean=  1 n_legal=32
+loan2_d2/state/05            sum= 14 mean= 38 n_legal=38
+loan2_d2_twin/state/00       sum=  1 mean=  1 n_legal=16
+loan2_d2_twin/state/01       sum=  2 mean=  2 n_legal=21
+loan2_d2_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d2_twin/state/03       sum=  1 mean=  1 n_legal=37
+loan2_d2_twin/state/04       sum= 20 mean= 43 n_legal=43
+loan2_d2c/state/00           sum=  1 mean=  1 n_legal=16
+loan2_d2c/state/01           sum=  2 mean=  2 n_legal=21
+loan2_d2c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d2c/state/03           sum=  1 mean=  1 n_legal=37
+loan2_d2c/state/04           sum= 20 mean= 43 n_legal=43
+loan2_d2c_twin/state/00      sum=  1 mean=  1 n_legal=16
+loan2_d2c_twin/state/01      sum=  2 mean=  2 n_legal=21
+loan2_d2c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d2c_twin/state/03      sum=  4 mean=  4 n_legal=32
+loan2_d2c_twin/state/04      sum=  1 mean=  1 n_legal=32
+loan2_d2c_twin/state/05      sum= 14 mean= 38 n_legal=38
+loan2_d3/state/00            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/01            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/02            sum=  1 mean=  1 n_legal=16
+loan2_d3/state/03            sum=  2 mean=  2 n_legal=21
+loan2_d3/state/04            sum=  4 mean=  4 n_legal=16
+loan2_d3/state/05            sum=  1 mean=  1 n_legal=17
+loan2_d3/state/06            sum= 10 mean= 22 n_legal=22
+loan2_d3_twin/state/00       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/01       sum=  1 mean=  1 n_legal=17
+loan2_d3_twin/state/02       sum=  1 mean=  1 n_legal=16
+loan2_d3_twin/state/03       sum=  2 mean=  2 n_legal=21
+loan2_d3_twin/state/04       sum=  4 mean=  4 n_legal=16
+loan2_d3_twin/state/05       sum= 18 mean= 21 n_legal=21
+loan2_d3c/state/00           sum=  2 mean=  1 n_legal=17
+loan2_d3c/state/01           sum=  1 mean=  1 n_legal=17
+loan2_d3c/state/02           sum=  1 mean=  1 n_legal=16
+loan2_d3c/state/03           sum=  2 mean=  2 n_legal=21
+loan2_d3c/state/04           sum=  4 mean=  4 n_legal=16
+loan2_d3c/state/05           sum= 18 mean= 21 n_legal=21
+loan2_d3c_twin/state/00      sum=  2 mean=  1 n_legal=17
+loan2_d3c_twin/state/01      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/02      sum=  1 mean=  1 n_legal=16
+loan2_d3c_twin/state/03      sum=  2 mean=  2 n_legal=21
+loan2_d3c_twin/state/04      sum=  4 mean=  4 n_legal=16
+loan2_d3c_twin/state/05      sum=  1 mean=  1 n_legal=17
+loan2_d3c_twin/state/06      sum= 10 mean= 22 n_legal=22
+loan2_d4/state/00            sum=  1 mean=  1 n_legal=19
+loan2_d4/state/01            sum=  2 mean=  2 n_legal=25
+loan2_d4/state/02            sum=  1 mean=  1 n_legal=31
+loan2_d4/state/03            sum=  1 mean=  1 n_legal=32
+loan2_d4/state/04            sum= 11 mean= 38 n_legal=38
+loan2_d4_twin/state/00       sum=  1 mean=  1 n_legal=19
+loan2_d4_twin/state/01       sum=  2 mean=  2 n_legal=25
+loan2_d4_twin/state/02       sum=  1 mean=  1 n_legal=31
+loan2_d4_twin/state/03       sum= 28 mean= 37 n_legal=37
+loan2_d4c/state/00           sum=  1 mean=  1 n_legal=19
+loan2_d4c/state/01           sum=  2 mean=  2 n_legal=25
+loan2_d4c/state/02           sum=  1 mean=  1 n_legal=31
+loan2_d4c/state/03           sum= 28 mean= 37 n_legal=37
+loan2_d4c_twin/state/00      sum=  1 mean=  1 n_legal=19
+loan2_d4c_twin/state/01      sum=  2 mean=  2 n_legal=25
+loan2_d4c_twin/state/02      sum=  1 mean=  1 n_legal=31
+loan2_d4c_twin/state/03      sum=  1 mean=  1 n_legal=32
+loan2_d4c_twin/state/04      sum= 11 mean= 38 n_legal=38
+
+MEAN scorer: top1 46/84 CI (0.548, 0.441, 0.65) | top3 62/84 CI (0.738, 0.635, 0.82)
+clustering note: 8 world clusters — pooled CI overstates independence; per-world table is part of the verdict
+wrote /root/model-training/data/baselines/loan_rank_battery_loan2r2-cellD-s777.json
+=== loan2r2 gates done 2026-08-10T21:00:06Z — grids in /root/loan2r2_gates ===

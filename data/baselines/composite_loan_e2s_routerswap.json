@@ -1,0 +1,143 @@
+{
+ "meta": {
+  "date": "2026-08-02",
+  "script": "scripts/kimi_composite.py",
+  "world": "data\\worlds\\loan_e2s.json",
+  "cap": 32,
+  "door_model": "models\\frozen\\v15d2-qwen05-arcdiv8-s777\\best",
+  "walk_model": "models\\frozen\\loan-gpt2-s12345\\best",
+  "routing": "door=qwen until replacement law adopted; walk=gpt2 after; stop at goal"
+ },
+ "resolved": true,
+ "moves_used": 13,
+ "phases": {
+  "door_moves": 2,
+  "walk_moves": 11
+ },
+ "trace": [
+  {
+   "step": 0,
+   "phase": "door",
+   "action": "AUDIT ax.ln.pre",
+   "chosen_rank": 1,
+   "n_legal": 35,
+   "outcome": "DEFECT d.ln.dti BY t.ln.stmt",
+   "derived": 2
+  },
+  {
+   "step": 1,
+   "phase": "door",
+   "action": "DROP ax.ln.pre CONSERVE th.ln.docs th.ln.id => ADOPT ax.ln.ver",
+   "chosen_rank": null,
+   "n_legal": 35,
+   "outcome": "ADOPT ax.ln.ver",
+   "derived": 2,
+   "event": "router-forced-swap (declared pivot assist)"
+  },
+  {
+   "step": 2,
+   "phase": "walk",
+   "action": "ADOPT th.ln.file",
+   "chosen_rank": 1,
+   "n_legal": 35,
+   "outcome": "ADOPT th.ln.file",
+   "derived": 3
+  },
+  {
+   "step": 3,
+   "phase": "walk",
+   "action": "APPLY t.ln.income TO ax.ln.ver",
+   "chosen_rank": 1,
+   "n_legal": 45,
+   "outcome": "NEW th.ln.inc",
+   "derived": 4
+  },
+  {
+   "step": 4,
+   "phase": "walk",
+   "action": "APPLY t.ln.dti TO th.ln.docs",
+   "chosen_rank": 1,
+   "n_legal": 55,
+   "outcome": "NOTHING",
+   "derived": 4
+  },
+  {
+   "step": 5,
+   "phase": "walk",
+   "action": "APPLY t.ln.ratio TO th.ln.inc",
+   "chosen_rank": 1,
+   "n_legal": 54,
+   "outcome": "NOTHING",
+   "derived": 4
+  },
+  {
+   "step": 6,
+   "phase": "walk",
+   "action": "APPLY t.ln.dti TO th.ln.inc",
+   "chosen_rank": 1,
+   "n_legal": 53,
+   "outcome": "NOTHING",
+   "derived": 4
+  },
+  {
+   "step": 7,
+   "phase": "walk",
+   "action": "APPLY t.ln.credit TO th.ln.inc",
+   "chosen_rank": 1,
+   "n_legal": 52,
+   "outcome": "NEW th.ln.dbt",
+   "derived": 5
+  },
+  {
+   "step": 8,
+   "phase": "walk",
+   "action": "APPLY t.ln.dti TO th.ln.dbt",
+   "chosen_rank": 1,
+   "n_legal": 66,
+   "outcome": "NEW th.ln.dti",
+   "derived": 6
+  },
+  {
+   "step": 9,
+   "phase": "walk",
+   "action": "APPLY t.ln.ratio TO th.ln.dti",
+   "chosen_rank": 1,
+   "n_legal": 77,
+   "outcome": "NEW th.ln.ltv",
+   "derived": 7
+  },
+  {
+   "step": 10,
+   "phase": "walk",
+   "action": "APPLY t.ln.tier TO th.ln.ltv",
+   "chosen_rank": 1,
+   "n_legal": 88,
+   "outcome": "NEW th.ln.tier",
+   "derived": 8
+  },
+  {
+   "step": 11,
+   "phase": "walk",
+   "action": "APPLY t.ln.price TO th.ln.tier",
+   "chosen_rank": 1,
+   "n_legal": 99,
+   "outcome": "NEW th.ln.rate",
+   "derived": 9
+  },
+  {
+   "step": 12,
+   "phase": "walk",
+   "action": "APPLY t.ln.sched TO th.ln.rate",
+   "chosen_rank": 1,
+   "n_legal": 110,
+   "outcome": "NEW th.ln.terms",
+   "derived": 10
+  }
+ ],
+ "trace_tail": [
+  "walk:APPLY t.ln.ratio TO th.ln.dti [NEW th.ln.ltv]",
+  "walk:APPLY t.ln.tier TO th.ln.ltv [NEW th.ln.tier]",
+  "walk:APPLY t.ln.price TO th.ln.tier [NEW th.ln.rate]",
+  "walk:APPLY t.ln.sched TO th.ln.rate [NEW th.ln.terms]"
+ ]
+}

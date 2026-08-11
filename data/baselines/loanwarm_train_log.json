@@ -1,0 +1,106 @@
+{
+ "meta": {
+  "banked": "2026-08-02",
+  "source": "instance /root/model-training/models/kimi-gpt2-loanrc2-warm/train_log.jsonl",
+  "wall_time_sec": 123,
+  "from_base_wall_time_sec": 237,
+  "warm_fraction": 0.52,
+  "init": "models/frozen/loan-gpt2-s12345/best",
+  "train": "data/tasks/train_loan_rc2.jsonl",
+  "epochs": 5,
+  "batch_size": 8,
+  "note": "1e-b warm-start rebind train log; TRAIN_SEC from instance e1b.log"
+ },
+ "first_losses": [
+  {
+   "epoch": 1,
+   "step": 20,
+   "loss": 0.0018112480223862804,
+   "lr": 2.1276595744680852e-05
+  },
+  {
+   "epoch": 1,
+   "step": 40,
+   "loss": 0.004798222315912426,
+   "lr": 4.2553191489361704e-05
+  },
+  {
+   "epoch": 1,
+   "step": 60,
+   "loss": 0.00327183523986605,
+   "lr": 4.9280177187153935e-05
+  }
+ ],
+ "last_losses": [
+  {
+   "epoch": 5,
+   "step": 900,
+   "loss": 9.763849898263288e-05,
+   "lr": 2.7685492801771873e-06
+  },
+  {
+   "epoch": 5,
+   "step": 920,
+   "loss": 0.0006595020950499019,
+   "lr": 1.6611295681063126e-06
+  },
+  {
+   "epoch": 5,
+   "step": 940,
+   "loss": 0.00023488835304306122,
+   "lr": 5.537098560354375e-07
+  }
+ ],
+ "final_eval": {
+  "epoch": 5,
+  "eval": {
+   "val_loan_rc2": {
+    "n": 40,
+    "per_task": {
+     "eval_atom": {
+      "n": 3,
+      "legal": 1.0,
+      "exact": 1.0,
+      "outcome": 1.0
+     },
+     "traj": {
+      "n": 37,
+      "legal": 1.0,
+      "exact": 1.0,
+      "outcome": 1.0
+     }
+    },
+    "legal_prefix_rate": 1.0,
+    "exact_first_step_rate": 1.0,
+    "outcome_match_rate": 1.0,
+    "examples": [
+     {
+      "id": "ln/tool_binding/01006",
+      "pred": "APPLY t.ln.ratio TO th.ln.dti => NEW th.ln.ltv",
+      "gold": "APPLY t.ln.ratio TO th.ln.dti => NEW th.ln.ltv"
+     },
+     {
+      "id": "ln/tool_binding/00983",
+      "pred": "APPLY t.ln.ratio TO th.ln.dti => NEW th.ln.ltv",
+      "gold": "APPLY t.ln.ratio TO th.ln.dti => NEW th.ln.ltv"
+     },
+     {
+      "id": "ln/tool_binding/00979",
+      "pred": "APPLY t.ln.dti TO th.ln.dbt => NEW th.ln.dti",
+      "gold": "APPLY t.ln.dti TO th.ln.dbt => NEW th.ln.dti"
+     },
+     {
+      "id": "ln/tool_binding/00998",
+      "pred": "APPLY t.ln.ratio TO th.ln.dti => NEW th.ln.ltv",
+      "gold": "APPLY t.ln.ratio TO th.ln.dti => NEW th.ln.ltv"
+     },
+     {
+      "id": "ln/tool_binding/00957",
+      "pred": "APPLY t.ln.dti TO th.ln.dbt => NEW th.ln.dti",
+      "gold": "APPLY t.ln.dti TO th.ln.dbt => NEW th.ln.dti"
+     }
+    ]
+   }
+  }
+ }
+}

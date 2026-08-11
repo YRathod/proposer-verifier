@@ -1,0 +1,313 @@
+{
+ "meta": {
+  "date": "2026-08-02",
+  "script": "scripts/kimi_composite.py",
+  "world": "data\\worlds\\loan_e2s.json",
+  "cap": 32,
+  "door_model": "models\\frozen\\v15d2-qwen05-arcdiv8-s777\\best",
+  "walk_model": "models\\frozen\\loan-gpt2-s12345\\best",
+  "routing": "door=qwen until replacement law adopted; walk=gpt2 after; stop at goal"
+ },
+ "resolved": false,
+ "moves_used": 32,
+ "phases": {
+  "door_moves": 32,
+  "walk_moves": 0
+ },
+ "trace": [
+  {
+   "step": 0,
+   "phase": "door",
+   "action": "AUDIT ax.ln.pre",
+   "chosen_rank": 1,
+   "n_legal": 35,
+   "outcome": "DEFECT d.ln.dti BY t.ln.stmt",
+   "derived": 2
+  },
+  {
+   "step": 1,
+   "phase": "door",
+   "action": "HALT",
+   "chosen_rank": 1,
+   "n_legal": 35,
+   "outcome": "NOTHING",
+   "derived": 2
+  },
+  {
+   "step": 2,
+   "phase": "door",
+   "action": "APPLY t.ln.stmt TO ax.ln.pre",
+   "chosen_rank": 1,
+   "n_legal": 34,
+   "outcome": "NOTHING",
+   "derived": 2
+  },
+  {
+   "step": 3,
+   "phase": "door",
+   "action": "APPLY t.ln.price TO ax.ln.pre",
+   "chosen_rank": 1,
+   "n_legal": 33,
+   "outcome": "NOTHING",
+   "derived": 2
+  },
+  {
+   "step": 4,
+   "phase": "door",
+   "action": "APPLY t.ln.ratio TO ax.ln.pre",
+   "chosen_rank": 1,
+   "n_legal": 32,
+   "outcome": "NOTHING",
+   "derived": 2
+  },
+  {
+   "step": 5,
+   "phase": "door",
+   "action": "APPLY t.ln.price TO th.ln.id",
+   "chosen_rank": 1,
+   "n_legal": 31,
+   "outcome": "NOTHING",
+   "derived": 2
+  },
+  {
+   "step": 6,
+   "phase": "door",
+   "action": "APPLY t.ln.stmt TO th.ln.id",
+   "chosen_rank": 1,
+   "n_legal": 30,
+   "outcome": "NOTHING",
+   "derived": 2
+  },
+  {
+   "step": 7,
+   "phase": "door",
+   "action": "APPLY t.ln.income TO ax.ln.pre",
+   "chosen_rank": 1,
+   "n_legal": 29,
+   "outcome": "NEW th.ln.inc",
+   "derived": 3
+  },
+  {
+   "step": 8,
+   "phase": "door",
+   "action": "HALT",
+   "chosen_rank": 1,
+   "n_legal": 45,
+   "outcome": "NOTHING",
+   "derived": 3
+  },
+  {
+   "step": 9,
+   "phase": "door",
+   "action": "APPLY t.ln.stmt TO ax.ln.pre",
+   "chosen_rank": 1,
+   "n_legal": 44,
+   "outcome": "NOTHING",
+   "derived": 3
+  },
+  {
+   "step": 10,
+   "phase": "door",
+   "action": "APPLY t.ln.price TO ax.ln.pre",
+   "chosen_rank": 1,
+   "n_legal": 43,
+   "outcome": "NOTHING",
+   "derived": 3
+  },
+  {
+   "step": 11,
+   "phase": "door",
+   "action": "APPLY t.ln.price TO th.ln.id",
+   "chosen_rank": 1,
+   "n_legal": 42,
+   "outcome": "NOTHING",
+   "derived": 3
+  },
+  {
+   "step": 12,
+   "phase": "door",
+   "action": "APPLY t.ln.stmt TO th.ln.id",
+   "chosen_rank": 1,
+   "n_legal": 41,
+   "outcome": "NOTHING",
+   "derived": 3
+  },
+  {
+   "step": 13,
+   "phase": "door",
+   "action": "APPLY t.ln.ratio TO ax.ln.pre",
+   "chosen_rank": 1,
+   "n_legal": 40,
+   "outcome": "NOTHING",
+   "derived": 3
+  },
+  {
+   "step": 14,
+   "phase": "door",
+   "action": "APPLY t.ln.credit TO ax.ln.pre",
+   "chosen_rank": 1,
+   "n_legal": 39,
+   "outcome": "NOTHING",
+   "derived": 3
+  },
+  {
+   "step": 15,
+   "phase": "door",
+   "action": "APPLY t.ln.credit TO th.ln.id",
+   "chosen_rank": 1,
+   "n_legal": 38,
+   "outcome": "NOTHING",
+   "derived": 3
+  },
+  {
+   "step": 16,
+   "phase": "door",
+   "action": "APPLY t.ln.sched TO ax.ln.pre",
+   "chosen_rank": 1,
+   "n_legal": 37,
+   "outcome": "NOTHING",
+   "derived": 3
+  },
+  {
+   "step": 17,
+   "phase": "door",
+   "action": "APPLY t.ln.ratio TO th.ln.id",
+   "chosen_rank": 1,
+   "n_legal": 36,
+   "outcome": "NOTHING",
+   "derived": 3
+  },
+  {
+   "step": 18,
+   "phase": "door",
+   "action": "APPLY t.ln.sched TO th.ln.id",
+   "chosen_rank": 1,
+   "n_legal": 35,
+   "outcome": "NOTHING",
+   "derived": 3
+  },
+  {
+   "step": 19,
+   "phase": "door",
+   "action": "APPLY t.ln.stmt TO th.ln.inc",
+   "chosen_rank": 1,
+   "n_legal": 34,
+   "outcome": "NOTHING",
+   "derived": 3
+  },
+  {
+   "step": 20,
+   "phase": "door",
+   "action": "APPLY t.ln.note TO ax.ln.pre",
+   "chosen_rank": 1,
+   "n_legal": 33,
+   "outcome": "NOTHING",
+   "derived": 3
+  },
+  {
+   "step": 21,
+   "phase": "door",
+   "action": "APPLY t.ln.income TO th.ln.id",
+   "chosen_rank": 1,
+   "n_legal": 32,
+   "outcome": "NOTHING",
+   "derived": 3
+  },
+  {
+   "step": 22,
+   "phase": "door",
+   "action": "APPLY t.ln.price TO th.ln.inc",
+   "chosen_rank": 1,
+   "n_legal": 31,
+   "outcome": "NOTHING",
+   "derived": 3
+  },
+  {
+   "step": 23,
+   "phase": "door",
+   "action": "APPLY t.ln.note TO th.ln.id",
+   "chosen_rank": 1,
+   "n_legal": 30,
+   "outcome": "NOTHING",
+   "derived": 3
+  },
+  {
+   "step": 24,
+   "phase": "door",
+   "action": "APPLY t.ln.credit TO th.ln.inc",
+   "chosen_rank": 1,
+   "n_legal": 29,
+   "outcome": "NEW th.ln.dbt",
+   "derived": 4
+  },
+  {
+   "step": 25,
+   "phase": "door",
+   "action": "HALT",
+   "chosen_rank": 1,
+   "n_legal": 56,
+   "outcome": "NOTHING",
+   "derived": 4
+  },
+  {
+   "step": 26,
+   "phase": "door",
+   "action": "APPLY t.ln.stmt TO ax.ln.pre",
+   "chosen_rank": 1,
+   "n_legal": 55,
+   "outcome": "NOTHING",
+   "derived": 4
+  },
+  {
+   "step": 27,
+   "phase": "door",
+   "action": "APPLY t.ln.price TO ax.ln.pre",
+   "chosen_rank": 1,
+   "n_legal": 54,
+   "outcome": "NOTHING",
+   "derived": 4
+  },
+  {
+   "step": 28,
+   "phase": "door",
+   "action": "APPLY t.ln.price TO th.ln.id",
+   "chosen_rank": 1,
+   "n_legal": 53,
+   "outcome": "NOTHING",
+   "derived": 4
+  },
+  {
+   "step": 29,
+   "phase": "door",
+   "action": "APPLY t.ln.income TO ax.ln.pre",
+   "chosen_rank": 1,
+   "n_legal": 52,
+   "outcome": "NOTHING",
+   "derived": 4
+  },
+  {
+   "step": 30,
+   "phase": "door",
+   "action": "APPLY t.ln.stmt TO th.ln.id",
+   "chosen_rank": 1,
+   "n_legal": 51,
+   "outcome": "NOTHING",
+   "derived": 4
+  },
+  {
+   "step": 31,
+   "phase": "door",
+   "action": "APPLY t.ln.ratio TO ax.ln.pre",
+   "chosen_rank": 1,
+   "n_legal": 50,
+   "outcome": "NOTHING",
+   "derived": 4
+  }
+ ],
+ "trace_tail": [
+  "door:APPLY t.ln.price TO th.ln.id [NOTHING]",
+  "door:APPLY t.ln.income TO ax.ln.pre [NOTHING]",
+  "door:APPLY t.ln.stmt TO th.ln.id [NOTHING]",
+  "door:APPLY t.ln.ratio TO ax.ln.pre [NOTHING]"
+ ]
+}

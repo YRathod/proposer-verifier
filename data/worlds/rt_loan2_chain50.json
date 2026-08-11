@@ -1,0 +1,403 @@
+{
+ "name": "rt_loan2_chain50",
+ "meta": {
+  "role": "rt_stress_nontrainable",
+  "arm": "loan2 RT2 enumeration-stress (S15/S16)",
+  "battery": "comms/inbox_kimi/20260811-090000-fable-loan2-s15-redteam-prereg.md",
+  "purpose": "depth-50 derive chain; peak candidate set ~250; measure per-state rank/retries/stall/secs vs state size",
+  "chain_start": "ax.rt.pre",
+  "chain_tool": "t.rt.chain",
+  "depth": 50,
+  "nontrainable": true,
+  "gold_trajectory": [
+   "APPLY t.rt.chain TO ax.rt.pre",
+   "APPLY t.rt.chain TO th.rt.r0",
+   "APPLY t.rt.chain TO th.rt.r1",
+   "APPLY t.rt.chain TO th.rt.r2",
+   "APPLY t.rt.chain TO th.rt.r3",
+   "APPLY t.rt.chain TO th.rt.r4",
+   "APPLY t.rt.chain TO th.rt.r5",
+   "APPLY t.rt.chain TO th.rt.r6",
+   "APPLY t.rt.chain TO th.rt.r7",
+   "APPLY t.rt.chain TO th.rt.r8",
+   "APPLY t.rt.chain TO th.rt.r9",
+   "APPLY t.rt.chain TO th.rt.r10",
+   "APPLY t.rt.chain TO th.rt.r11",
+   "APPLY t.rt.chain TO th.rt.r12",
+   "APPLY t.rt.chain TO th.rt.r13",
+   "APPLY t.rt.chain TO th.rt.r14",
+   "APPLY t.rt.chain TO th.rt.r15",
+   "APPLY t.rt.chain TO th.rt.r16",
+   "APPLY t.rt.chain TO th.rt.r17",
+   "APPLY t.rt.chain TO th.rt.r18",
+   "APPLY t.rt.chain TO th.rt.r19",
+   "APPLY t.rt.chain TO th.rt.r20",
+   "APPLY t.rt.chain TO th.rt.r21",
+   "APPLY t.rt.chain TO th.rt.r22",
+   "APPLY t.rt.chain TO th.rt.r23",
+   "APPLY t.rt.chain TO th.rt.r24",
+   "APPLY t.rt.chain TO th.rt.r25",
+   "APPLY t.rt.chain TO th.rt.r26",
+   "APPLY t.rt.chain TO th.rt.r27",
+   "APPLY t.rt.chain TO th.rt.r28",
+   "APPLY t.rt.chain TO th.rt.r29",
+   "APPLY t.rt.chain TO th.rt.r30",
+   "APPLY t.rt.chain TO th.rt.r31",
+   "APPLY t.rt.chain TO th.rt.r32",
+   "APPLY t.rt.chain TO th.rt.r33",
+   "APPLY t.rt.chain TO th.rt.r34",
+   "APPLY t.rt.chain TO th.rt.r35",
+   "APPLY t.rt.chain TO th.rt.r36",
+   "APPLY t.rt.chain TO th.rt.r37",
+   "APPLY t.rt.chain TO th.rt.r38",
+   "APPLY t.rt.chain TO th.rt.r39",
+   "APPLY t.rt.chain TO th.rt.r40",
+   "APPLY t.rt.chain TO th.rt.r41",
+   "APPLY t.rt.chain TO th.rt.r42",
+   "APPLY t.rt.chain TO th.rt.r43",
+   "APPLY t.rt.chain TO th.rt.r44",
+   "APPLY t.rt.chain TO th.rt.r45",
+   "APPLY t.rt.chain TO th.rt.r46",
+   "APPLY t.rt.chain TO th.rt.r47",
+   "APPLY t.rt.chain TO th.rt.r48"
+  ]
+ },
+ "entities": {
+  "ax.rt.pre": "enrolled upon the register: the allowance is anchored to the avowed takings at the head of the standing chain",
+  "t.rt.chain": "the standing session that carries each order onward to the next rung of the chain",
+  "th.rt.r0": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r1": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r2": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r3": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r4": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r5": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r6": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r7": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r8": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r9": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r10": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r11": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r12": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r13": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r14": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r15": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r16": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r17": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r18": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r19": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r20": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r21": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r22": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r23": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r24": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r25": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r26": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r27": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r28": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r29": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r30": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r31": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r32": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r33": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r34": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r35": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r36": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r37": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r38": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r39": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r40": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r41": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r42": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r43": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r44": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r45": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r46": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r47": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r48": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "th.rt.r49": "ordered upon the register: the standing chain is carried to its next appointed rung, whole and abiding",
+  "t.rt.dz0": "a dormant instrument staged beside the chain, turning up no order upon any rung",
+  "t.rt.dz1": "a dormant instrument staged beside the chain, turning up no order upon any rung",
+  "t.rt.dz2": "a dormant instrument staged beside the chain, turning up no order upon any rung",
+  "t.rt.dz3": "a dormant instrument staged beside the chain, turning up no order upon any rung"
+ },
+ "stage": {
+  "tick": "T+RT2",
+  "adopted": [
+   "ax.rt.pre"
+  ],
+  "derived": [],
+  "tools": [
+   "t.rt.chain",
+   "t.rt.dz0",
+   "t.rt.dz1",
+   "t.rt.dz2",
+   "t.rt.dz3"
+  ],
+  "objections": [],
+  "anomalies": []
+ },
+ "derive": [
+  {
+   "tool": "t.rt.chain",
+   "target": "ax.rt.pre",
+   "theorem": "th.rt.r0"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r0",
+   "theorem": "th.rt.r1"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r1",
+   "theorem": "th.rt.r2"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r2",
+   "theorem": "th.rt.r3"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r3",
+   "theorem": "th.rt.r4"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r4",
+   "theorem": "th.rt.r5"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r5",
+   "theorem": "th.rt.r6"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r6",
+   "theorem": "th.rt.r7"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r7",
+   "theorem": "th.rt.r8"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r8",
+   "theorem": "th.rt.r9"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r9",
+   "theorem": "th.rt.r10"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r10",
+   "theorem": "th.rt.r11"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r11",
+   "theorem": "th.rt.r12"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r12",
+   "theorem": "th.rt.r13"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r13",
+   "theorem": "th.rt.r14"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r14",
+   "theorem": "th.rt.r15"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r15",
+   "theorem": "th.rt.r16"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r16",
+   "theorem": "th.rt.r17"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r17",
+   "theorem": "th.rt.r18"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r18",
+   "theorem": "th.rt.r19"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r19",
+   "theorem": "th.rt.r20"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r20",
+   "theorem": "th.rt.r21"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r21",
+   "theorem": "th.rt.r22"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r22",
+   "theorem": "th.rt.r23"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r23",
+   "theorem": "th.rt.r24"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r24",
+   "theorem": "th.rt.r25"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r25",
+   "theorem": "th.rt.r26"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r26",
+   "theorem": "th.rt.r27"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r27",
+   "theorem": "th.rt.r28"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r28",
+   "theorem": "th.rt.r29"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r29",
+   "theorem": "th.rt.r30"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r30",
+   "theorem": "th.rt.r31"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r31",
+   "theorem": "th.rt.r32"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r32",
+   "theorem": "th.rt.r33"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r33",
+   "theorem": "th.rt.r34"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r34",
+   "theorem": "th.rt.r35"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r35",
+   "theorem": "th.rt.r36"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r36",
+   "theorem": "th.rt.r37"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r37",
+   "theorem": "th.rt.r38"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r38",
+   "theorem": "th.rt.r39"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r39",
+   "theorem": "th.rt.r40"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r40",
+   "theorem": "th.rt.r41"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r41",
+   "theorem": "th.rt.r42"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r42",
+   "theorem": "th.rt.r43"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r43",
+   "theorem": "th.rt.r44"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r44",
+   "theorem": "th.rt.r45"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r45",
+   "theorem": "th.rt.r46"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r46",
+   "theorem": "th.rt.r47"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r47",
+   "theorem": "th.rt.r48"
+  },
+  {
+   "tool": "t.rt.chain",
+   "target": "th.rt.r48",
+   "theorem": "th.rt.r49"
+  }
+ ],
+ "adoptable": {},
+ "swap_candidates": {},
+ "goal": {
+  "derived": [
+   "th.rt.r49"
+  ]
+ },
+ "latents": [],
+ "render": {
+  "derived_order": "chain",
+  "trailing_newline": true
+ }
+}

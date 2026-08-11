@@ -1,0 +1,8 @@
+{
+ "student": "loan2r2-cellC-s777",
+ "sha256_model": "500238b2400f91f602f08b370323f50b394dfdbb8a88227a3ab9e501b36d8b64",
+ "trained": "2026-08-10 instance 47401452 (2x RTX 5090)",
+ "config": "cellC: boundary coverage, base ratio 1.855, 8 epochs, batch 8, tf32, lr 5e-5",
+ "init": "models/gpt2 clone sha c7d00560d8910fbed77ffad4065dee5011c41ba401b1064e749c498ba9e20373",
+ "verdict_ref": "data/baselines/loan2r2/loan2r2_verdict_raw.json"
+}

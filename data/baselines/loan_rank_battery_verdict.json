@@ -1,0 +1,470 @@
+{
+ "arm": "loan-rank-battery overnight baseline",
+ "pins": "Assemble the overnight loan rank-battery verdict from probe artifacts.\n\nPINS (frozen before the run; report-only, no pass/fail gate \u2014 this run is\nbaseline-setting):\n- primary metric: MEAN-scorer top-1 on the TRAINED-ID subset\n  (loan_e1s, loan_e1s_twin, loan_e2s, loan_e2s_twin - 27 atoms, 4 clusters)\n- fresh-code subset (loan_e1/e2 pairs) reported separately as the\n  transfer floor, never pooled with competence\n- both scorers (mean, sum) x both subsets always reported\n- pooled Wilson CI ships WITH the per-world table (clustering note)\n- missing cells (failed student) reported as MISSING, never imputed",
+ "students": {
+  "s12345": {
+   "status": "ok",
+   "mean_scorer": {
+    "trained_id": {
+     "top1": {
+      "k": 14,
+      "n": 27,
+      "ci95": [
+       0.519,
+       0.34,
+       0.693
+      ]
+     },
+     "top2": {
+      "k": 15,
+      "n": 27,
+      "ci95": [
+       0.556,
+       0.373,
+       0.724
+      ]
+     },
+     "top3": {
+      "k": 19,
+      "n": 27,
+      "ci95": [
+       0.704,
+       0.515,
+       0.841
+      ]
+     },
+     "per_world": {
+      "loan_e1s": {
+       "n": 6,
+       "top1": 2
+      },
+      "loan_e1s_twin": {
+       "n": 2,
+       "top1": 0
+      },
+      "loan_e2s": {
+       "n": 11,
+       "top1": 7
+      },
+      "loan_e2s_twin": {
+       "n": 8,
+       "top1": 5
+      }
+     }
+    },
+    "fresh_code": {
+     "top1": {
+      "k": 5,
+      "n": 27,
+      "ci95": [
+       0.185,
+       0.082,
+       0.367
+      ]
+     },
+     "top2": {
+      "k": 7,
+      "n": 27,
+      "ci95": [
+       0.259,
+       0.132,
+       0.447
+      ]
+     },
+     "top3": {
+      "k": 9,
+      "n": 27,
+      "ci95": [
+       0.333,
+       0.186,
+       0.522
+      ]
+     },
+     "per_world": {
+      "loan_e1": {
+       "n": 6,
+       "top1": 0
+      },
+      "loan_e1_twin": {
+       "n": 2,
+       "top1": 1
+      },
+      "loan_e2": {
+       "n": 11,
+       "top1": 3
+      },
+      "loan_e2_twin": {
+       "n": 8,
+       "top1": 1
+      }
+     }
+    }
+   },
+   "sum_scorer": {
+    "trained_id": {
+     "top1": {
+      "k": 14,
+      "n": 27,
+      "ci95": [
+       0.519,
+       0.34,
+       0.693
+      ]
+     },
+     "top2": {
+      "k": 15,
+      "n": 27,
+      "ci95": [
+       0.556,
+       0.373,
+       0.724
+      ]
+     },
+     "top3": {
+      "k": 18,
+      "n": 27,
+      "ci95": [
+       0.667,
+       0.478,
+       0.814
+      ]
+     },
+     "per_world": {
+      "loan_e1s": {
+       "n": 6,
+       "top1": 2
+      },
+      "loan_e1s_twin": {
+       "n": 2,
+       "top1": 0
+      },
+      "loan_e2s": {
+       "n": 11,
+       "top1": 7
+      },
+      "loan_e2s_twin": {
+       "n": 8,
+       "top1": 5
+      }
+     }
+    },
+    "fresh_code": {
+     "top1": {
+      "k": 5,
+      "n": 27,
+      "ci95": [
+       0.185,
+       0.082,
+       0.367
+      ]
+     },
+     "top2": {
+      "k": 7,
+      "n": 27,
+      "ci95": [
+       0.259,
+       0.132,
+       0.447
+      ]
+     },
+     "top3": {
+      "k": 9,
+      "n": 27,
+      "ci95": [
+       0.333,
+       0.186,
+       0.522
+      ]
+     },
+     "per_world": {
+      "loan_e1": {
+       "n": 6,
+       "top1": 0
+      },
+      "loan_e1_twin": {
+       "n": 2,
+       "top1": 1
+      },
+      "loan_e2": {
+       "n": 11,
+       "top1": 3
+      },
+      "loan_e2_twin": {
+       "n": 8,
+       "top1": 1
+      }
+     }
+    }
+   },
+   "provenance_v2": {
+    "train_file": {
+     "path": "data\\tasks\\train_loan.jsonl",
+     "sha256": "90a2f53bfe257584b2139ef297ca6004682ce988b26eb89b6339b62beebcd1b1",
+     "records": 1514
+    },
+    "eval_files": [
+     {
+      "path": "data\\tasks\\val_loan.jsonl",
+      "sha256": "1e0dc8853ac6462b2696bac0931a5d7c9457fcdfc403d2f36815cf345abf4ffc"
+     }
+    ],
+    "seed": 12345,
+    "lr": 5e-05,
+    "batch_size": 2,
+    "dtype": "checkpoint",
+    "provenance_v2": {
+     "tf32": true,
+     "dtype": "checkpoint",
+     "batch_size": 2,
+     "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    "git_sha": "10bb98b4587de6e2c39eef89e42033a044462b59"
+   },
+   "best_val_outcome": 1.0
+  },
+  "s777": {
+   "status": "ok",
+   "mean_scorer": {
+    "trained_id": {
+     "top1": {
+      "k": 16,
+      "n": 27,
+      "ci95": [
+       0.593,
+       0.407,
+       0.755
+      ]
+     },
+     "top2": {
+      "k": 18,
+      "n": 27,
+      "ci95": [
+       0.667,
+       0.478,
+       0.814
+      ]
+     },
+     "top3": {
+      "k": 18,
+      "n": 27,
+      "ci95": [
+       0.667,
+       0.478,
+       0.814
+      ]
+     },
+     "per_world": {
+      "loan_e1s": {
+       "n": 6,
+       "top1": 2
+      },
+      "loan_e1s_twin": {
+       "n": 2,
+       "top1": 0
+      },
+      "loan_e2s": {
+       "n": 11,
+       "top1": 8
+      },
+      "loan_e2s_twin": {
+       "n": 8,
+       "top1": 6
+      }
+     }
+    },
+    "fresh_code": {
+     "top1": {
+      "k": 0,
+      "n": 27,
+      "ci95": [
+       0.0,
+       0.0,
+       0.125
+      ]
+     },
+     "top2": {
+      "k": 6,
+      "n": 27,
+      "ci95": [
+       0.222,
+       0.106,
+       0.408
+      ]
+     },
+     "top3": {
+      "k": 6,
+      "n": 27,
+      "ci95": [
+       0.222,
+       0.106,
+       0.408
+      ]
+     },
+     "per_world": {
+      "loan_e1": {
+       "n": 6,
+       "top1": 0
+      },
+      "loan_e1_twin": {
+       "n": 2,
+       "top1": 0
+      },
+      "loan_e2": {
+       "n": 11,
+       "top1": 0
+      },
+      "loan_e2_twin": {
+       "n": 8,
+       "top1": 0
+      }
+     }
+    }
+   },
+   "sum_scorer": {
+    "trained_id": {
+     "top1": {
+      "k": 16,
+      "n": 27,
+      "ci95": [
+       0.593,
+       0.407,
+       0.755
+      ]
+     },
+     "top2": {
+      "k": 18,
+      "n": 27,
+      "ci95": [
+       0.667,
+       0.478,
+       0.814
+      ]
+     },
+     "top3": {
+      "k": 19,
+      "n": 27,
+      "ci95": [
+       0.704,
+       0.515,
+       0.841
+      ]
+     },
+     "per_world": {
+      "loan_e1s": {
+       "n": 6,
+       "top1": 2
+      },
+      "loan_e1s_twin": {
+       "n": 2,
+       "top1": 0
+      },
+      "loan_e2s": {
+       "n": 11,
+       "top1": 8
+      },
+      "loan_e2s_twin": {
+       "n": 8,
+       "top1": 6
+      }
+     }
+    },
+    "fresh_code": {
+     "top1": {
+      "k": 2,
+      "n": 27,
+      "ci95": [
+       0.074,
+       0.021,
+       0.234
+      ]
+     },
+     "top2": {
+      "k": 5,
+      "n": 27,
+      "ci95": [
+       0.185,
+       0.082,
+       0.367
+      ]
+     },
+     "top3": {
+      "k": 5,
+      "n": 27,
+      "ci95": [
+       0.185,
+       0.082,
+       0.367
+      ]
+     },
+     "per_world": {
+      "loan_e1": {
+       "n": 6,
+       "top1": 0
+      },
+      "loan_e1_twin": {
+       "n": 2,
+       "top1": 0
+      },
+      "loan_e2": {
+       "n": 11,
+       "top1": 1
+      },
+      "loan_e2_twin": {
+       "n": 8,
+       "top1": 1
+      }
+     }
+    }
+   },
+   "provenance_v2": {
+    "train_file": {
+     "path": "data\\tasks\\train_loan.jsonl",
+     "sha256": "90a2f53bfe257584b2139ef297ca6004682ce988b26eb89b6339b62beebcd1b1",
+     "records": 1514
+    },
+    "eval_files": [
+     {
+      "path": "data\\tasks\\val_loan.jsonl",
+      "sha256": "1e0dc8853ac6462b2696bac0931a5d7c9457fcdfc403d2f36815cf345abf4ffc"
+     }
+    ],
+    "seed": 777,
+    "lr": 5e-05,
+    "batch_size": 2,
+    "dtype": "checkpoint",
+    "provenance_v2": {
+     "tf32": true,
+     "dtype": "checkpoint",
+     "batch_size": 2,
+     "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+    },
+    "git_sha": "10bb98b4587de6e2c39eef89e42033a044462b59"
+   },
+   "best_val_outcome": 1.0
+  }
+ },
+ "battery_manifest": {
+  "built": "2026-08-07",
+  "generator": "scripts/fable_loan_rank_battery.py",
+  "source": "sealed LN episode/twin gold trajectories replayed through kimi_world.World",
+  "n_atoms": 54,
+  "per_world": {
+   "loan_e1": 6,
+   "loan_e1_twin": 2,
+   "loan_e1s": 6,
+   "loan_e1s_twin": 2,
+   "loan_e2": 11,
+   "loan_e2_twin": 8,
+   "loan_e2s": 11,
+   "loan_e2s_twin": 8
+  },
+  "n_world_clusters": 8,
+  "clustering_note": "atoms within a world are correlated; report pooled CI AND per-world breakdown; n_independent ~= n_world_clusters, not n_atoms",
+  "n_legal_range": [
+   31,
+   122
+  ],
+  "sha256": "1282c505ac9c3bd6abaae3d50889f32ea6cfb932d15cbefb95aeed7f1f6c3805",
+  "seal": "derived from sealed material; NEVER trainable"
+ }
+}

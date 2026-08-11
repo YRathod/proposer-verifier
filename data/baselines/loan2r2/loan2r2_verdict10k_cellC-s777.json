@@ -1,0 +1,118 @@
+{
+ "model": "/root/models_loan2r2/loan2r2-cellC-s777/best",
+ "n": 10000,
+ "cap": 24,
+ "confusion_gold_slash_model": {
+  "approve/approve": 5000,
+  "decline/decline": 5000,
+  "approve/decline": 0,
+  "decline/approve": 0,
+  "approve/stall": 0,
+  "decline/stall": 0
+ },
+ "accuracy": 1.0,
+ "wrong_verdicts": 0,
+ "stalls": 0,
+ "per_world": {
+  "loan2_d1": {
+   "gold": "decline",
+   "approve": 0,
+   "decline": 625,
+   "stall": 0
+  },
+  "loan2_d2": {
+   "gold": "decline",
+   "approve": 0,
+   "decline": 625,
+   "stall": 0
+  },
+  "loan2_d3": {
+   "gold": "decline",
+   "approve": 0,
+   "decline": 625,
+   "stall": 0
+  },
+  "loan2_d4": {
+   "gold": "decline",
+   "approve": 0,
+   "decline": 625,
+   "stall": 0
+  },
+  "loan2_d1c": {
+   "gold": "approve",
+   "approve": 625,
+   "decline": 0,
+   "stall": 0
+  },
+  "loan2_d2c": {
+   "gold": "approve",
+   "approve": 625,
+   "decline": 0,
+   "stall": 0
+  },
+  "loan2_d3c": {
+   "gold": "approve",
+   "approve": 625,
+   "decline": 0,
+   "stall": 0
+  },
+  "loan2_d4c": {
+   "gold": "approve",
+   "approve": 625,
+   "decline": 0,
+   "stall": 0
+  },
+  "loan2_d1_twin": {
+   "gold": "approve",
+   "approve": 625,
+   "decline": 0,
+   "stall": 0
+  },
+  "loan2_d2_twin": {
+   "gold": "approve",
+   "approve": 625,
+   "decline": 0,
+   "stall": 0
+  },
+  "loan2_d3_twin": {
+   "gold": "approve",
+   "approve": 625,
+   "decline": 0,
+   "stall": 0
+  },
+  "loan2_d4_twin": {
+   "gold": "approve",
+   "approve": 625,
+   "decline": 0,
+   "stall": 0
+  },
+  "loan2_d1c_twin": {
+   "gold": "decline",
+   "approve": 0,
+   "decline": 625,
+   "stall": 0
+  },
+  "loan2_d2c_twin": {
+   "gold": "decline",
+   "approve": 0,
+   "decline": 625,
+   "stall": 0
+  },
+  "loan2_d3c_twin": {
+   "gold": "decline",
+   "approve": 0,
+   "decline": 625,
+   "stall": 0
+  },
+  "loan2_d4c_twin": {
+   "gold": "decline",
+   "approve": 0,
+   "decline": 625,
+   "stall": 0
+  }
+ },
+ "mean_steps": 1.88,
+ "secs_total": 584.4,
+ "secs_per_app": 0.0584,
+ "note": "gold known in advance from manifest goal; suits 500-899 disjoint from sealed; DECLINE cited-set asserted per fire"
+}

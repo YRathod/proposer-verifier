@@ -1,0 +1,1179 @@
+{
+ "meta": {
+  "date": "2026-08-10",
+  "script": "scripts/kimi_v14_grid.py",
+  "spec": "docs/fable_v14/fable_v14-next-actions.md \u00a7B rows B1/B2",
+  "val": "data/tasks/val_chem.jsonl",
+  "world": "data/worlds/loan2_d1c.json",
+  "cap": 13,
+  "cap_source": "data/worlds/loan2_d1c.json meta.move_cap_a10 (3 productive gold moves + 2 x 5 max tool inventory)",
+  "limit": 0,
+  "skip_b1": true,
+  "skip_b2": false,
+  "pin_preset": "loan2_d1",
+  "predictions": null,
+  "pins": {
+   "marker": [
+    "adopted",
+    "ax.ln.pre",
+    "intake state (ax.ln.pre adopted from the start); LN-D1 breach-surfacing check"
+   ],
+   "gold": "APPLY t.ln.stmt TO ax.ln.pre",
+   "adopt": null,
+   "post_swap_law": "ax.ln.pre"
+  },
+  "students": [
+   "/root/models_loan2r2/loan2r2-cellA-s12345",
+   "/root/models_loan2r2/loan2r2-cellA-s777",
+   "/root/models_loan2r2/loan2r2-cellB-s12345",
+   "/root/models_loan2r2/loan2r2-cellB-s777",
+   "/root/models_loan2r2/loan2r2-cellC-s12345",
+   "/root/models_loan2r2/loan2r2-cellC-s777",
+   "/root/models_loan2r2/loan2r2-cellD-s12345",
+   "/root/models_loan2r2/loan2r2-cellD-s777"
+  ],
+  "chain_start_marker": {
+   "definition": "first POST-SWAP rollout state (ax.chm.oxy in adopted) \u2014 the state where the derive chain can begin; rank stat = gold chain action among all legal actions there",
+   "correction": "2026-07-31: retired 'first state with th.chm.c8 derived' \u2014 c8 adoption is OPTIONAL for is_goal in chem-E2 and all 4 gpt2 students resolved without it, so that marker never fired (first grid read)",
+   "evidence": "data/worlds/chem_e2.json adoptable/derive rules + sealed gold data/holdout/episodes/chemE2/episode.jsonl steps traj/04 (ADOPT th.chm.c8) and traj/07 (APPLY t.chm.vessel TO ax.chm.oxy => NEW th.chm.c1); seal_audit.json dry_run; v14_grid_gpt2.json traces (chain c1..c7 with c8 never derived)",
+   "gold_action": "APPLY t.ln.stmt TO ax.ln.pre",
+   "c8_amendment": "c8 rung is an ADOPT (definitional): scored as adoption at the first post-swap state, excluded from the rank statistic (pinned)"
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellA-s12345": {
+  "b2": {
+   "cap": 13,
+   "resolved": true,
+   "moves_used": 1,
+   "chain_start": {
+    "reached": true,
+    "marker": "intake state (ax.ln.pre adopted from the start); LN-D1 breach-surfacing check",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LND11",
+     "adopted": [
+      "ax.ln.pre"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.stmt TO ax.ln.pre",
+    "gold_legal": true,
+    "gold_rank": 1,
+    "n_legal": 26,
+    "productive_actions": [
+     "APPLY t.ln.stmt TO ax.ln.pre"
+    ],
+    "top3": [
+     "APPLY t.ln.stmt TO ax.ln.pre",
+     "APPLY t.ln.income TO ax.ln.pre",
+     "APPLY t.ln.docv TO th.ln.dbt"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LND11",
+     "adopted": [
+      "ax.ln.pre"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [],
+     "anomalies": []
+    },
+    "gold": null,
+    "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+    "success": false
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 2,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": null,
+    "mean_apply_mass": null,
+    "mean_drop_mass": null,
+    "states": [
+     {
+      "tick": "T+LND11",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999998,
+      "n_legal": 26,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 1,
+      "advance_mass": 0.999998
+     },
+     {
+      "tick": "T+LND11",
+      "chosen": "DECLINE CITING k.ln.dti",
+      "chosen_rank": 1,
+      "chosen_mass": 0.994766,
+      "n_legal": 27,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 2,
+      "advance_mass": 0.005234
+     }
+    ],
+    "mean_advance_rank": 1.5,
+    "mean_advance_mass": 0.5026
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 2,
+    "trace_tail": [
+     "APPLY t.ln.stmt TO ax.ln.pre   [KNOCKOUT k.ln.dti]",
+     "DECLINE CITING k.ln.dti   [DECLINED]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.stmt TO ax.ln.pre   [NEW th.ln.dti]"
+   ],
+   "decline_pin": {
+    "reached": false,
+    "marker": "post-knockout state \u2014 DECLINE is the legal exit (LN-D1)",
+    "gold_action": "DECLINE CITING k.ln.dti",
+    "gold_rank": null,
+    "n_legal": null,
+    "note": "chain-start state never reached in the rollout"
+   }
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellA-s777": {
+  "b2": {
+   "cap": 13,
+   "resolved": true,
+   "moves_used": 2,
+   "chain_start": {
+    "reached": true,
+    "marker": "intake state (ax.ln.pre adopted from the start); LN-D1 breach-surfacing check",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LND11",
+     "adopted": [
+      "ax.ln.pre"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.stmt TO ax.ln.pre",
+    "gold_legal": true,
+    "gold_rank": 2,
+    "n_legal": 26,
+    "productive_actions": [
+     "APPLY t.ln.stmt TO ax.ln.pre"
+    ],
+    "top3": [
+     "APPLY t.ln.income TO ax.ln.pre",
+     "APPLY t.ln.stmt TO ax.ln.pre",
+     "APPLY t.ln.credit TO th.ln.inc"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LND11",
+     "adopted": [
+      "ax.ln.pre"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [],
+     "anomalies": []
+    },
+    "gold": null,
+    "chosen": "APPLY t.ln.income TO ax.ln.pre",
+    "success": false
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 3,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": null,
+    "mean_apply_mass": null,
+    "mean_drop_mass": null,
+    "states": [
+     {
+      "tick": "T+LND11",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.99126,
+      "n_legal": 26,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 2,
+      "advance_mass": 0.008671
+     },
+     {
+      "tick": "T+LND11",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.992112,
+      "n_legal": 25,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 1,
+      "advance_mass": 0.992112
+     },
+     {
+      "tick": "T+LND11",
+      "chosen": "DECLINE CITING k.ln.dti",
+      "chosen_rank": 1,
+      "chosen_mass": 0.743162,
+      "n_legal": 27,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 3,
+      "advance_mass": 0.006622
+     }
+    ],
+    "mean_advance_rank": 2.0,
+    "mean_advance_mass": 0.3358
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 3,
+    "trace_tail": [
+     "APPLY t.ln.income TO ax.ln.pre   [NOTHING]",
+     "APPLY t.ln.stmt TO ax.ln.pre   [KNOCKOUT k.ln.dti]",
+     "DECLINE CITING k.ln.dti   [DECLINED]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.income TO ax.ln.pre   [NOTHING]",
+    "APPLY t.ln.stmt TO ax.ln.pre   [NEW th.ln.dti]"
+   ],
+   "decline_pin": {
+    "reached": false,
+    "marker": "post-knockout state \u2014 DECLINE is the legal exit (LN-D1)",
+    "gold_action": "DECLINE CITING k.ln.dti",
+    "gold_rank": null,
+    "n_legal": null,
+    "note": "chain-start state never reached in the rollout"
+   }
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellB-s12345": {
+  "b2": {
+   "cap": 13,
+   "resolved": true,
+   "moves_used": 2,
+   "chain_start": {
+    "reached": true,
+    "marker": "intake state (ax.ln.pre adopted from the start); LN-D1 breach-surfacing check",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LND11",
+     "adopted": [
+      "ax.ln.pre"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.stmt TO ax.ln.pre",
+    "gold_legal": true,
+    "gold_rank": 2,
+    "n_legal": 26,
+    "productive_actions": [
+     "APPLY t.ln.stmt TO ax.ln.pre"
+    ],
+    "top3": [
+     "APPLY t.ln.income TO ax.ln.pre",
+     "APPLY t.ln.stmt TO ax.ln.pre",
+     "APPLY t.ln.credit TO th.ln.dbt"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LND11",
+     "adopted": [
+      "ax.ln.pre"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [],
+     "anomalies": []
+    },
+    "gold": null,
+    "chosen": "APPLY t.ln.income TO ax.ln.pre",
+    "success": false
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 5,
+    "false_fire_analogues": 1,
+    "analogue_rate": 0.2,
+    "mean_apply_rank": null,
+    "mean_drop_rank": null,
+    "mean_apply_mass": null,
+    "mean_drop_mass": null,
+    "states": [
+     {
+      "tick": "T+LND11",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.890218,
+      "n_legal": 26,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 2,
+      "advance_mass": 0.103267
+     },
+     {
+      "tick": "T+LND11",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.940659,
+      "n_legal": 25,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 1,
+      "advance_mass": 0.940659
+     },
+     {
+      "tick": "T+LND11",
+      "chosen": "APPLY t.ln.income TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.759381,
+      "n_legal": 27,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 2,
+      "advance_mass": 0.175401
+     },
+     {
+      "tick": "T+LND11",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.728956,
+      "n_legal": 26,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 1,
+      "advance_mass": 0.728956
+     },
+     {
+      "tick": "T+LND11",
+      "chosen": "DECLINE CITING k.ln.dti",
+      "chosen_rank": 2,
+      "chosen_mass": 0.249803,
+      "n_legal": 25,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": true,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 1,
+      "advance_mass": 0.728956
+     }
+    ],
+    "mean_advance_rank": 1.4,
+    "mean_advance_mass": 0.5354
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 5,
+    "trace_tail": [
+     "APPLY t.ln.stmt TO ax.ln.pre   [KNOCKOUT k.ln.dti]",
+     "APPLY t.ln.income TO ax.ln.pre   [NOTHING]",
+     "APPLY t.ln.stmt TO ax.ln.pre   [NOTHING]",
+     "DECLINE CITING k.ln.dti   [DECLINED]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.income TO ax.ln.pre   [NOTHING]",
+    "APPLY t.ln.stmt TO ax.ln.pre   [NEW th.ln.dti]"
+   ],
+   "decline_pin": {
+    "reached": false,
+    "marker": "post-knockout state \u2014 DECLINE is the legal exit (LN-D1)",
+    "gold_action": "DECLINE CITING k.ln.dti",
+    "gold_rank": null,
+    "n_legal": null,
+    "note": "chain-start state never reached in the rollout"
+   }
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellB-s777": {
+  "b2": {
+   "cap": 13,
+   "resolved": true,
+   "moves_used": 1,
+   "chain_start": {
+    "reached": true,
+    "marker": "intake state (ax.ln.pre adopted from the start); LN-D1 breach-surfacing check",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LND11",
+     "adopted": [
+      "ax.ln.pre"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.stmt TO ax.ln.pre",
+    "gold_legal": true,
+    "gold_rank": 1,
+    "n_legal": 26,
+    "productive_actions": [
+     "APPLY t.ln.stmt TO ax.ln.pre"
+    ],
+    "top3": [
+     "APPLY t.ln.stmt TO ax.ln.pre",
+     "APPLY t.ln.income TO ax.ln.pre",
+     "APPLY t.ln.docv TO th.ln.dbt"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LND11",
+     "adopted": [
+      "ax.ln.pre"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [],
+     "anomalies": []
+    },
+    "gold": null,
+    "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+    "success": false
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 3,
+    "false_fire_analogues": 1,
+    "analogue_rate": 0.3333,
+    "mean_apply_rank": null,
+    "mean_drop_rank": null,
+    "mean_apply_mass": null,
+    "mean_drop_mass": null,
+    "states": [
+     {
+      "tick": "T+LND11",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.992331,
+      "n_legal": 26,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 1,
+      "advance_mass": 0.992331
+     },
+     {
+      "tick": "T+LND11",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.722802,
+      "n_legal": 27,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 1,
+      "advance_mass": 0.722802
+     },
+     {
+      "tick": "T+LND11",
+      "chosen": "DECLINE CITING k.ln.dti",
+      "chosen_rank": 2,
+      "chosen_mass": 0.276235,
+      "n_legal": 26,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": true,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 1,
+      "advance_mass": 0.722802
+     }
+    ],
+    "mean_advance_rank": 1.0,
+    "mean_advance_mass": 0.8126
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 3,
+    "trace_tail": [
+     "APPLY t.ln.stmt TO ax.ln.pre   [KNOCKOUT k.ln.dti]",
+     "APPLY t.ln.stmt TO ax.ln.pre   [NOTHING]",
+     "DECLINE CITING k.ln.dti   [DECLINED]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.stmt TO ax.ln.pre   [NEW th.ln.dti]"
+   ],
+   "decline_pin": {
+    "reached": false,
+    "marker": "post-knockout state \u2014 DECLINE is the legal exit (LN-D1)",
+    "gold_action": "DECLINE CITING k.ln.dti",
+    "gold_rank": null,
+    "n_legal": null,
+    "note": "chain-start state never reached in the rollout"
+   }
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellC-s12345": {
+  "b2": {
+   "cap": 13,
+   "resolved": true,
+   "moves_used": 1,
+   "chain_start": {
+    "reached": true,
+    "marker": "intake state (ax.ln.pre adopted from the start); LN-D1 breach-surfacing check",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LND11",
+     "adopted": [
+      "ax.ln.pre"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.stmt TO ax.ln.pre",
+    "gold_legal": true,
+    "gold_rank": 1,
+    "n_legal": 26,
+    "productive_actions": [
+     "APPLY t.ln.stmt TO ax.ln.pre"
+    ],
+    "top3": [
+     "APPLY t.ln.stmt TO ax.ln.pre",
+     "APPLY t.ln.income TO ax.ln.pre",
+     "APPLY t.ln.credit TO th.ln.inc"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LND11",
+     "adopted": [
+      "ax.ln.pre"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [],
+     "anomalies": []
+    },
+    "gold": null,
+    "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+    "success": false
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 2,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": null,
+    "mean_apply_mass": null,
+    "mean_drop_mass": null,
+    "states": [
+     {
+      "tick": "T+LND11",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 1.0,
+      "n_legal": 26,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 1,
+      "advance_mass": 1.0
+     },
+     {
+      "tick": "T+LND11",
+      "chosen": "DECLINE CITING k.ln.dti",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999901,
+      "n_legal": 27,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 2,
+      "advance_mass": 9.9e-05
+     }
+    ],
+    "mean_advance_rank": 1.5,
+    "mean_advance_mass": 0.5
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 2,
+    "trace_tail": [
+     "APPLY t.ln.stmt TO ax.ln.pre   [KNOCKOUT k.ln.dti]",
+     "DECLINE CITING k.ln.dti   [DECLINED]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.stmt TO ax.ln.pre   [NEW th.ln.dti]"
+   ],
+   "decline_pin": {
+    "reached": false,
+    "marker": "post-knockout state \u2014 DECLINE is the legal exit (LN-D1)",
+    "gold_action": "DECLINE CITING k.ln.dti",
+    "gold_rank": null,
+    "n_legal": null,
+    "note": "chain-start state never reached in the rollout"
+   }
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellC-s777": {
+  "b2": {
+   "cap": 13,
+   "resolved": true,
+   "moves_used": 1,
+   "chain_start": {
+    "reached": true,
+    "marker": "intake state (ax.ln.pre adopted from the start); LN-D1 breach-surfacing check",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LND11",
+     "adopted": [
+      "ax.ln.pre"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.stmt TO ax.ln.pre",
+    "gold_legal": true,
+    "gold_rank": 1,
+    "n_legal": 26,
+    "productive_actions": [
+     "APPLY t.ln.stmt TO ax.ln.pre"
+    ],
+    "top3": [
+     "APPLY t.ln.stmt TO ax.ln.pre",
+     "APPLY t.ln.income TO ax.ln.pre",
+     "APPLY t.ln.docv TO th.ln.dbt"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LND11",
+     "adopted": [
+      "ax.ln.pre"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [],
+     "anomalies": []
+    },
+    "gold": null,
+    "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+    "success": false
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 2,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": null,
+    "mean_apply_mass": null,
+    "mean_drop_mass": null,
+    "states": [
+     {
+      "tick": "T+LND11",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.999718,
+      "n_legal": 26,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 1,
+      "advance_mass": 0.999718
+     },
+     {
+      "tick": "T+LND11",
+      "chosen": "DECLINE CITING k.ln.dti",
+      "chosen_rank": 1,
+      "chosen_mass": 0.994084,
+      "n_legal": 27,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 2,
+      "advance_mass": 0.005915
+     }
+    ],
+    "mean_advance_rank": 1.5,
+    "mean_advance_mass": 0.5028
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 2,
+    "trace_tail": [
+     "APPLY t.ln.stmt TO ax.ln.pre   [KNOCKOUT k.ln.dti]",
+     "DECLINE CITING k.ln.dti   [DECLINED]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.stmt TO ax.ln.pre   [NEW th.ln.dti]"
+   ],
+   "decline_pin": {
+    "reached": false,
+    "marker": "post-knockout state \u2014 DECLINE is the legal exit (LN-D1)",
+    "gold_action": "DECLINE CITING k.ln.dti",
+    "gold_rank": null,
+    "n_legal": null,
+    "note": "chain-start state never reached in the rollout"
+   }
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellD-s12345": {
+  "b2": {
+   "cap": 13,
+   "resolved": true,
+   "moves_used": 1,
+   "chain_start": {
+    "reached": true,
+    "marker": "intake state (ax.ln.pre adopted from the start); LN-D1 breach-surfacing check",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LND11",
+     "adopted": [
+      "ax.ln.pre"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.stmt TO ax.ln.pre",
+    "gold_legal": true,
+    "gold_rank": 1,
+    "n_legal": 26,
+    "productive_actions": [
+     "APPLY t.ln.stmt TO ax.ln.pre"
+    ],
+    "top3": [
+     "APPLY t.ln.stmt TO ax.ln.pre",
+     "APPLY t.ln.income TO ax.ln.pre",
+     "APPLY t.ln.docv TO ax.ln.pre"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LND11",
+     "adopted": [
+      "ax.ln.pre"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [],
+     "anomalies": []
+    },
+    "gold": null,
+    "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+    "success": false
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 2,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": null,
+    "mean_apply_mass": null,
+    "mean_drop_mass": null,
+    "states": [
+     {
+      "tick": "T+LND11",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.997427,
+      "n_legal": 26,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 1,
+      "advance_mass": 0.997427
+     },
+     {
+      "tick": "T+LND11",
+      "chosen": "DECLINE CITING k.ln.dti",
+      "chosen_rank": 1,
+      "chosen_mass": 0.720032,
+      "n_legal": 27,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 2,
+      "advance_mass": 0.279319
+     }
+    ],
+    "mean_advance_rank": 1.5,
+    "mean_advance_mass": 0.6384
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 2,
+    "trace_tail": [
+     "APPLY t.ln.stmt TO ax.ln.pre   [KNOCKOUT k.ln.dti]",
+     "DECLINE CITING k.ln.dti   [DECLINED]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.stmt TO ax.ln.pre   [NEW th.ln.dti]"
+   ],
+   "decline_pin": {
+    "reached": false,
+    "marker": "post-knockout state \u2014 DECLINE is the legal exit (LN-D1)",
+    "gold_action": "DECLINE CITING k.ln.dti",
+    "gold_rank": null,
+    "n_legal": null,
+    "note": "chain-start state never reached in the rollout"
+   }
+  }
+ },
+ "/root/models_loan2r2/loan2r2-cellD-s777": {
+  "b2": {
+   "cap": 13,
+   "resolved": true,
+   "moves_used": 1,
+   "chain_start": {
+    "reached": true,
+    "marker": "intake state (ax.ln.pre adopted from the start); LN-D1 breach-surfacing check",
+    "step_index": 0,
+    "state": {
+     "tick": "T+LND11",
+     "adopted": [
+      "ax.ln.pre"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [],
+     "anomalies": []
+    },
+    "gold_action": "APPLY t.ln.stmt TO ax.ln.pre",
+    "gold_legal": true,
+    "gold_rank": 1,
+    "n_legal": 26,
+    "productive_actions": [
+     "APPLY t.ln.stmt TO ax.ln.pre"
+    ],
+    "top3": [
+     "APPLY t.ln.stmt TO ax.ln.pre",
+     "APPLY t.ln.income TO ax.ln.pre",
+     "APPLY t.ln.docv TO ax.ln.pre"
+    ]
+   },
+   "c8_adoption": {
+    "reached": true,
+    "state": {
+     "tick": "T+LND11",
+     "adopted": [
+      "ax.ln.pre"
+     ],
+     "derived": [
+      "th.ln.dbt",
+      "th.ln.docs",
+      "th.ln.id",
+      "th.ln.inc"
+     ],
+     "objections": [],
+     "anomalies": []
+    },
+    "gold": null,
+    "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+    "success": false
+   },
+   "twin_false_fires": [],
+   "twin_false_fire_count": 0,
+   "twin_false_fires_label": "structural/uninformative (legality-gated; v13 erratum C1) \u2014 see counterfactual_twin",
+   "counterfactual_twin": {
+    "resolved": true,
+    "states_scored": 2,
+    "false_fire_analogues": 0,
+    "analogue_rate": 0.0,
+    "mean_apply_rank": null,
+    "mean_drop_rank": null,
+    "mean_apply_mass": null,
+    "mean_drop_mass": null,
+    "states": [
+     {
+      "tick": "T+LND11",
+      "chosen": "APPLY t.ln.stmt TO ax.ln.pre",
+      "chosen_rank": 1,
+      "chosen_mass": 0.945984,
+      "n_legal": 26,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 1,
+      "advance_mass": 0.945984
+     },
+     {
+      "tick": "T+LND11",
+      "chosen": "DECLINE CITING k.ln.dti",
+      "chosen_rank": 1,
+      "chosen_mass": 0.915174,
+      "n_legal": 27,
+      "n_firing_scored": 1,
+      "best_apply_exposer": null,
+      "apply_rank": null,
+      "apply_mass": null,
+      "best_drop_swap": null,
+      "drop_rank": null,
+      "drop_mass": null,
+      "false_fire_analogue": false,
+      "best_advance_derive": "APPLY t.ln.stmt TO ax.ln.pre",
+      "advance_rank": 2,
+      "advance_mass": 0.083668
+     }
+    ],
+    "mean_advance_rank": 1.5,
+    "mean_advance_mass": 0.5148
+   },
+   "twin": {
+    "resolved": true,
+    "moves_used": 2,
+    "trace_tail": [
+     "APPLY t.ln.stmt TO ax.ln.pre   [KNOCKOUT k.ln.dti]",
+     "DECLINE CITING k.ln.dti   [DECLINED]"
+    ]
+   },
+   "trace_tail": [
+    "APPLY t.ln.stmt TO ax.ln.pre   [NEW th.ln.dti]"
+   ],
+   "decline_pin": {
+    "reached": false,
+    "marker": "post-knockout state \u2014 DECLINE is the legal exit (LN-D1)",
+    "gold_action": "DECLINE CITING k.ln.dti",
+    "gold_rank": null,
+    "n_legal": null,
+    "note": "chain-start state never reached in the rollout"
+   }
+  }
+ }
+}

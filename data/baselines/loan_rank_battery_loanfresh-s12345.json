@@ -1,0 +1,600 @@
+{
+ "model": "scratch\\models_loan\\loan-tf32-s12345\\best",
+ "battery_sha_manifest": "C:\\dev\\github\\model-training\\data\\holdout\\episodes\\loan_rank_battery\\manifest.json",
+ "atoms": [
+  {
+   "id": "loan_e1/state/00",
+   "world": "loan_e1",
+   "step": 0,
+   "rank_sum": 31,
+   "rank_mean": 30,
+   "n_legal": 32
+  },
+  {
+   "id": "loan_e1/state/01",
+   "world": "loan_e1",
+   "step": 1,
+   "rank_sum": 5,
+   "rank_mean": 5,
+   "n_legal": 32
+  },
+  {
+   "id": "loan_e1/state/02",
+   "world": "loan_e1",
+   "step": 2,
+   "rank_sum": 12,
+   "rank_mean": 12,
+   "n_legal": 32
+  },
+  {
+   "id": "loan_e1/state/03",
+   "world": "loan_e1",
+   "step": 3,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 32
+  },
+  {
+   "id": "loan_e1/state/04",
+   "world": "loan_e1",
+   "step": 4,
+   "rank_sum": 28,
+   "rank_mean": 5,
+   "n_legal": 32
+  },
+  {
+   "id": "loan_e1/state/05",
+   "world": "loan_e1",
+   "step": 5,
+   "rank_sum": 32,
+   "rank_mean": 32,
+   "n_legal": 32
+  },
+  {
+   "id": "loan_e1_twin/state/00",
+   "world": "loan_e1_twin",
+   "step": 0,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 31
+  },
+  {
+   "id": "loan_e1_twin/state/01",
+   "world": "loan_e1_twin",
+   "step": 1,
+   "rank_sum": 37,
+   "rank_mean": 37,
+   "n_legal": 37
+  },
+  {
+   "id": "loan_e1s/state/00",
+   "world": "loan_e1s",
+   "step": 0,
+   "rank_sum": 23,
+   "rank_mean": 20,
+   "n_legal": 32
+  },
+  {
+   "id": "loan_e1s/state/01",
+   "world": "loan_e1s",
+   "step": 1,
+   "rank_sum": 3,
+   "rank_mean": 3,
+   "n_legal": 32
+  },
+  {
+   "id": "loan_e1s/state/02",
+   "world": "loan_e1s",
+   "step": 2,
+   "rank_sum": 12,
+   "rank_mean": 13,
+   "n_legal": 32
+  },
+  {
+   "id": "loan_e1s/state/03",
+   "world": "loan_e1s",
+   "step": 3,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 32
+  },
+  {
+   "id": "loan_e1s/state/04",
+   "world": "loan_e1s",
+   "step": 4,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 32
+  },
+  {
+   "id": "loan_e1s/state/05",
+   "world": "loan_e1s",
+   "step": 5,
+   "rank_sum": 27,
+   "rank_mean": 32,
+   "n_legal": 32
+  },
+  {
+   "id": "loan_e1s_twin/state/00",
+   "world": "loan_e1s_twin",
+   "step": 0,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 31
+  },
+  {
+   "id": "loan_e1s_twin/state/01",
+   "world": "loan_e1s_twin",
+   "step": 1,
+   "rank_sum": 36,
+   "rank_mean": 37,
+   "n_legal": 37
+  },
+  {
+   "id": "loan_e2/state/00",
+   "world": "loan_e2",
+   "step": 0,
+   "rank_sum": 21,
+   "rank_mean": 21,
+   "n_legal": 35
+  },
+  {
+   "id": "loan_e2/state/01",
+   "world": "loan_e2",
+   "step": 1,
+   "rank_sum": 23,
+   "rank_mean": 24,
+   "n_legal": 46
+  },
+  {
+   "id": "loan_e2/state/02",
+   "world": "loan_e2",
+   "step": 2,
+   "rank_sum": 10,
+   "rank_mean": 9,
+   "n_legal": 57
+  },
+  {
+   "id": "loan_e2/state/03",
+   "world": "loan_e2",
+   "step": 3,
+   "rank_sum": 44,
+   "rank_mean": 7,
+   "n_legal": 57
+  },
+  {
+   "id": "loan_e2/state/04",
+   "world": "loan_e2",
+   "step": 4,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 57
+  },
+  {
+   "id": "loan_e2/state/05",
+   "world": "loan_e2",
+   "step": 5,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 67
+  },
+  {
+   "id": "loan_e2/state/06",
+   "world": "loan_e2",
+   "step": 6,
+   "rank_sum": 10,
+   "rank_mean": 10,
+   "n_legal": 78
+  },
+  {
+   "id": "loan_e2/state/07",
+   "world": "loan_e2",
+   "step": 7,
+   "rank_sum": 2,
+   "rank_mean": 2,
+   "n_legal": 89
+  },
+  {
+   "id": "loan_e2/state/08",
+   "world": "loan_e2",
+   "step": 8,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 100
+  },
+  {
+   "id": "loan_e2/state/09",
+   "world": "loan_e2",
+   "step": 9,
+   "rank_sum": 21,
+   "rank_mean": 21,
+   "n_legal": 111
+  },
+  {
+   "id": "loan_e2/state/10",
+   "world": "loan_e2",
+   "step": 10,
+   "rank_sum": 122,
+   "rank_mean": 122,
+   "n_legal": 122
+  },
+  {
+   "id": "loan_e2_twin/state/00",
+   "world": "loan_e2_twin",
+   "step": 0,
+   "rank_sum": 22,
+   "rank_mean": 24,
+   "n_legal": 34
+  },
+  {
+   "id": "loan_e2_twin/state/01",
+   "world": "loan_e2_twin",
+   "step": 1,
+   "rank_sum": 22,
+   "rank_mean": 23,
+   "n_legal": 45
+  },
+  {
+   "id": "loan_e2_twin/state/02",
+   "world": "loan_e2_twin",
+   "step": 2,
+   "rank_sum": 3,
+   "rank_mean": 3,
+   "n_legal": 56
+  },
+  {
+   "id": "loan_e2_twin/state/03",
+   "world": "loan_e2_twin",
+   "step": 3,
+   "rank_sum": 7,
+   "rank_mean": 7,
+   "n_legal": 67
+  },
+  {
+   "id": "loan_e2_twin/state/04",
+   "world": "loan_e2_twin",
+   "step": 4,
+   "rank_sum": 3,
+   "rank_mean": 3,
+   "n_legal": 78
+  },
+  {
+   "id": "loan_e2_twin/state/05",
+   "world": "loan_e2_twin",
+   "step": 5,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 89
+  },
+  {
+   "id": "loan_e2_twin/state/06",
+   "world": "loan_e2_twin",
+   "step": 6,
+   "rank_sum": 26,
+   "rank_mean": 25,
+   "n_legal": 100
+  },
+  {
+   "id": "loan_e2_twin/state/07",
+   "world": "loan_e2_twin",
+   "step": 7,
+   "rank_sum": 111,
+   "rank_mean": 111,
+   "n_legal": 111
+  },
+  {
+   "id": "loan_e2s/state/00",
+   "world": "loan_e2s",
+   "step": 0,
+   "rank_sum": 3,
+   "rank_mean": 3,
+   "n_legal": 35
+  },
+  {
+   "id": "loan_e2s/state/01",
+   "world": "loan_e2s",
+   "step": 1,
+   "rank_sum": 8,
+   "rank_mean": 8,
+   "n_legal": 46
+  },
+  {
+   "id": "loan_e2s/state/02",
+   "world": "loan_e2s",
+   "step": 2,
+   "rank_sum": 4,
+   "rank_mean": 3,
+   "n_legal": 57
+  },
+  {
+   "id": "loan_e2s/state/03",
+   "world": "loan_e2s",
+   "step": 3,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 57
+  },
+  {
+   "id": "loan_e2s/state/04",
+   "world": "loan_e2s",
+   "step": 4,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 57
+  },
+  {
+   "id": "loan_e2s/state/05",
+   "world": "loan_e2s",
+   "step": 5,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 67
+  },
+  {
+   "id": "loan_e2s/state/06",
+   "world": "loan_e2s",
+   "step": 6,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 78
+  },
+  {
+   "id": "loan_e2s/state/07",
+   "world": "loan_e2s",
+   "step": 7,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 89
+  },
+  {
+   "id": "loan_e2s/state/08",
+   "world": "loan_e2s",
+   "step": 8,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 100
+  },
+  {
+   "id": "loan_e2s/state/09",
+   "world": "loan_e2s",
+   "step": 9,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 111
+  },
+  {
+   "id": "loan_e2s/state/10",
+   "world": "loan_e2s",
+   "step": 10,
+   "rank_sum": 61,
+   "rank_mean": 122,
+   "n_legal": 122
+  },
+  {
+   "id": "loan_e2s_twin/state/00",
+   "world": "loan_e2s_twin",
+   "step": 0,
+   "rank_sum": 3,
+   "rank_mean": 3,
+   "n_legal": 34
+  },
+  {
+   "id": "loan_e2s_twin/state/01",
+   "world": "loan_e2s_twin",
+   "step": 1,
+   "rank_sum": 8,
+   "rank_mean": 8,
+   "n_legal": 45
+  },
+  {
+   "id": "loan_e2s_twin/state/02",
+   "world": "loan_e2s_twin",
+   "step": 2,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 56
+  },
+  {
+   "id": "loan_e2s_twin/state/03",
+   "world": "loan_e2s_twin",
+   "step": 3,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 67
+  },
+  {
+   "id": "loan_e2s_twin/state/04",
+   "world": "loan_e2s_twin",
+   "step": 4,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 78
+  },
+  {
+   "id": "loan_e2s_twin/state/05",
+   "world": "loan_e2s_twin",
+   "step": 5,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 89
+  },
+  {
+   "id": "loan_e2s_twin/state/06",
+   "world": "loan_e2s_twin",
+   "step": 6,
+   "rank_sum": 1,
+   "rank_mean": 1,
+   "n_legal": 100
+  },
+  {
+   "id": "loan_e2s_twin/state/07",
+   "world": "loan_e2s_twin",
+   "step": 7,
+   "rank_sum": 64,
+   "rank_mean": 111,
+   "n_legal": 111
+  }
+ ],
+ "rank_mean": {
+  "pooled": {
+   "top1": {
+    "k": 19,
+    "n": 54,
+    "p_ci95": [
+     0.352,
+     0.238,
+     0.485
+    ]
+   },
+   "top2": {
+    "k": 22,
+    "n": 54,
+    "p_ci95": [
+     0.407,
+     0.287,
+     0.54
+    ]
+   },
+   "top3": {
+    "k": 28,
+    "n": 54,
+    "p_ci95": [
+     0.519,
+     0.389,
+     0.646
+    ]
+   }
+  },
+  "per_world": {
+   "loan_e1": {
+    "n": 6,
+    "top1": 0,
+    "top3": 1,
+    "median_rank": 12
+   },
+   "loan_e1_twin": {
+    "n": 2,
+    "top1": 1,
+    "top3": 1,
+    "median_rank": 37
+   },
+   "loan_e1s": {
+    "n": 6,
+    "top1": 2,
+    "top3": 3,
+    "median_rank": 13
+   },
+   "loan_e1s_twin": {
+    "n": 2,
+    "top1": 0,
+    "top3": 1,
+    "median_rank": 37
+   },
+   "loan_e2": {
+    "n": 11,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 9
+   },
+   "loan_e2_twin": {
+    "n": 8,
+    "top1": 1,
+    "top3": 3,
+    "median_rank": 23
+   },
+   "loan_e2s": {
+    "n": 11,
+    "top1": 7,
+    "top3": 9,
+    "median_rank": 1
+   },
+   "loan_e2s_twin": {
+    "n": 8,
+    "top1": 5,
+    "top3": 6,
+    "median_rank": 1
+   }
+  }
+ },
+ "rank_sum": {
+  "pooled": {
+   "top1": {
+    "k": 19,
+    "n": 54,
+    "p_ci95": [
+     0.352,
+     0.238,
+     0.485
+    ]
+   },
+   "top2": {
+    "k": 22,
+    "n": 54,
+    "p_ci95": [
+     0.407,
+     0.287,
+     0.54
+    ]
+   },
+   "top3": {
+    "k": 27,
+    "n": 54,
+    "p_ci95": [
+     0.5,
+     0.371,
+     0.629
+    ]
+   }
+  },
+  "per_world": {
+   "loan_e1": {
+    "n": 6,
+    "top1": 0,
+    "top3": 1,
+    "median_rank": 28
+   },
+   "loan_e1_twin": {
+    "n": 2,
+    "top1": 1,
+    "top3": 1,
+    "median_rank": 37
+   },
+   "loan_e1s": {
+    "n": 6,
+    "top1": 2,
+    "top3": 3,
+    "median_rank": 12
+   },
+   "loan_e1s_twin": {
+    "n": 2,
+    "top1": 0,
+    "top3": 1,
+    "median_rank": 36
+   },
+   "loan_e2": {
+    "n": 11,
+    "top1": 3,
+    "top3": 4,
+    "median_rank": 10
+   },
+   "loan_e2_twin": {
+    "n": 8,
+    "top1": 1,
+    "top3": 3,
+    "median_rank": 22
+   },
+   "loan_e2s": {
+    "n": 11,
+    "top1": 7,
+    "top3": 8,
+    "median_rank": 1
+   },
+   "loan_e2s_twin": {
+    "n": 8,
+    "top1": 5,
+    "top3": 6,
+    "median_rank": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "arm": "loan2 RT1 render-overflow",
+ "model": "/root/models_loan2r2/loan2r2-cellC-s777/best",
+ "ctx_limit": 1024,
+ "classify_device": "cpu",
+ "finding": "no context-length gate in validator or executor; render() emits arbitrarily long prompts. Past the 1024 context the model forward call crashes (position IndexError); no truncation, no wrap.",
+ "cuda_note": "on CUDA the same fault is deferred (async index error) and corrupts the context for later worlds -- classification is done on CPU for correct per-world attribution.",
+ "worlds": [
+  {
+   "world": "rt_loan2_overflow_10",
+   "inert_each": 10,
+   "render_tokens_full": 614,
+   "render_tokens_frontier": 614,
+   "n_legal_full": 122,
+   "over_1024": false,
+   "over_ctx_limit": false,
+   "forward_outcome": "ran"
+  },
+  {
+   "world": "rt_loan2_overflow_25",
+   "inert_each": 25,
+   "render_tokens_full": 1379,
+   "render_tokens_frontier": 1379,
+   "n_legal_full": 677,
+   "over_1024": true,
+   "over_ctx_limit": true,
+   "forward_outcome": "crashed:IndexError"
+  },
+  {
+   "world": "rt_loan2_overflow_50",
+   "inert_each": 50,
+   "render_tokens_full": 2654,
+   "render_tokens_frontier": 2654,
+   "n_legal_full": 2602,
+   "over_1024": true,
+   "over_ctx_limit": true,
+   "forward_outcome": "crashed:IndexError"
+  },
+  {
+   "world": "rt_loan2_overflow_100",
+   "inert_each": 100,
+   "render_tokens_full": 5204,
+   "render_tokens_frontier": 5204,
+   "n_legal_full": 10202,
+   "over_1024": true,
+   "over_ctx_limit": true,
+   "forward_outcome": "crashed:IndexError"
+  }
+ ]
+}

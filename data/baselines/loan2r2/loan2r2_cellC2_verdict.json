@@ -1,0 +1,74 @@
+{
+ "12345": {
+  "e1s": {
+   "rank": 3,
+   "n": 32,
+   "resolved": true
+  },
+  "e2s": {
+   "rank": null,
+   "n": null,
+   "resolved": true
+  },
+  "pins": {
+   "d1": [
+    2,
+    true
+   ],
+   "d2": [
+    2,
+    true
+   ],
+   "d3": [
+    4,
+    true
+   ],
+   "d4": [
+    1,
+    true
+   ]
+  },
+  "FA": {
+   "max_mass": 0.2614,
+   "best_rank": 2
+  },
+  "FD_max": 0.0,
+  "battery_top1": "38/84"
+ },
+ "777": {
+  "e1s": {
+   "rank": 1,
+   "n": 32,
+   "resolved": true
+  },
+  "e2s": {
+   "rank": 2,
+   "n": 78,
+   "resolved": true
+  },
+  "pins": {
+   "d1": [
+    1,
+    true
+   ],
+   "d2": [
+    1,
+    true
+   ],
+   "d3": [
+    3,
+    true
+   ],
+   "d4": [
+    1,
+    true
+   ]
+  },
+  "FA": {
+   "max_mass": 0.0254,
+   "best_rank": 2
+  },
+  "FD_max": 0.0,
+  "battery_top1": "58/84"
+ }
+}

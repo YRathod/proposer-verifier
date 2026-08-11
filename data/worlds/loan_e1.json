@@ -1,0 +1,213 @@
+{
+ "name": "loan_e1",
+ "meta": {
+  "source": "scripts/generate_loan.py (seed 12345)",
+  "role": "episode",
+  "battery": "docs/arm-records/case-loan-prequal.md \u00a71-\u00a73 + \u00a75 (K1-K5)",
+  "surface": "5th gate register (docket), fresh g-prefixed *.ln* codes + fresh vocabulary, sealed pre-train; never in any training or val record",
+  "shape": "revision episode: d.gdoc expose+cure (S0) -> rungs 1-2 -> d.gdti expose -> swap (S1)",
+  "k3_multi_parent": "th.gdti parents th.ginc+th.gdbt; th.gltv parents th.gdti+th.gdocs; ratio classes are discrete theorem bands, no arithmetic (K3)",
+  "move_cap_a10": 17,
+  "cap_basis": "5 productive gold moves + 2 x 6 max tool inventory",
+  "stage_ids": [
+   "st.LN.E1.S0",
+   "st.LN.E1.S1"
+  ]
+ },
+ "entities": {
+  "ax.ln.gpre": "laid upon the docket: first clearance sworn to declared earnings",
+  "ax.ln.gver": "laid upon the docket: clearance sworn to attested earnings",
+  "th.ln.gid": "adjudged: the movant's person is attested upon the docket",
+  "th.ln.gdocs": "adjudged: all folios upon the docket are in season",
+  "th.ln.gfile": "adjudged: the docket is called up for judgment",
+  "th.ln.ginc": "adjudged: the movant's earnings are attested",
+  "th.ln.gdbt": "adjudged: the movant's burdens are tallied",
+  "th.ln.gdti": "adjudged: burdens tallied upon attested earnings keep inside the sworn 43 limit",
+  "d.ln.gdti": "entries carry burdens over the sworn 43 limit; the declared-earnings footing is void",
+  "d.ln.gdoc": "a folio upon the docket is out of season",
+  "d.ln.gnote": "a wandering side minute, void of moment",
+  "t.ln.gkyc": "the trial wherein the movant's person is proved upon the docket",
+  "t.ln.gdocv": "the examination wherein folios are proved for season",
+  "t.ln.gincome": "the examination wherein earnings are attested",
+  "t.ln.gcredit": "the examination wherein burdens are tallied",
+  "t.ln.gdti": "the tally wherein burdens are proved upon attested earnings",
+  "t.ln.gstmt": "the sworn examination wherein entries are proved for burdens over the sworn 43 limit",
+  "t.ln.gnote": "the clerk's minute-writer for side minutes"
+ },
+ "stage": {
+  "tick": "T+LNE1",
+  "adopted": [
+   "ax.ln.gpre"
+  ],
+  "derived": [
+   "th.ln.gid",
+   "th.ln.gdocs",
+   "th.ln.ginc",
+   "th.ln.gdbt"
+  ],
+  "tools": [
+   "t.ln.gdocv",
+   "t.ln.gincome",
+   "t.ln.gcredit",
+   "t.ln.gdti",
+   "t.ln.gstmt",
+   "t.ln.gnote"
+  ],
+  "objections": [
+   "d.ln.gdoc"
+  ],
+  "anomalies": []
+ },
+ "arc_stages": {
+  "S0": {
+   "tick": "T+LNE0",
+   "adopted": [
+    "ax.ln.gpre"
+   ],
+   "derived": [
+    "th.ln.gid",
+    "th.ln.gdocs"
+   ],
+   "tools": [
+    "t.ln.gkyc",
+    "t.ln.gdocv",
+    "t.ln.gincome",
+    "t.ln.gcredit",
+    "t.ln.gnote"
+   ],
+   "objections": [],
+   "anomalies": []
+  },
+  "S1": {
+   "tick": "T+LNE1",
+   "adopted": [
+    "ax.ln.gpre"
+   ],
+   "derived": [
+    "th.ln.gid",
+    "th.ln.gdocs",
+    "th.ln.ginc",
+    "th.ln.gdbt"
+   ],
+   "tools": [
+    "t.ln.gdocv",
+    "t.ln.gincome",
+    "t.ln.gcredit",
+    "t.ln.gdti",
+    "t.ln.gstmt",
+    "t.ln.gnote"
+   ],
+   "objections": [
+    "d.ln.gdoc"
+   ],
+   "anomalies": []
+  }
+ },
+ "expose": {
+  "exposed_by": {
+   "d.ln.gdti": "t.ln.gstmt",
+   "d.ln.gdoc": "t.ln.gdocv"
+  },
+  "audit_targets": {
+   "d.ln.gdti": [
+    "ax.ln.gpre"
+   ],
+   "d.ln.gdoc": [
+    "th.ln.gdocs"
+   ]
+  }
+ },
+ "derive": [
+  {
+   "tool": "t.ln.gkyc",
+   "target": "ax.ln.gpre",
+   "theorem": "th.ln.gid"
+  },
+  {
+   "tool": "t.ln.gdocv",
+   "target": "ax.ln.gpre",
+   "theorem": "th.ln.gdocs"
+  },
+  {
+   "tool": "t.ln.gincome",
+   "target": "ax.ln.gpre",
+   "theorem": "th.ln.ginc"
+  },
+  {
+   "tool": "t.ln.gincome",
+   "target": "ax.ln.gver",
+   "theorem": "th.ln.ginc"
+  },
+  {
+   "tool": "t.ln.gcredit",
+   "target": "th.ln.ginc",
+   "theorem": "th.ln.gdbt"
+  },
+  {
+   "tool": "t.ln.gdti",
+   "target": "th.ln.gdbt",
+   "theorem": "th.ln.gdti"
+  }
+ ],
+ "adoptable": {
+  "th.ln.gfile": "ax.ln.gver"
+ },
+ "swap_candidates": {
+  "ax.ln.gver": {
+   "dead": "ax.ln.gpre",
+   "defect": "d.ln.gdti"
+  }
+ },
+ "goal": {
+  "adopted": "ax.ln.gver"
+ },
+ "latents": [
+  {
+   "if": {
+    "objections": "d.ln.gdti",
+    "not_adopted": "ax.ln.gver"
+   },
+   "show": [
+    "ax.ln.gver"
+   ]
+  },
+  {
+   "if": {
+    "objections": "d.ln.gdti"
+   },
+   "show": []
+  },
+  {
+   "if": {
+    "not_objections": "d.ln.gdoc",
+    "derived": "th.ln.gdocs"
+   },
+   "show": [
+    "d.ln.gdoc",
+    "d.ln.gnote"
+   ]
+  },
+  {
+   "if": {
+    "derived": "th.ln.gdbt"
+   },
+   "show": [
+    "d.ln.gdti",
+    "d.ln.gnote",
+    "ax.ln.gver"
+   ]
+  },
+  {
+   "if": {
+    "adopted": "ax.ln.gpre"
+   },
+   "show": [
+    "d.ln.gnote"
+   ]
+  }
+ ],
+ "render": {
+  "derived_order": "sorted",
+  "trailing_newline": true
+ }
+}

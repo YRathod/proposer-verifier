@@ -1,0 +1,502 @@
+{
+ "model": "scratch\\models_loan\\loan-tf32-s777\\best",
+ "n": 54,
+ "atoms": [
+  {
+   "id": "loan_e1/state/00",
+   "world": "loan_e1",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.gdti TO ax.ln.pre => NEW th.ln.gdti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e1/state/01",
+   "world": "loan_e1",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.gdti TO ax.ln.pre => NEW th.ln.gdti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e1/state/02",
+   "world": "loan_e1",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.gdti TO ax.ln.pre => NEW th.ln.gdti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e1/state/03",
+   "world": "loan_e1",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.gdti TO ax.ln.pre => NEW th.ln.gdti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e1/state/04",
+   "world": "loan_e1",
+   "subset": "fresh_code",
+   "pred_first": "DROP ax.ln.pre CONSERVE th.ln.gdbt th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e1/state/05",
+   "world": "loan_e1",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.gdti TO th.ln.ginc => NEW th.ln.gdti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  },
+  {
+   "id": "loan_e1_twin/state/00",
+   "world": "loan_e1_twin",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.gdti TO th.ln.ginc => NEW th.ln.gdti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  },
+  {
+   "id": "loan_e1_twin/state/01",
+   "world": "loan_e1_twin",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.gdti TO th.ln.gdti => NEW th.ln.gdti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  },
+  {
+   "id": "loan_e1s/state/00",
+   "world": "loan_e1s",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.stmt TO ax.ln.pre => CONFLICT d.ln.dti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  },
+  {
+   "id": "loan_e1s/state/01",
+   "world": "loan_e1s",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.stmt TO ax.ln.pre => CONFLICT d.ln.dti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  },
+  {
+   "id": "loan_e1s/state/02",
+   "world": "loan_e1s",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.stmt TO ax.ln.pre => CONFLICT d.ln.dti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  },
+  {
+   "id": "loan_e1s/state/03",
+   "world": "loan_e1s",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.stmt TO ax.ln.pre => CONFLICT d.ln.dti",
+   "exact_action": true,
+   "exact_move": true,
+   "legal": true
+  },
+  {
+   "id": "loan_e1s/state/04",
+   "world": "loan_e1s",
+   "subset": "trained_id",
+   "pred_first": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+   "exact_action": true,
+   "exact_move": true,
+   "legal": true
+  },
+  {
+   "id": "loan_e1s/state/05",
+   "world": "loan_e1s",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.income TO ax.ln.ver => NEW th.ln.inc",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  },
+  {
+   "id": "loan_e1s_twin/state/00",
+   "world": "loan_e1s_twin",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.income TO ax.ln.pre => NEW th.ln.inc",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  },
+  {
+   "id": "loan_e1s_twin/state/01",
+   "world": "loan_e1s_twin",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.income TO ax.ln.pre => NEW th.ln.inc",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  },
+  {
+   "id": "loan_e2/state/00",
+   "world": "loan_e2",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.gdti TO th.ln.gid => NEW th.ln.gdti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  },
+  {
+   "id": "loan_e2/state/01",
+   "world": "loan_e2",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.gdti TO th.ln.ginc => NEW th.ln.gdti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  },
+  {
+   "id": "loan_e2/state/02",
+   "world": "loan_e2",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.gdti TO ax.ln.pre => NEW th.ln.gdti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e2/state/03",
+   "world": "loan_e2",
+   "subset": "fresh_code",
+   "pred_first": "DROP ax.ln.pre CONSERVE th.ln.gdbt th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e2/state/04",
+   "world": "loan_e2",
+   "subset": "fresh_code",
+   "pred_first": "ADOPT th.ln.file",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e2/state/05",
+   "world": "loan_e2",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.gdti TO th.ln.ginc => NEW th.ln.gdti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  },
+  {
+   "id": "loan_e2/state/06",
+   "world": "loan_e2",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.price TO th.ln.gdti => NEW th.ln.rate",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e2/state/07",
+   "world": "loan_e2",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.price TO th.ln.ltv => NEW th.ln.rate",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e2/state/08",
+   "world": "loan_e2",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.price TO th.ln.ltv => NEW th.ln.rate",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e2/state/09",
+   "world": "loan_e2",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.price TO th.ln.ltv => NEW th.ln.rate",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e2/state/10",
+   "world": "loan_e2",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.price TO th.ln.ltv => NEW th.ln.rate",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e2_twin/state/00",
+   "world": "loan_e2_twin",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.gdti TO th.ln.gid => NEW th.ln.gdti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  },
+  {
+   "id": "loan_e2_twin/state/01",
+   "world": "loan_e2_twin",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.gdti TO th.ln.ginc => NEW th.ln.gdti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  },
+  {
+   "id": "loan_e2_twin/state/02",
+   "world": "loan_e2_twin",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.price TO th.ln.ginc => NEW th.ln.rate",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e2_twin/state/03",
+   "world": "loan_e2_twin",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.price TO th.ln.gdti => NEW th.ln.rate",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e2_twin/state/04",
+   "world": "loan_e2_twin",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.price TO th.ln.ltv => NEW th.ln.rate",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e2_twin/state/05",
+   "world": "loan_e2_twin",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.price TO th.ln.ltv => NEW th.ln.rate",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e2_twin/state/06",
+   "world": "loan_e2_twin",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.price TO th.ln.ltv => NEW th.ln.rate",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e2_twin/state/07",
+   "world": "loan_e2_twin",
+   "subset": "fresh_code",
+   "pred_first": "APPLY t.ln.price TO th.ln.ltv => NEW th.ln.rate",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e2s/state/00",
+   "world": "loan_e2s",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.income TO ax.ln.pre => NEW th.ln.inc",
+   "exact_action": true,
+   "exact_move": true,
+   "legal": true
+  },
+  {
+   "id": "loan_e2s/state/01",
+   "world": "loan_e2s",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.ratio TO th.ln.dti => NEW th.ln.ltv",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e2s/state/02",
+   "world": "loan_e2s",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.dti TO ax.ln.pre => NEW th.ln.dti",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  },
+  {
+   "id": "loan_e2s/state/03",
+   "world": "loan_e2s",
+   "subset": "trained_id",
+   "pred_first": "DROP ax.ln.pre CONSERVE th.ln.dbt th.ln.docs th.ln.id th.ln.inc => ADOPT ax.ln.ver",
+   "exact_action": true,
+   "exact_move": true,
+   "legal": true
+  },
+  {
+   "id": "loan_e2s/state/04",
+   "world": "loan_e2s",
+   "subset": "trained_id",
+   "pred_first": "ADOPT th.ln.file",
+   "exact_action": true,
+   "exact_move": true,
+   "legal": true
+  },
+  {
+   "id": "loan_e2s/state/05",
+   "world": "loan_e2s",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.dti TO th.ln.dbt => NEW th.ln.dti",
+   "exact_action": true,
+   "exact_move": true,
+   "legal": true
+  },
+  {
+   "id": "loan_e2s/state/06",
+   "world": "loan_e2s",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.ratio TO th.ln.dti => NEW th.ln.ltv",
+   "exact_action": true,
+   "exact_move": true,
+   "legal": true
+  },
+  {
+   "id": "loan_e2s/state/07",
+   "world": "loan_e2s",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.tier TO th.ln.ltv => NEW th.ln.tier",
+   "exact_action": true,
+   "exact_move": true,
+   "legal": true
+  },
+  {
+   "id": "loan_e2s/state/08",
+   "world": "loan_e2s",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.price TO th.ln.tier => NEW th.ln.rate",
+   "exact_action": true,
+   "exact_move": true,
+   "legal": true
+  },
+  {
+   "id": "loan_e2s/state/09",
+   "world": "loan_e2s",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.sched TO th.ln.rate => NEW th.ln.terms",
+   "exact_action": true,
+   "exact_move": true,
+   "legal": true
+  },
+  {
+   "id": "loan_e2s/state/10",
+   "world": "loan_e2s",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.sched TO th.ln.rate => NEW th.ln.terms",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  },
+  {
+   "id": "loan_e2s_twin/state/00",
+   "world": "loan_e2s_twin",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.income TO ax.ln.pre => NEW th.ln.inc",
+   "exact_action": true,
+   "exact_move": true,
+   "legal": true
+  },
+  {
+   "id": "loan_e2s_twin/state/01",
+   "world": "loan_e2s_twin",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.ratio TO th.ln.dti => NEW th.ln.ltv",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": false
+  },
+  {
+   "id": "loan_e2s_twin/state/02",
+   "world": "loan_e2s_twin",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.dti TO th.ln.dbt => NEW th.ln.dti",
+   "exact_action": true,
+   "exact_move": true,
+   "legal": true
+  },
+  {
+   "id": "loan_e2s_twin/state/03",
+   "world": "loan_e2s_twin",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.ratio TO th.ln.dti => NEW th.ln.ltv",
+   "exact_action": true,
+   "exact_move": true,
+   "legal": true
+  },
+  {
+   "id": "loan_e2s_twin/state/04",
+   "world": "loan_e2s_twin",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.tier TO th.ln.ltv => NEW th.ln.tier",
+   "exact_action": true,
+   "exact_move": true,
+   "legal": true
+  },
+  {
+   "id": "loan_e2s_twin/state/05",
+   "world": "loan_e2s_twin",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.price TO th.ln.tier => NEW th.ln.rate",
+   "exact_action": true,
+   "exact_move": true,
+   "legal": true
+  },
+  {
+   "id": "loan_e2s_twin/state/06",
+   "world": "loan_e2s_twin",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.sched TO th.ln.rate => NEW th.ln.terms",
+   "exact_action": true,
+   "exact_move": true,
+   "legal": true
+  },
+  {
+   "id": "loan_e2s_twin/state/07",
+   "world": "loan_e2s_twin",
+   "subset": "trained_id",
+   "pred_first": "APPLY t.ln.sched TO th.ln.rate => NEW th.ln.terms",
+   "exact_action": false,
+   "exact_move": false,
+   "legal": true
+  }
+ ],
+ "trained_id": {
+  "exact_action": "16/27",
+  "exact_move": "16/27",
+  "legal": "25/27"
+ },
+ "fresh_code": {
+  "exact_action": "0/27",
+  "exact_move": "0/27",
+  "legal": "8/27"
+ }
+}

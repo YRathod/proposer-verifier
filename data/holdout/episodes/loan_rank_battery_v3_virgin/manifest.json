@@ -1,0 +1,13 @@
+{
+ "built": "2026-08-09",
+ "source": "battery v2 (engine-true states)",
+ "freshness_axes": [
+  "docket instance numbers (seeded)",
+  "within-section line order (seeded)"
+ ],
+ "scope": "SURFACE-VIRGIN: tests prompt-level adaptive reuse (the axis probed 8x); states/golds shared with v2 - state-level virginity requires generator extension (parked)",
+ "one_shot": "score ONCE per seed; no iteration against this battery, ever",
+ "n_atoms": 54,
+ "sha256": "21100b9c6cc60eae6a8c5a029cb39ad756ad461a2674717cef091f0deeec5e80",
+ "seal": "derived from sealed material; NEVER trainable"
+}

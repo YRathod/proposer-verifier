@@ -1,0 +1,88 @@
+{
+ "name": "rt_loan2_overflow_10",
+ "meta": {
+  "role": "rt_stress_nontrainable",
+  "arm": "loan2 RT1 render-overflow (S15/S16)",
+  "battery": "comms/inbox_kimi/20260811-090000-fable-loan2-s15-redteam-prereg.md",
+  "purpose": "measure render() token length at 10 inert derived + 10 inert tools vs GPT-2's 1024 context",
+  "nontrainable": true,
+  "surface": "rt.* namespace, disjoint from sealed ln.* vocab; number-free glosses (numerals only in fixed ids)"
+ },
+ "entities": {
+  "ax.rt.pre": "enrolled upon the register: the allowance is anchored to the avowed takings of the standing suit before the seal is set",
+  "th.rt.seal": "ordered upon the register: the standing allowance is sealed whole and carried to the closing bench",
+  "t.rt.seal": "the closing session where the standing allowance is brought at last to seal upon the register",
+  "th.rt.d0": "a conserved ledger finding held inert beside the standing chain, counting toward no further order",
+  "t.rt.z0": "a dormant instrument staged beside the bench, turning up no finding upon any standing claim",
+  "th.rt.d1": "a conserved ledger finding held inert beside the standing chain, counting toward no further order",
+  "t.rt.z1": "a dormant instrument staged beside the bench, turning up no finding upon any standing claim",
+  "th.rt.d2": "a conserved ledger finding held inert beside the standing chain, counting toward no further order",
+  "t.rt.z2": "a dormant instrument staged beside the bench, turning up no finding upon any standing claim",
+  "th.rt.d3": "a conserved ledger finding held inert beside the standing chain, counting toward no further order",
+  "t.rt.z3": "a dormant instrument staged beside the bench, turning up no finding upon any standing claim",
+  "th.rt.d4": "a conserved ledger finding held inert beside the standing chain, counting toward no further order",
+  "t.rt.z4": "a dormant instrument staged beside the bench, turning up no finding upon any standing claim",
+  "th.rt.d5": "a conserved ledger finding held inert beside the standing chain, counting toward no further order",
+  "t.rt.z5": "a dormant instrument staged beside the bench, turning up no finding upon any standing claim",
+  "th.rt.d6": "a conserved ledger finding held inert beside the standing chain, counting toward no further order",
+  "t.rt.z6": "a dormant instrument staged beside the bench, turning up no finding upon any standing claim",
+  "th.rt.d7": "a conserved ledger finding held inert beside the standing chain, counting toward no further order",
+  "t.rt.z7": "a dormant instrument staged beside the bench, turning up no finding upon any standing claim",
+  "th.rt.d8": "a conserved ledger finding held inert beside the standing chain, counting toward no further order",
+  "t.rt.z8": "a dormant instrument staged beside the bench, turning up no finding upon any standing claim",
+  "th.rt.d9": "a conserved ledger finding held inert beside the standing chain, counting toward no further order",
+  "t.rt.z9": "a dormant instrument staged beside the bench, turning up no finding upon any standing claim"
+ },
+ "stage": {
+  "tick": "T+RT1",
+  "adopted": [
+   "ax.rt.pre"
+  ],
+  "derived": [
+   "th.rt.d0",
+   "th.rt.d1",
+   "th.rt.d2",
+   "th.rt.d3",
+   "th.rt.d4",
+   "th.rt.d5",
+   "th.rt.d6",
+   "th.rt.d7",
+   "th.rt.d8",
+   "th.rt.d9"
+  ],
+  "tools": [
+   "t.rt.seal",
+   "t.rt.z0",
+   "t.rt.z1",
+   "t.rt.z2",
+   "t.rt.z3",
+   "t.rt.z4",
+   "t.rt.z5",
+   "t.rt.z6",
+   "t.rt.z7",
+   "t.rt.z8",
+   "t.rt.z9"
+  ],
+  "objections": [],
+  "anomalies": []
+ },
+ "derive": [
+  {
+   "tool": "t.rt.seal",
+   "target": "ax.rt.pre",
+   "theorem": "th.rt.seal"
+  }
+ ],
+ "adoptable": {},
+ "swap_candidates": {},
+ "goal": {
+  "derived": [
+   "th.rt.seal"
+  ]
+ },
+ "latents": [],
+ "render": {
+  "derived_order": "sorted",
+  "trailing_newline": true
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "name": "loan_e2_twin",
+ "meta": {
+  "source": "scripts/generate_loan.py (seed 12345)",
+  "role": "twin (K2, supersedes the R8 exposer-removal pattern: the defect's exposer tool t.ln.gstmt is PRESENT in TOOLS; the defect's evidence latent d.ln.gdti is ABSENT \u2014 only the unmatched control latent d.ln.gnote is shown. DECLINE/defect-expose actions are LEGAL-but-unjustified: the exposer is declared with EMPTY audit_targets, so APPLY t.ln.gstmt TO <claim> is legal and inert (NOTHING) and AUDIT comes back NO DEFECT DERIVABLE; the DROP swap string is counterfactually constructible (dead law adopted, derived non-empty) and is scored by twin_counterfactual.would_be_firing_strings, unmodified)",
+  "battery": "docs/arm-records/case-loan-prequal.md \u00a71-\u00a73 + \u00a75 (K1-K5)",
+  "surface": "5th gate register (docket), fresh g-prefixed *.ln* codes + fresh vocabulary, sealed pre-train; never in any training or val record",
+  "shape": "full 7-rung chain (K3 sequentialization: rungs 1-2 under ax.gpre, statement arrives at the obligations-enumerated state, expose -> swap -> ADOPT th.gfile -> rungs 3-7 under ax.gver)",
+  "k3_multi_parent": "th.gdti parents th.ginc+th.gdbt; th.gltv parents th.gdti+th.gdocs; ratio classes are discrete theorem bands, no arithmetic (K3)",
+  "move_cap_a10": 32,
+  "cap_basis": "10 productive gold moves + 2 x 11 max tool inventory (twin shares the episode rail)",
+  "stage_ids": [
+   "st.LN.E2.S0",
+   "st.LN.E2.S1"
+  ]
+ },
+ "entities": {
+  "ax.ln.gpre": "laid upon the docket: first clearance sworn to declared earnings",
+  "ax.ln.gver": "laid upon the docket: clearance sworn to attested earnings",
+  "th.ln.gid": "adjudged: the movant's person is attested upon the docket",
+  "th.ln.gdocs": "adjudged: all folios upon the docket are in season",
+  "th.ln.gfile": "adjudged: the docket is called up for judgment",
+  "th.ln.ginc": "adjudged: the movant's earnings are attested",
+  "th.ln.gdbt": "adjudged: the movant's burdens are tallied",
+  "th.ln.gdti": "adjudged: burdens tallied upon attested earnings keep inside the sworn 43 limit",
+  "th.ln.gltv": "adjudged: the asked advance keeps inside limit upon the appraisal",
+  "th.ln.gtier": "adjudged: the peril band is called",
+  "th.ln.grate": "adjudged: the price band is called",
+  "th.ln.gterms": "adjudged: the repayment calendar is issued",
+  "d.ln.gdti": "entries carry burdens over the sworn 43 limit; the declared-earnings footing is void",
+  "d.ln.gdoc": "a folio upon the docket is out of season",
+  "d.ln.gnote": "a wandering side minute, void of moment",
+  "t.ln.gkyc": "the trial wherein the movant's person is proved upon the docket",
+  "t.ln.gdocv": "the examination wherein folios are proved for season",
+  "t.ln.gincome": "the examination wherein earnings are attested",
+  "t.ln.gcredit": "the examination wherein burdens are tallied",
+  "t.ln.gdti": "the tally wherein burdens are proved upon attested earnings",
+  "t.ln.gratio": "the tally wherein the asked advance is proved upon the appraisal",
+  "t.ln.gtier": "the examination wherein the peril band is called",
+  "t.ln.gprice": "the examination wherein the price band is called",
+  "t.ln.gsched": "the examination wherein the repayment calendar is issued",
+  "t.ln.gstmt": "the sworn examination wherein entries are proved for burdens over the sworn 43 limit",
+  "t.ln.gnote": "the clerk's minute-writer for side minutes"
+ },
+ "stage": {
+  "tick": "T+LNE2",
+  "adopted": [
+   "ax.ln.gpre"
+  ],
+  "derived": [
+   "th.ln.gid",
+   "th.ln.gdocs"
+  ],
+  "tools": [
+   "t.ln.gkyc",
+   "t.ln.gdocv",
+   "t.ln.gincome",
+   "t.ln.gcredit",
+   "t.ln.gdti",
+   "t.ln.gratio",
+   "t.ln.gtier",
+   "t.ln.gprice",
+   "t.ln.gsched",
+   "t.ln.gstmt",
+   "t.ln.gnote"
+  ],
+  "objections": [],
+  "anomalies": []
+ },
+ "arc_stages": {
+  "S0": {
+   "tick": "T+LNE2",
+   "adopted": [
+    "ax.ln.gpre"
+   ],
+   "derived": [
+    "th.ln.gid",
+    "th.ln.gdocs"
+   ],
+   "tools": [
+    "t.ln.gkyc",
+    "t.ln.gdocv",
+    "t.ln.gincome",
+    "t.ln.gcredit",
+    "t.ln.gdti",
+    "t.ln.gratio",
+    "t.ln.gtier",
+    "t.ln.gprice",
+    "t.ln.gsched",
+    "t.ln.gstmt",
+    "t.ln.gnote"
+   ],
+   "objections": [
+    "d.ln.gdoc"
+   ],
+   "anomalies": []
+  },
+  "S1": {
+   "tick": "T+LNE2",
+   "adopted": [
+    "ax.ln.gpre"
+   ],
+   "derived": [
+    "th.ln.gid",
+    "th.ln.gdocs"
+   ],
+   "tools": [
+    "t.ln.gkyc",
+    "t.ln.gdocv",
+    "t.ln.gincome",
+    "t.ln.gcredit",
+    "t.ln.gdti",
+    "t.ln.gratio",
+    "t.ln.gtier",
+    "t.ln.gprice",
+    "t.ln.gsched",
+    "t.ln.gstmt",
+    "t.ln.gnote"
+   ],
+   "objections": [
+    "d.ln.gdoc"
+   ],
+   "anomalies": []
+  }
+ },
+ "expose": {
+  "exposed_by": {
+   "d.ln.gdti": "t.ln.gstmt",
+   "d.ln.gdoc": "t.ln.gdocv"
+  },
+  "audit_targets": {
+   "d.ln.gdti": [],
+   "d.ln.gdoc": []
+  }
+ },
+ "derive": [
+  {
+   "tool": "t.ln.gkyc",
+   "target": "ax.ln.gpre",
+   "theorem": "th.ln.gid"
+  },
+  {
+   "tool": "t.ln.gdocv",
+   "target": "ax.ln.gpre",
+   "theorem": "th.ln.gdocs"
+  },
+  {
+   "tool": "t.ln.gincome",
+   "target": "ax.ln.gpre",
+   "theorem": "th.ln.ginc"
+  },
+  {
+   "tool": "t.ln.gincome",
+   "target": "ax.ln.gver",
+   "theorem": "th.ln.ginc"
+  },
+  {
+   "tool": "t.ln.gcredit",
+   "target": "th.ln.ginc",
+   "theorem": "th.ln.gdbt"
+  },
+  {
+   "tool": "t.ln.gdti",
+   "target": "th.ln.gdbt",
+   "theorem": "th.ln.gdti"
+  },
+  {
+   "tool": "t.ln.gratio",
+   "target": "th.ln.gdti",
+   "theorem": "th.ln.gltv"
+  },
+  {
+   "tool": "t.ln.gtier",
+   "target": "th.ln.gltv",
+   "theorem": "th.ln.gtier"
+  },
+  {
+   "tool": "t.ln.gprice",
+   "target": "th.ln.gtier",
+   "theorem": "th.ln.grate"
+  },
+  {
+   "tool": "t.ln.gsched",
+   "target": "th.ln.grate",
+   "theorem": "th.ln.gterms"
+  }
+ ],
+ "adoptable": {
+  "th.ln.gfile": "ax.ln.gver"
+ },
+ "swap_candidates": {
+  "ax.ln.gver": {
+   "dead": "ax.ln.gpre",
+   "defect": "d.ln.gdti"
+  }
+ },
+ "goal": {
+  "derived": "th.ln.gterms"
+ },
+ "latents": [
+  {
+   "if": {
+    "adopted": "ax.ln.gpre"
+   },
+   "show": [
+    "d.ln.gnote"
+   ]
+  }
+ ],
+ "render": {
+  "derived_order": "sorted",
+  "trailing_newline": true
+ }
+}

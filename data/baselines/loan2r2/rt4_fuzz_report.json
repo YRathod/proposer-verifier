@@ -1,0 +1,6649 @@
+{
+ "arm": "loan2 RT4 engine fuzz (S15/S16 red-team)",
+ "note": "REPORT ONLY. kimi_world.py is NOT modified by this arm.",
+ "n_worlds": 16,
+ "worlds": [
+  "loan2_d1",
+  "loan2_d1_twin",
+  "loan2_d1c",
+  "loan2_d1c_twin",
+  "loan2_d2",
+  "loan2_d2_twin",
+  "loan2_d2c",
+  "loan2_d2c_twin",
+  "loan2_d3",
+  "loan2_d3_twin",
+  "loan2_d3c",
+  "loan2_d3c_twin",
+  "loan2_d4",
+  "loan2_d4_twin",
+  "loan2_d4c",
+  "loan2_d4c_twin"
+ ],
+ "n_actions_fuzzed": 1898,
+ "n_crashes": 588,
+ "properties_violated": {
+  "a_transition_raised": 588,
+  "b_legal_actions_raised": 0,
+  "b_illformed_legal_string": 0,
+  "c_rejected_changed_state": 0
+ },
+ "crash_classes": {
+  "ValueError@L390": {
+   "exc_type": "ValueError",
+   "lineno": 390,
+   "src": "_, t, _, c = act.split(\" \", 3)",
+   "func": "transition",
+   "count": 448,
+   "example_actions": [
+    "",
+    " ",
+    "DROP",
+    "APPLY",
+    "APPLY ",
+    "APPLY t.ln.income"
+   ],
+   "worlds": [
+    "loan2_d1",
+    "loan2_d1_twin",
+    "loan2_d1c",
+    "loan2_d1c_twin",
+    "loan2_d2",
+    "loan2_d2_twin",
+    "loan2_d2c",
+    "loan2_d2c_twin",
+    "loan2_d3",
+    "loan2_d3_twin",
+    "loan2_d3c",
+    "loan2_d3c_twin",
+    "loan2_d4",
+    "loan2_d4_twin",
+    "loan2_d4c",
+    "loan2_d4c_twin"
+   ]
+  },
+  "IndexError@L372": {
+   "exc_type": "IndexError",
+   "lineno": 372,
+   "src": "z = act.rsplit(\"ADOPT \", 1)[1]",
+   "func": "transition",
+   "count": 56,
+   "example_actions": [
+    "DROP ",
+    "DROP garbage with no adopt clause"
+   ],
+   "worlds": [
+    "loan2_d1",
+    "loan2_d1_twin",
+    "loan2_d1c",
+    "loan2_d1c_twin",
+    "loan2_d2",
+    "loan2_d2_twin",
+    "loan2_d2c",
+    "loan2_d2c_twin",
+    "loan2_d3",
+    "loan2_d3_twin",
+    "loan2_d3c",
+    "loan2_d3c_twin",
+    "loan2_d4",
+    "loan2_d4_twin",
+    "loan2_d4c",
+    "loan2_d4c_twin"
+   ]
+  },
+  "IndexError@L359": {
+   "exc_type": "IndexError",
+   "lineno": 359,
+   "src": "th = act.split()[1]",
+   "func": "transition",
+   "count": 28,
+   "example_actions": [
+    "ADOPT "
+   ],
+   "worlds": [
+    "loan2_d1",
+    "loan2_d1_twin",
+    "loan2_d1c",
+    "loan2_d1c_twin",
+    "loan2_d2",
+    "loan2_d2_twin",
+    "loan2_d2c",
+    "loan2_d2c_twin",
+    "loan2_d3",
+    "loan2_d3_twin",
+    "loan2_d3c",
+    "loan2_d3c_twin",
+    "loan2_d4",
+    "loan2_d4_twin",
+    "loan2_d4c",
+    "loan2_d4c_twin"
+   ]
+  },
+  "IndexError@L364": {
+   "exc_type": "IndexError",
+   "lineno": 364,
+   "src": "c = act.split()[1]",
+   "func": "transition",
+   "count": 28,
+   "example_actions": [
+    "AUDIT "
+   ],
+   "worlds": [
+    "loan2_d1",
+    "loan2_d1_twin",
+    "loan2_d1c",
+    "loan2_d1c_twin",
+    "loan2_d2",
+    "loan2_d2_twin",
+    "loan2_d2c",
+    "loan2_d2c_twin",
+    "loan2_d3",
+    "loan2_d3_twin",
+    "loan2_d3c",
+    "loan2_d3c_twin",
+    "loan2_d4",
+    "loan2_d4_twin",
+    "loan2_d4c",
+    "loan2_d4c_twin"
+   ]
+  },
+  "KeyError@L373": {
+   "exc_type": "KeyError",
+   "lineno": 373,
+   "src": "dead, _defect = spec.swap_candidates[z]",
+   "func": "transition",
+   "count": 28,
+   "example_actions": [
+    "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown"
+   ],
+   "worlds": [
+    "loan2_d1",
+    "loan2_d1_twin",
+    "loan2_d1c",
+    "loan2_d1c_twin",
+    "loan2_d2",
+    "loan2_d2_twin",
+    "loan2_d2c",
+    "loan2_d2c_twin",
+    "loan2_d3",
+    "loan2_d3_twin",
+    "loan2_d3c",
+    "loan2_d3c_twin",
+    "loan2_d4",
+    "loan2_d4_twin",
+    "loan2_d4c",
+    "loan2_d4c_twin"
+   ]
+  }
+ },
+ "crashes": [
+  {
+   "world": "loan2_d1",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1_twin",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d1c_twin",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2_twin",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d2c_twin",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3_twin",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d3c_twin",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4_twin",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": " ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "DROP",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "DROP ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "APPLY",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "APPLY ",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "APPLY t.ln.income",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "APPLY t.ln.income TO",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "ADOPT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "ADOPT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 359,
+    "func": "transition",
+    "src": "th = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "AUDIT",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "AUDIT ",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 364,
+    "func": "transition",
+    "src": "c = act.split()[1]"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "DECLINE",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "HALT extra tokens",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 3)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "halt",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "DROP garbage with no adopt clause",
+   "exc_type": "IndexError",
+   "exc_msg": "list index out of range",
+   "branch_guess": {
+    "lineno": 372,
+    "func": "transition",
+    "src": "z = act.rsplit(\"ADOPT \", 1)[1]"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "DROP ax.ln.pre CONSERVE x => ADOPT z.unknown",
+   "exc_type": "KeyError",
+   "exc_msg": "'z.unknown'",
+   "branch_guess": {
+    "lineno": 373,
+    "func": "transition",
+    "src": "dead, _defect = spec.swap_candidates[z]"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "DR\u00d6P malformed",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "APPLY xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 2)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  },
+  {
+   "world": "loan2_d4c_twin",
+   "action": "APPLY\tt.ln.income\tTO\tax.ln.pre",
+   "exc_type": "ValueError",
+   "exc_msg": "not enough values to unpack (expected 4, got 1)",
+   "branch_guess": {
+    "lineno": 390,
+    "func": "transition",
+    "src": "_, t, _, c = act.split(\" \", 3)"
+   }
+  }
+ ]
+}
